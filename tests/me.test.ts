@@ -29,7 +29,7 @@ afterAll(() => close());
 
 const fakeDeps = (tenants: { id: string; tenantId: string; tenantName: string }[]) => ({
   exchange: async () => ({ access_token: "a", refresh_token: "r", expires_in: 1800, id_token: "x", scope: "openid", token_type: "Bearer" }),
-  verify: async () => ({ email: "fc@example.test", sub: "s", given_name: "Fin", family_name: "Lead" }) as never,
+  verify: async () => ({ email: "fc@example.test", sub: "s", xero_userid: "xu-fc", given_name: "Fin", family_name: "Lead" }) as never,
   connections: async () => tenants.map((t) => ({ ...t, tenantType: "ORGANISATION" })) as never,
 });
 

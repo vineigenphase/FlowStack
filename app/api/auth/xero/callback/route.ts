@@ -4,7 +4,13 @@ import { handle } from "@/lib/api";
 import { env } from "@/lib/env";
 import { log } from "@/lib/log";
 import { getOAuthState, getSession } from "@/lib/auth/session";
-import { completeConnect } from "@/lib/auth/connect";
+import { completeConnect, IdentityConflictError } from "@/lib/auth/connect";
+import { adminByRow } from "@/lib/auth/admin";
+import { audit } from "@/lib/audit";
+import { IdTokenError, TokenError } from "@/lib/xero/oauth";
+import { errors as joseErrors } from "jose";
+
+const JOSEError = joseErrors.JOSEError;
 import { AccessDeniedError } from "@/lib/access";
 import { executeRefresh, startRefresh, type RunRow } from "@/lib/sync/refresh";
 import { errorText } from "@/lib/sync/error-text";
@@ -41,34 +47,55 @@ export const GET = handle(async (req: NextRequest) => {
   const url = new URL(req.url);
   // fs_oauth (verifier, state, invite, next) is single-use: read it, then clear it whatever happens next.
   const oauth = await getOAuthState();
-  const saved = { state: oauth.state, verifier: oauth.verifier, invite: oauth.invite ?? null, next: oauth.next };
+  const saved = { state: oauth.state, verifier: oauth.verifier, nonce: oauth.nonce, invite: oauth.invite ?? null, next: oauth.next };
   oauth.destroy();
+  // Sign-in failures are audit-logged with a reason code only; never the code, tokens or Xero's text (§1.2 step 8).
+  const failed = async (reason: string, to: string) => {
+    await audit({ actor: "anonymous", action: "auth.sign_in", outcome: "failure", reason, source: "xero_callback", req }).catch(() => {});
+    return redirectTo(to);
+  };
 
   const err = url.searchParams.get("error");
-  if (err) return redirectTo(`/connect?error=${XERO_ERRORS.has(err) ? err : "xero_error"}`);
+  if (err) {
+    const known = XERO_ERRORS.has(err) ? err : "xero_error";
+    return failed(`xero_${known}`, `/connect?error=${known}`);
+  }
   const code = url.searchParams.get("code");
   const state = url.searchParams.get("state");
-  if (!code || !state || !saved.state || !saved.verifier || !stateMatches(state, saved.state)) {
-    return redirectTo("/connect?error=expired");
-  }
-  const { verifier, invite } = saved;
+  if (!saved.state || !saved.verifier || !saved.nonce) return failed("oauth_cookie_missing", "/connect?error=expired");
+  if (!code || !state || !stateMatches(state, saved.state)) return failed("state_mismatch", "/connect?error=expired");
+  const { verifier, invite, nonce } = saved;
   // Checked again here as well as in /start: a cookie set before this fix could still hold a bad value.
   const next = safeNext(saved.next);
 
   let result;
   try {
-    result = await completeConnect(code, verifier, { invite });
+    result = await completeConnect(code, verifier, { invite }, nonce);
   } catch (e) {
     // NEXT-STEPS P0.5: invite-only and this person isn't approved (their Xero connection was removed again).
-    if (e instanceof AccessDeniedError) return redirectTo("/connect?error=invite_only");
+    if (e instanceof AccessDeniedError) return failed("invite_only", "/connect?error=invite_only");
+    if (e instanceof IdentityConflictError) return failed(e.reason, "/connect?error=account_conflict");
+    if (e instanceof IdTokenError) return failed(`id_token_${e.reason}`, "/connect?error=expired");
+    if (e instanceof JOSEError) return failed(`id_token_${e.code}`.slice(0, 60), "/connect?error=expired");
+    if (e instanceof TokenError) return failed(`token_${e.code}`, "/connect?error=expired");
+    await audit({ actor: "anonymous", action: "auth.sign_in", outcome: "failure", reason: "internal", source: "xero_callback", req }).catch(() => {});
     throw e;
   }
-  const { user, orgIds, created, capped } = result;
+  const { user, orgIds, created, capped, matched, authEventId } = result;
+  const isAdmin = adminByRow(user);
+  await audit({
+    actor: user.id,
+    action: "auth.sign_in",
+    outcome: "success",
+    source: "xero_callback",
+    req,
+    detail: { matched, orgs: orgIds.length, ...(authEventId ? { xero_auth_event_id: authEventId } : {}) },
+  });
 
   const s = await getSession();
   s.userId = user.id;
   s.email = user.email;
-  s.isAdmin = user.isAdmin;
+  s.isAdmin = isAdmin;
   if (orgIds[0]) s.activeOrgId = orgIds[0];
   await s.save();
 
@@ -94,7 +121,7 @@ export const GET = handle(async (req: NextRequest) => {
 
   // v1.1 I: businesses over the plan cap are not taken on; say so instead of failing.
   // A sign-in started from an /admin page goes back there (first refreshes still run in the background).
-  if (next && (user.isAdmin || !next.startsWith("/admin"))) return redirectTo(next);
+  if (next && (isAdmin || !next.startsWith("/admin"))) return redirectTo(next);
   if (!orgIds.length) return redirectTo(`/connect/limit?capped=${capped.length}`);
   const tail = capped.length ? `&capped=${capped.length}` : "";
   if (runs[0]) return redirectTo(`/connect/progress?run=${runs[0].run.id}${tail}`);

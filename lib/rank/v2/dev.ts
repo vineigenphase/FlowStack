@@ -3,11 +3,12 @@
  * DEV_TOOLS=true AND the signed-in user is an admin (checked on the server every time); otherwise 404.
  */
 import { and, desc, eq, inArray } from "drizzle-orm";
-import { detectedApps, flags, orgs, recommendations, statementLines, statements, users } from "@/db/schema";
+import { detectedApps, flags, orgs, recommendations, statementLines, statements } from "@/db/schema";
 import { HttpError } from "@/lib/api";
 import { getSession } from "@/lib/auth/session";
+import { isAdminUser } from "@/lib/auth/admin";
 import { apps as catalogApps, rulesFile, type ScoringV2 } from "@/lib/catalog/load";
-import { adminDb, withOrg } from "@/lib/db/client";
+import { withOrg } from "@/lib/db/client";
 import { env } from "@/lib/env";
 import type { FlagOut } from "@/lib/signals/compute";
 import { monthsBetween } from "@/lib/signals/run";
@@ -20,8 +21,7 @@ export async function requireDevTools(): Promise<{ userId: string }> {
   if (!env().DEV_TOOLS) throw new HttpError(404, "Not found");
   const s = await getSession();
   if (!s.userId) throw new HttpError(404, "Not found");
-  const [u] = await (await adminDb()).select({ isAdmin: users.isAdmin }).from(users).where(eq(users.id, s.userId));
-  if (!u?.isAdmin) throw new HttpError(404, "Not found");
+  if (!(await isAdminUser(s.userId))) throw new HttpError(404, "Not found");
   return { userId: s.userId };
 }
 

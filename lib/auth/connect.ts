@@ -6,7 +6,7 @@ import { randomUUID } from "node:crypto";
 import { and, count, eq, ne } from "drizzle-orm";
 import { orgMembers, orgs, users, xeroConnections } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
-import { adminEmails, env } from "@/lib/env";
+import { env } from "@/lib/env";
 import { seal } from "@/lib/crypto";
 import {
   deleteConnection,
@@ -20,9 +20,50 @@ import { getAccessToken } from "@/lib/xero/tokens";
 import { open } from "@/lib/crypto";
 import { AccessDeniedError, checkAccess, type Access } from "@/lib/access";
 
+/** The Xero identity doesn't match the account it claims (owner decision 10 Dec 2026). Refused and audit-logged. */
+export class IdentityConflictError extends Error {
+  constructor(public reason: "xero_user_id_mismatch") {
+    super("This email belongs to a FlowStack account linked to a different Xero login.");
+  }
+}
+
+type Tx = Parameters<Parameters<Awaited<ReturnType<typeof adminDb>>["transaction"]>[0]>[0];
+
+/**
+ * Find the FlowStack user for a verified Xero identity (SECURITY-BUILD §1.2 step 4, owner decision 10 Dec 2026):
+ * 1. by xero_user_id;
+ * 2. else by email, only when that user's xero_user_id is still empty, which is then filled in;
+ * 3. else a new user.
+ * A stored xero_user_id is never overwritten with a different one: that sign-in is refused. is_admin is never set here.
+ */
+export async function findOrCreateUser(tx: Tx, who: XeroIdentity) {
+  const email = who.email.toLowerCase();
+  const name = [who.given_name, who.family_name].filter(Boolean).join(" ") || null;
+  const xeroUserId = who.xero_userid;
+  const [byId] = await tx.select().from(users).where(eq(users.xeroUserId, xeroUserId));
+  if (byId) {
+    // Email is an attribute: follow Xero's change unless another account already holds that address.
+    const [clash] = byId.email === email ? [] : await tx.select({ id: users.id }).from(users).where(eq(users.email, email));
+    const [u] = await tx
+      .update(users)
+      .set({ name, ...(byId.email !== email && !clash ? { email } : {}) })
+      .where(eq(users.id, byId.id))
+      .returning();
+    return { user: u!, matched: "xero_user_id" as const };
+  }
+  const [byEmail] = await tx.select().from(users).where(eq(users.email, email));
+  if (byEmail) {
+    if (byEmail.xeroUserId && byEmail.xeroUserId !== xeroUserId) throw new IdentityConflictError("xero_user_id_mismatch");
+    const [u] = await tx.update(users).set({ name, xeroUserId }).where(eq(users.id, byEmail.id)).returning();
+    return { user: u!, matched: "email_first_link" as const };
+  }
+  const [u] = await tx.insert(users).values({ email, name, xeroUserId }).returning();
+  return { user: u!, matched: "new" as const };
+}
+
 export type ConnectDeps = {
   exchange?: typeof exchangeCode;
-  verify?: (idToken: string) => Promise<XeroIdentity>;
+  verify?: (idToken: string, nonce: string) => Promise<XeroIdentity>;
   connections?: typeof listConnections;
   /** NEXT-STEPS P0.5: the invite code typed on /connect (ACCESS_MODE=invite). */
   invite?: string | null;
@@ -36,17 +77,15 @@ async function undoAtXero(accessToken: string, refreshToken: string, connectionI
   await revokeRefreshToken(refreshToken).catch(() => {});
 }
 
-export async function completeConnect(code: string, verifier: string, deps: ConnectDeps = {}) {
+export async function completeConnect(code: string, verifier: string, deps: ConnectDeps = {}, nonce = "") {
   const tokens = await (deps.exchange ?? exchangeCode)(code, verifier);
   if (!tokens.id_token) throw new Error("Xero did not return an id_token (is the openid scope requested?)");
-  const who = await (deps.verify ?? verifyIdToken)(tokens.id_token);
+  const who = await (deps.verify ?? ((t: string, n: string) => verifyIdToken(t, { nonce: n })))(tokens.id_token, nonce);
   const tenants = await (deps.connections ?? listConnections)(tokens.access_token);
   if (!tenants.length) throw new Error("No Xero organisation was authorised");
 
   const db = await adminDb();
   const email = who.email.toLowerCase();
-  const name = [who.given_name, who.family_name].filter(Boolean).join(" ") || null;
-  const isAdmin = adminEmails().includes(email);
   const grantKey = randomUUID();
   const encAccess = await seal(tokens.access_token);
   const encRefresh = await seal(tokens.refresh_token);
@@ -57,7 +96,10 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
   try {
     return await connectRows();
   } catch (e) {
-    if (e instanceof AccessDeniedError) await (deps.undo ?? undoAtXero)(tokens.access_token, tokens.refresh_token, tenants.map((t) => t.id));
+    // Refused people authorised our app at Xero: give that access back (nothing was stored; the transaction rolled back).
+    if (e instanceof AccessDeniedError || e instanceof IdentityConflictError) {
+      await (deps.undo ?? undoAtXero)(tokens.access_token, tokens.refresh_token, tenants.map((t) => t.id));
+    }
     throw e;
   }
 
@@ -69,11 +111,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
     const [c0] = await tx.select({ n: count() }).from(xeroConnections).where(ne(xeroConnections.status, "revoked"));
     let used = Number(c0?.n ?? 0);
     const capped: string[] = [];
-    const [user] = await tx
-      .insert(users)
-      .values({ email, name, xeroUserId: who.xero_userid ?? who.sub, isAdmin })
-      .onConflictDoUpdate({ target: users.email, set: { name, xeroUserId: who.xero_userid ?? who.sub, isAdmin } })
-      .returning();
+    const { user, matched } = await findOrCreateUser(tx as unknown as Tx, who);
 
     const orgIds: string[] = [];
     const created: string[] = [];
@@ -100,7 +138,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
       await tx.insert(orgMembers).values({ orgId, userId: user!.id, role: existing ? "member" : "owner" }).onConflictDoNothing();
       orgIds.push(orgId);
     }
-    return { user: user!, orgIds, created, capped, access };
+    return { user, orgIds, created, capped, access, matched, authEventId: who.authentication_event_id ?? null };
   });
   }
 }

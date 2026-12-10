@@ -36,7 +36,9 @@ export const users = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
   email: text("email").notNull().unique(),
   name: text("name"),
-  xeroUserId: text("xero_user_id"),
+  /** The identity key (SECURITY-BUILD §1.2): Xero's user id. Nullable until each existing user signs in again. */
+  xeroUserId: text("xero_user_id").unique("users_xero_user_id_unique"),
+  /** Set only by an admin (setAdmin, audit-logged), never by sign-in. Admin = this AND ADMIN_EMAILS. */
   isAdmin: boolean("is_admin").notNull().default(false),
   /** v1.1 A: asked once (finance director, financial controller, ...). Changes no permissions. */
   jobTitle: text("job_title"),

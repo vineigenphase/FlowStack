@@ -7,20 +7,26 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 const APP = "https://flowstack.example";
 const BS = "\\";
 
-const oauth = { state: "", verifier: "", invite: undefined as string | undefined, next: undefined as string | undefined, destroyed: 0 };
+const oauth = { state: "", verifier: "", nonce: "", invite: undefined as string | undefined, next: undefined as string | undefined, destroyed: 0 };
 const connect = vi.fn();
 
 vi.mock("@/lib/auth/session", () => ({
   getOAuthState: async () => ({
     get state() { return oauth.state; },
     get verifier() { return oauth.verifier; },
+    get nonce() { return oauth.nonce; },
     get invite() { return oauth.invite; },
     get next() { return oauth.next; },
     destroy: () => { oauth.destroyed++; },
   }),
   getSession: async () => ({ save: async () => {} }),
 }));
-vi.mock("@/lib/auth/connect", () => ({ completeConnect: (...a: unknown[]) => connect(...a) }));
+vi.mock("@/lib/auth/connect", async (orig) => ({
+  ...(await orig<typeof import("@/lib/auth/connect")>()),
+  completeConnect: (...a: unknown[]) => connect(...a),
+}));
+const audited: { action: string; outcome?: string; reason?: string }[] = [];
+vi.mock("@/lib/audit", () => ({ audit: async (e: { action: string; outcome?: string; reason?: string }) => void audited.push(e) }));
 vi.mock("@/lib/sync/refresh", () => ({ startRefresh: async () => ({ id: "run-1" }), executeRefresh: async () => {} }));
 vi.mock("next/server", async (orig) => ({ ...(await orig<typeof import("next/server")>()), after: () => {} }));
 
@@ -95,7 +101,8 @@ const loc = (r: Response) => r.headers.get("location");
 
 describe("Xero callback", () => {
   beforeEach(() => {
-    Object.assign(oauth, { state: "s".repeat(22), verifier: "v".repeat(43), invite: undefined, next: undefined, destroyed: 0 });
+    Object.assign(oauth, { state: "s".repeat(22), verifier: "v".repeat(43), nonce: "n".repeat(22), invite: undefined, next: undefined, destroyed: 0 });
+    audited.length = 0;
     connect.mockReset();
     connect.mockResolvedValue({ user: { id: "u1", email: "a@b.co", isAdmin: false }, orgIds: ["o1"], created: [], capped: [] });
   });
@@ -117,6 +124,21 @@ describe("Xero callback", () => {
     const r2 = await callback(`code=c&state=${"s".repeat(22)}`);
     expect(loc(r2)).toBe(`${APP}/connect?error=expired`);
     expect(connect).not.toHaveBeenCalled();
+    expect(audited.map((a) => a.reason)).toEqual(["state_mismatch", "oauth_cookie_missing"]);
+  });
+
+  it("passes the stored nonce to the id_token check and audits a successful sign-in", async () => {
+    await callback(`code=c&state=${"s".repeat(22)}`);
+    expect(connect.mock.calls[0]![3]).toBe("n".repeat(22));
+    expect(audited).toEqual([expect.objectContaining({ action: "auth.sign_in", outcome: "success" })]);
+  });
+
+  it("an account conflict is refused, audit-logged and sent to /connect", async () => {
+    const { IdentityConflictError } = await import("@/lib/auth/connect");
+    connect.mockRejectedValueOnce(new IdentityConflictError("xero_user_id_mismatch"));
+    const r = await callback(`code=c&state=${"s".repeat(22)}`);
+    expect(loc(r)).toBe(`${APP}/connect?error=account_conflict`);
+    expect(audited[0]).toMatchObject({ outcome: "failure", reason: "xero_user_id_mismatch" });
   });
 
   it("clears fs_oauth on success too", async () => {

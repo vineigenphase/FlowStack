@@ -30,6 +30,8 @@ const EnvSchema = z.object({
     ),
   TOKEN_ENC_KEY: z.string().optional().default(""),
   SESSION_SECRET: z.string().optional().default(""),
+  /** HMAC salt for IP hashes in audit rows (SECURITY-BUILD §5.1). Unset → no IP data is stored at all. */
+  IP_HASH_SALT: z.string().optional().default(""),
   ADMIN_EMAILS: z.string().default(""),
   LLM_ENABLED: bool,
   ANTHROPIC_API_KEY: z.string().optional().default(""),

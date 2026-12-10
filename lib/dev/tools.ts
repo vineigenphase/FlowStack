@@ -4,8 +4,9 @@
  * the client only shows and hides. Uses the owner connection: never call from inside withOrg().
  */
 import { and, asc, eq, inArray, sql } from "drizzle-orm";
-import { orgs, reviewQueue, statementLines, users } from "@/db/schema";
+import { orgs, reviewQueue, statementLines } from "@/db/schema";
 import { getSession } from "@/lib/auth/session";
+import { isAdminUser } from "@/lib/auth/admin";
 import { adminDb, withOrg } from "@/lib/db/client";
 import { env } from "@/lib/env";
 import { KIND_LABELS } from "@/lib/queue/view";
@@ -14,9 +15,7 @@ import type { QueueKind } from "@/lib/queue/enqueue";
 export async function devToolsOn(): Promise<boolean> {
   if (!env().DEV_TOOLS) return false;
   const s = await getSession();
-  if (!s.userId) return false;
-  const [u] = await (await adminDb()).select({ isAdmin: users.isAdmin }).from(users).where(eq(users.id, s.userId));
-  return Boolean(u?.isAdmin);
+  return isAdminUser(s.userId);
 }
 
 export type QueueSummary = {

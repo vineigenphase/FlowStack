@@ -1,15 +1,16 @@
 import { cookies } from "next/headers";
 import { getIronSession, type SessionOptions } from "iron-session";
 import { and, eq } from "drizzle-orm";
-import { firmMembers, firmOrgs, orgMembers, users } from "@/db/schema";
+import { firmMembers, firmOrgs, orgMembers } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
-import { adminEmails, env } from "@/lib/env";
+import { env } from "@/lib/env";
+import { isAdminUser } from "@/lib/auth/admin";
 import { HttpError } from "@/lib/api";
 import { guestReader, type GuestSession, type Reader } from "@/lib/demo";
 
 /** activeOrgId: the business last switched to (v1.1 I). Every data route still checks membership itself. */
 export type SessionData = { userId?: string; email?: string; isAdmin?: boolean; activeOrgId?: string } & GuestSession;
-export type OAuthState = { verifier?: string; state?: string; invite?: string; next?: string };
+export type OAuthState = { verifier?: string; state?: string; nonce?: string; invite?: string; next?: string };
 
 const base = (): Omit<SessionOptions, "cookieName"> => ({
   password: env().SESSION_SECRET,
@@ -49,7 +50,7 @@ export async function requireOrgMember(orgId: string) {
     .where(eq(firmOrgs.orgId, orgId))
     .limit(1);
   if (f) return { ...u, role: "member" as const, via: "firm" as const };
-  if (!u.isAdmin) throw new HttpError(404, "Org not found");
+  if (!(await isAdminUser(u.userId))) throw new HttpError(404, "Org not found");
   return { ...u, role: "member" as const, via: "admin" as const };
 }
 
@@ -88,11 +89,9 @@ async function isMemberOf(userId: string, orgId: string) {
   return Boolean(m);
 }
 
+/** Admins only: users.is_admin AND ADMIN_EMAILS (live). Anyone else gets 404, so admin routes aren't discoverable. */
 export async function requireAdmin() {
   const u = await requireUser();
-  const db = await adminDb();
-  const [row] = await db.select({ isAdmin: users.isAdmin, email: users.email }).from(users).where(eq(users.id, u.userId));
-  // ADMIN_EMAILS is checked live, so adding an email takes effect without that person reconnecting Xero.
-  if (!row?.isAdmin && !(row && adminEmails().includes(row.email.toLowerCase()))) throw new HttpError(403, "Admins only");
-  return u;
+  if (!(await isAdminUser(u.userId))) throw new HttpError(404, "Not found");
+  return { ...u, isAdmin: true };
 }

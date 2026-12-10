@@ -8,6 +8,8 @@ export const dynamic = "force-dynamic";
 const ERRORS: Record<string, string> = {
   access_denied: "You cancelled the Xero connection. Nothing was shared.",
   expired: "That sign-in link expired or was already used. Start again.",
+  account_conflict:
+    "This email is already linked to a different Xero login. Sign in with that Xero login, or contact us and we'll sort it out.",
   temporarily_unavailable: "Xero is busy right now. Try again in a minute.",
   server_error: "Xero had a problem finishing the connection. Try again in a minute.",
   invite_only:
