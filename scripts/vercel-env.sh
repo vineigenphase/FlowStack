@@ -17,6 +17,6 @@ for E in preview production; do
   add CRON_SECRET "$E" "$(rand 24 hex)"
   add XERO_MODE "$E" fixtures                  # switch to live once the Xero app credentials are added
   add LLM_ENABLED "$E" false
-  add ADMIN_EMAILS "$E" "svinujan10@gmail.com"
+  add ADMIN_EMAILS "$E" "${ADMIN_EMAILS:?export ADMIN_EMAILS first (comma-separated; kept out of the repo)}"
 done
 echo "Done. APP_URL is set after the first deploy, once the URL is known."

@@ -132,12 +132,13 @@ describe("unreachable pages", () => {
 describe("people verify; time makes facts stale", () => {
   it("verify from the queue → state verified, by the person, with a source", async () => {
     const item = (await listQueue({ kind: "fact_conflicting" })).find((i) => (i.ref as { app_id: string }).app_id === "pleo")!;
-    await resolveItem(item.id, "svinujan10@gmail.com", { action: "verify", field: "price_from_gbp", value: 39, source_url: "https://www.pleo.io/en/pricing" });
-    expect(await fact("pleo", "price_from_gbp")).toMatchObject({ state: "verified", value: 39, checkedBy: "svinujan10@gmail.com", sample: false });
+    await resolveItem(item.id, "admin@example.com", { action: "verify", field: "price_from_gbp", value: 39, source_url: "https://www.pleo.io/en/pricing" });
+    expect(await fact("pleo", "price_from_gbp")).toMatchObject({ state: "verified", value: 39, checkedBy: "admin@example.com", sample: false });
   });
 
   it("facts not confirmed in 90 days go stale and open fact_stale", async () => {
-    const n = await markStale(new Date("2027-03-01T00:00:00Z"));
+    // 100 days from now, so facts the crawl just checked are past the 90-day limit (a fixed date stopped working in Dec 2026).
+    const n = await markStale(new Date(Date.now() + 100 * 86_400_000));
     expect(n).toBeGreaterThan(0);
     expect((await fact("pleo", "price_from_gbp")).state).toBe("stale");
     const db = await adminDb();

@@ -34,6 +34,8 @@ const EnvSchema = z.object({
   LLM_ENABLED: bool,
   ANTHROPIC_API_KEY: z.string().optional().default(""),
   TAVILY_API_KEY: z.string().optional().default(""),
+  /** Optional contact in the crawler's User-Agent: a role address or URL, never a person's own email. */
+  CRAWL_CONTACT: z.string().optional().default(""),
   CRON_SECRET: z.string().optional().default(""),
   SENTRY_DSN: z.string().optional().default(""),
   HIGH_BAND: num(0.1),

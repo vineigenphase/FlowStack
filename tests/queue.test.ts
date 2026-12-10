@@ -60,14 +60,14 @@ describe("resolveItem", () => {
   it("account_mapping: confirming a category flips the line from queued to a computed state", async () => {
     expect((await latestFlag("pl:999"))!.state).toBe("queued");
     const item = await open("account_mapping");
-    const out = await resolveItem(item.id, "svinujan10@gmail.com", { action: "map", category: "office_general" });
+    const out = await resolveItem(item.id, "admin@example.com", { action: "map", category: "office_general" });
     expect(out.recomputed).toBe(true);
     const after = (await latestFlag("pl:999"))!;
     expect(after.state).not.toBe("queued");
     expect(after.ruleId).toBe("card_spend"); // office_general → card_spend rule
     const db = await adminDb();
     const [a] = await db.select().from(auditLog).where(eq(auditLog.action, "queue.done.account_mapping")).orderBy(desc(auditLog.id)).limit(1);
-    expect(a!.actor).toBe("svinujan10@gmail.com");
+    expect(a!.actor).toBe("admin@example.com");
   });
 
   it("refuses an action that doesn't fit the kind, and a second resolution", async () => {
