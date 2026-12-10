@@ -45,6 +45,30 @@ export const users = pgTable("users", {
   createdAt: ts("created_at").notNull().defaultNow(),
 });
 
+/**
+ * Server-side session records (SECURITY-BUILD §1.3). The fs_session cookie carries only the id (sealed); every request
+ * checks the record isn't revoked or past its idle/absolute limit. Owner connection only: no grant to the app role.
+ */
+export const sessions = pgTable(
+  "sessions",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    createdAt: ts("created_at").notNull().defaultNow(),
+    lastSeenAt: ts("last_seen_at").notNull().defaultNow(),
+    /** Last admin action; admin rights lapse after ADMIN_IDLE_MIN without one (re-auth). */
+    adminSeenAt: ts("admin_seen_at"),
+    ipHash: text("ip_hash"),
+    /** Browser family only (lib/audit uaFamily). */
+    ua: text("ua"),
+    revokedAt: ts("revoked_at"),
+    revokeReason: text("revoke_reason"),
+  },
+  (t) => [index("sessions_user").on(t.userId, t.revokedAt)],
+);
+
 export const orgs = pgTable("orgs", {
   id: uuid("id").primaryKey().defaultRandom(),
   name: text("name").notNull(),

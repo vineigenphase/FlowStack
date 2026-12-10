@@ -190,6 +190,13 @@
       "when": 1796902997686,
       "tag": "0026_security_identity",
       "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1796904636645,
+      "tag": "0027_security_sessions",
+      "breakpoints": true
     }
   ]
 }

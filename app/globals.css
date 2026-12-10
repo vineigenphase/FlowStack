@@ -186,6 +186,7 @@ td a { font-weight: 600; }
 .card-actions { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-top: 4px; }
 .post-button { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .inline-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.signout-form { display: inline; margin: 0; }
 .inline-form input, .inline-form select, .stack-form input, .stack-form select, .stack-form textarea {
   font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 8px 10px; max-width: 100%;
 }

@@ -5,31 +5,97 @@ import { firmMembers, firmOrgs, orgMembers } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
 import { env } from "@/lib/env";
 import { isAdminUser } from "@/lib/auth/admin";
+import { adminFresh, checkSession, createSession, revokeSession, touchAdmin, type SessionRow } from "@/lib/auth/sessions";
 import { HttpError } from "@/lib/api";
 import { guestReader, type GuestSession, type Reader } from "@/lib/demo";
 
-/** activeOrgId: the business last switched to (v1.1 I). Every data route still checks membership itself. */
-export type SessionData = { userId?: string; email?: string; isAdmin?: boolean; activeOrgId?: string } & GuestSession;
+/**
+ * sid: the server-side session record (SECURITY-BUILD §1.3); userId must match it. activeOrgId: the business last
+ * switched to (v1.1 I). Every data route still checks membership itself.
+ */
+export type SessionData = { sid?: string; userId?: string; email?: string; isAdmin?: boolean; activeOrgId?: string } & GuestSession;
 export type OAuthState = { verifier?: string; state?: string; nonce?: string; invite?: string; next?: string };
+
+/** Secure cookies everywhere except a plain-http localhost dev server. */
+export function secureCookies(appUrl: string = env().APP_URL): boolean {
+  return !/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/|$)/.test(appUrl);
+}
+
+/** `__Host-` prefix when Secure: the browser then insists on Secure, Path=/ and no Domain. */
+export function cookieName(name: "fs_session" | "fs_oauth", appUrl?: string): string {
+  return secureCookies(appUrl) ? `__Host-${name}` : name;
+}
 
 const base = (): Omit<SessionOptions, "cookieName"> => ({
   password: env().SESSION_SECRET,
-  cookieOptions: { httpOnly: true, sameSite: "lax", secure: env().NODE_ENV === "production", path: "/" },
+  cookieOptions: { httpOnly: true, sameSite: "lax", secure: secureCookies(), path: "/" },
 });
 
-export async function getSession() {
-  return getIronSession<SessionData>(await cookies(), { ...base(), cookieName: "fs_session" });
+async function rawSession() {
+  // The cookie lives no longer than the longest session; the record decides sooner (idle, revoked).
+  return getIronSession<SessionData>(await cookies(), { ...base(), cookieName: cookieName("fs_session"), ttl: env().SESSION_ABS_HOURS * 3600 });
 }
 
-/** Short-lived cookie holding the PKCE verifier and state between /start and /callback. */
+/**
+ * The session for this request, already checked against its server-side record. If the record is missing, revoked,
+ * idle too long, past its absolute limit or for another user, the user fields are dropped (the visitor is signed out;
+ * a /demo guest part survives). The cookie is rewritten where Next allows it (route handlers), and ignored elsewhere.
+ */
+export async function getSession() {
+  return (await getSessionInfo()).s;
+}
+
+export async function getSessionInfo(): Promise<{ s: Awaited<ReturnType<typeof rawSession>>; row: SessionRow | null }> {
+  const s = await rawSession();
+  if (!s.userId) return { s, row: null };
+  const check = s.sid ? await checkSession(s.sid, s.userId) : ({ ok: false, reason: "missing" } as const);
+  if (check.ok) return { s, row: check.row };
+  delete s.sid;
+  delete s.userId;
+  delete s.email;
+  delete s.isAdmin;
+  delete s.activeOrgId;
+  try {
+    await s.save();
+  } catch {
+    // Server components can't set cookies; the dropped fields still apply to this request.
+  }
+  return { s, row: null };
+}
+
+/**
+ * Sign-in (SECURITY-BUILD §1.2 step 6, session fixation): the old session (record and cookie, guest part included) is
+ * thrown away and a new record is created; nothing is upgraded in place.
+ */
+export async function startUserSession(user: { id: string; email: string }, isAdmin: boolean, req?: Request, activeOrgId?: string) {
+  const old = await rawSession();
+  if (old.sid) await revokeSession(old.sid, "replaced_at_sign_in");
+  old.destroy();
+  const row = await createSession(user.id, req);
+  const s = await rawSession();
+  // Whatever the cookie store still reports for this request, start from nothing.
+  for (const k of Object.keys(s) as (keyof SessionData)[]) delete s[k];
+  Object.assign(s, { sid: row.id, userId: user.id, email: user.email, isAdmin, ...(activeOrgId ? { activeOrgId } : {}) });
+  await s.save();
+  return row;
+}
+
+/** Sign out this browser: revoke the record and clear the cookie. */
+export async function endSession(reason = "sign_out") {
+  const s = await rawSession();
+  if (s.sid) await revokeSession(s.sid, reason);
+  s.destroy();
+}
+
+/** Short-lived cookie holding the PKCE verifier, state and nonce between /start and /callback. */
 export async function getOAuthState() {
-  return getIronSession<OAuthState>(await cookies(), { ...base(), cookieName: "fs_oauth", ttl: 600 });
+  return getIronSession<OAuthState>(await cookies(), { ...base(), cookieName: cookieName("fs_oauth"), ttl: 600 });
 }
 
 export async function requireUser() {
   const s = await getSession();
   if (!s.userId) throw new HttpError(401, "Sign in with Xero first");
-  return { userId: s.userId, email: s.email ?? "", isAdmin: Boolean(s.isAdmin) };
+  return { userId: s.userId, email: s.email ?? "", isAdmin: Boolean(s.isAdmin), sid: s.sid! };
 }
 
 /** The signed-in user must be a member of this org (checked on the owner connection; RLS scopes the data after). */
@@ -89,9 +155,22 @@ async function isMemberOf(userId: string, orgId: string) {
   return Boolean(m);
 }
 
-/** Admins only: users.is_admin AND ADMIN_EMAILS (live). Anyone else gets 404, so admin routes aren't discoverable. */
+/** An admin whose admin session is too old or idle: they must sign in with Xero again (SECURITY-BUILD §1.3). */
+export class AdminReauthError extends HttpError {
+  constructor() {
+    super(404, "Not found");
+  }
+}
+
+/**
+ * Admins only: users.is_admin AND ADMIN_EMAILS (live), on a session under ADMIN_ABS_HOURS old with an admin action
+ * in the last ADMIN_IDLE_MIN. Anyone else gets 404, so admin routes aren't discoverable.
+ */
 export async function requireAdmin() {
-  const u = await requireUser();
-  if (!(await isAdminUser(u.userId))) throw new HttpError(404, "Not found");
-  return { ...u, isAdmin: true };
+  const { s, row } = await getSessionInfo();
+  if (!s.userId || !row) throw new HttpError(401, "Sign in with Xero first");
+  if (!(await isAdminUser(s.userId))) throw new HttpError(404, "Not found");
+  if (!adminFresh(row)) throw new AdminReauthError();
+  await touchAdmin(row);
+  return { userId: s.userId, email: s.email ?? "", isAdmin: true, sid: row.id };
 }

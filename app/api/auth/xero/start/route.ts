@@ -32,7 +32,7 @@ async function start(req: NextRequest) {
   // Where to land after sign-in (e.g. an /admin page). Same-site paths only.
   s.next = safeNext(q.get("next"));
   await s.save();
-  return NextResponse.redirect(authorizeUrl(p), 302);
+  return NextResponse.redirect(authorizeUrl({ ...p, promptLogin: q.get("reauth") === "1" }), 302);
 }
 
 export const GET = handle(start);

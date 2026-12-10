@@ -3,7 +3,7 @@ import { NextResponse, after, type NextRequest } from "next/server";
 import { handle } from "@/lib/api";
 import { env } from "@/lib/env";
 import { log } from "@/lib/log";
-import { getOAuthState, getSession } from "@/lib/auth/session";
+import { getOAuthState, startUserSession } from "@/lib/auth/session";
 import { completeConnect, IdentityConflictError } from "@/lib/auth/connect";
 import { adminByRow } from "@/lib/auth/admin";
 import { audit } from "@/lib/audit";
@@ -92,12 +92,8 @@ export const GET = handle(async (req: NextRequest) => {
     detail: { matched, orgs: orgIds.length, ...(authEventId ? { xero_auth_event_id: authEventId } : {}) },
   });
 
-  const s = await getSession();
-  s.userId = user.id;
-  s.email = user.email;
-  s.isAdmin = isAdmin;
-  if (orgIds[0]) s.activeOrgId = orgIds[0];
-  await s.save();
+  // Session fixation: the old session is discarded and a new record + cookie are issued (§1.2 step 6).
+  await startUserSession(user, isAdmin, req, orgIds[0]);
 
   // First refresh (NEXT-STEPS P0.3): runs are created now, their steps run after the response, and the user
   // watches them on /connect/progress.

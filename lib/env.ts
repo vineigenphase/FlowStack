@@ -30,6 +30,13 @@ const EnvSchema = z.object({
     ),
   TOKEN_ENC_KEY: z.string().optional().default(""),
   SESSION_SECRET: z.string().optional().default(""),
+  /** Session lifetimes (SECURITY-BUILD §1.3, PROPOSED until the owner confirms). */
+  SESSION_IDLE_MIN: num(480),
+  SESSION_ABS_HOURS: num(168),
+  ADMIN_IDLE_MIN: num(30),
+  ADMIN_ABS_HOURS: num(12),
+  /** Send prompt=login when an admin re-authenticates. Xero doesn't advertise prompt support: test before turning on. */
+  XERO_PROMPT_LOGIN: bool,
   /** HMAC salt for IP hashes in audit rows (SECURITY-BUILD §5.1). Unset → no IP data is stored at all. */
   IP_HASH_SALT: z.string().optional().default(""),
   ADMIN_EMAILS: z.string().default(""),
@@ -99,11 +106,20 @@ export function resetEnv() {
   cached = null;
 }
 
+/** /api/dev/login works only here: never in production, only with fixture data. */
+export function devLoginAllowed(e: Env = env()): boolean {
+  return e.NODE_ENV !== "production" && e.XERO_MODE === "fixtures";
+}
+
+export const DEV_LOGIN_EMAIL = "dev@localhost";
+
 export function adminEmails(): string[] {
-  return env()
+  const list = env()
     .ADMIN_EMAILS.split(",")
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean);
+  // Local fixture mode with no list: the dev-login user is the admin (unreachable wherever dev login is refused).
+  return list.length === 0 && devLoginAllowed() ? [DEV_LOGIN_EMAIL] : list;
 }
 
 /** Scopes we request; guarded so a write scope can never slip in. */

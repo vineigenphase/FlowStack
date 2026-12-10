@@ -19,7 +19,7 @@ vi.mock("@/lib/auth/session", () => ({
     get next() { return oauth.next; },
     destroy: () => { oauth.destroyed++; },
   }),
-  getSession: async () => ({ save: async () => {} }),
+  startUserSession: async () => ({ id: "sess-1" }),
 }));
 vi.mock("@/lib/auth/connect", async (orig) => ({
   ...(await orig<typeof import("@/lib/auth/connect")>()),

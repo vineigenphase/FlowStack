@@ -26,7 +26,7 @@ export function newPkce() {
   return { verifier, challenge, state, nonce };
 }
 
-export function authorizeUrl(p: { state: string; challenge: string; nonce: string }) {
+export function authorizeUrl(p: { state: string; challenge: string; nonce: string; promptLogin?: boolean }) {
   const e = env();
   const u = new URL(AUTHORIZE_URL);
   u.searchParams.set("response_type", "code");
@@ -37,6 +37,9 @@ export function authorizeUrl(p: { state: string; challenge: string; nonce: strin
   u.searchParams.set("nonce", p.nonce);
   u.searchParams.set("code_challenge", p.challenge);
   u.searchParams.set("code_challenge_method", "S256");
+  // Admin re-auth asks Xero to show its login again. Xero's discovery document doesn't list prompt values, so this is
+  // only sent when XERO_PROMPT_LOGIN is on (NOTES: security build log).
+  if (p.promptLogin && e.XERO_PROMPT_LOGIN) u.searchParams.set("prompt", "login");
   return u.toString();
 }
 
