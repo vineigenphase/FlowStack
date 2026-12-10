@@ -117,6 +117,8 @@ export const xeroConnections = pgTable("xero_connections", {
   grantKey: text("grant_key").notNull(),
   encAccess: bytea("enc_access"),
   encRefresh: bytea("enc_refresh"),
+  /** Which TOKEN_ENC_KEYS version sealed enc_access/enc_refresh (SECURITY-BUILD §1.4). */
+  keyVersion: integer("key_version").notNull().default(1),
   expiresAt: ts("expires_at"),
   scopes: text("scopes").array().notNull().default([]),
   status: text("status", { enum: ["active", "revoked", "error"] }).notNull().default("active"),

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { env, isDeployed, missingForDeploy } from "@/lib/env";
+import { env, isDeployed, missingForDeploy, tokenKeysOk } from "@/lib/env";
 import { pingDb } from "@/lib/db/client";
 
 export const dynamic = "force-dynamic";
@@ -16,7 +16,7 @@ export async function GET() {
   const config = {
     xero_mode: e.XERO_MODE,
     xero_client: Boolean(e.XERO_CLIENT_ID && e.XERO_CLIENT_SECRET),
-    token_key: Buffer.from(e.TOKEN_ENC_KEY || "", "base64").length === 32,
+    token_key: tokenKeysOk(e),
     session_secret: e.SESSION_SECRET.length >= 32,
     llm: e.LLM_ENABLED,
     database: e.DATABASE_URL ? "postgres" : "pglite",

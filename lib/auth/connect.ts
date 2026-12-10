@@ -7,7 +7,7 @@ import { and, count, eq, ne } from "drizzle-orm";
 import { orgMembers, orgs, users, xeroConnections } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
 import { env } from "@/lib/env";
-import { seal } from "@/lib/crypto";
+import { currentKeyVersion, open, seal } from "@/lib/crypto";
 import {
   deleteConnection,
   exchangeCode,
@@ -17,7 +17,6 @@ import {
   type XeroIdentity,
 } from "@/lib/xero/oauth";
 import { getAccessToken } from "@/lib/xero/tokens";
-import { open } from "@/lib/crypto";
 import { AccessDeniedError, checkAccess, type Access } from "@/lib/access";
 
 /** The Xero identity doesn't match the account it claims (owner decision 10 Dec 2026). Refused and audit-logged. */
@@ -89,6 +88,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
   const grantKey = randomUUID();
   const encAccess = await seal(tokens.access_token);
   const encRefresh = await seal(tokens.refresh_token);
+  const keyVersion = currentKeyVersion();
   const expiresAt = new Date(Date.now() + tokens.expires_in * 1000);
   const scopes = tokens.scope?.split(" ") ?? [];
 
@@ -122,7 +122,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
         orgId = existing.orgId;
         await tx
           .update(xeroConnections)
-          .set({ connectionId: t.id, grantKey, encAccess, encRefresh, expiresAt, scopes, status: "active", lastError: null, updatedAt: new Date() })
+          .set({ connectionId: t.id, grantKey, encAccess, encRefresh, keyVersion, expiresAt, scopes, status: "active", lastError: null, updatedAt: new Date() })
           .where(eq(xeroConnections.id, existing.id));
       } else if (used >= cap) {
         // Over the cap: don't take on a new business. Reconnecting one we already have always works.
@@ -133,7 +133,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
         const [o] = await tx.insert(orgs).values({ name: t.tenantName ?? "Xero organisation", designPartner: access.tester }).returning();
         orgId = o!.id;
         created.push(orgId);
-        await tx.insert(xeroConnections).values({ orgId, tenantId: t.tenantId, connectionId: t.id, grantKey, encAccess, encRefresh, expiresAt, scopes });
+        await tx.insert(xeroConnections).values({ orgId, tenantId: t.tenantId, connectionId: t.id, grantKey, encAccess, encRefresh, keyVersion, expiresAt, scopes });
       }
       await tx.insert(orgMembers).values({ orgId, userId: user!.id, role: existing ? "member" : "owner" }).onConflictDoNothing();
       orgIds.push(orgId);
@@ -162,7 +162,7 @@ export async function disconnectOrg(orgId: string, deps: { fetchImpl?: typeof fe
       .select({ id: xeroConnections.id })
       .from(xeroConnections)
       .where(and(eq(xeroConnections.grantKey, c.grantKey), ne(xeroConnections.id, c.id), eq(xeroConnections.status, "active")));
-    if (!siblings.length && c.encRefresh) await revokeRefreshToken(await open(c.encRefresh), deps.fetchImpl);
+    if (!siblings.length && c.encRefresh) await revokeRefreshToken(await open(c.encRefresh, c.keyVersion), deps.fetchImpl);
   } catch {
     // Xero-side cleanup is best effort; our copy of the tokens is deleted regardless.
   }

@@ -13,7 +13,7 @@ describe("missingForDeploy", () => {
   it("names every setting a deployed environment can't run without", () => {
     process.env = { NODE_ENV: "production", XERO_MODE: "live" } as NodeJS.ProcessEnv;
     resetEnv();
-    expect(missingForDeploy(env())).toEqual(["DATABASE_URL", "TOKEN_ENC_KEY", "SESSION_SECRET", "CRON_SECRET", "XERO_CLIENT_ID/XERO_CLIENT_SECRET", "APP_URL (https)"]);
+    expect(missingForDeploy(env())).toEqual(["DATABASE_URL", "TOKEN_ENC_KEYS", "SESSION_SECRET", "CRON_SECRET", "XERO_CLIENT_ID/XERO_CLIENT_SECRET", "APP_URL (https)"]);
   });
   it("passes with a complete set", () => {
     process.env = {
