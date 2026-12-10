@@ -550,3 +550,16 @@ ENGINE-V2.md (owner, 22 Nov) saved in the repo as received. It wins over the oth
 - `/admin` is the front door: admins go to `/admin/links`; anyone else gets "Sign in with Xero", which returns to the page they came from (`?next=`, same-site paths only, carried in the OAuth cookie). Every `/admin/*` page shows the same block instead of a dead end; a signed-in non-admin sees which email they're on.
 - `requireAdmin` also checks `ADMIN_EMAILS` live, so a new admin email works without reconnecting Xero. The list itself lives only in Vercel (Production + Preview), not in the repo.
 - Sign-in is still Xero-only: an admin needs a Xero login under that email with at least one organisation (the free Demo Company counts). Preview has no Xero app keys, so sign-in only works on production until XERO_CLIENT_ID/SECRET and a preview redirect URI are added there.
+
+## Security build log (SECURITY-BUILD.md, from 10 Dec 2026)
+
+Branch `security` off `hotfix/open-redirect` (= main c1dd2e9 + 84524df). Not merged by me; no script touches production. Evidence pack in `docs/security/`.
+
+### Owner decisions and corrections to the spec (10 Dec 2026)
+- **Phase 0** gap report: `docs/security/gap-report.md`.
+- **Hotfix first** (`hotfix/open-redirect`, 84524df; owner merges): `safeNext` let `/\t/evil.com` and `/\n/evil.com` through, so the post-sign-in 302 could land on another site. Fixed, and the callback re-checks the origin of every redirect.
+- **Account matching** (correction: the spec assumed identity was already keyed on `xero_userid`). Use a nullable `users.xero_user_id` with a unique index. At sign-in, look up by `xero_userid` first; fall back to email only when that user's `xero_user_id` is still empty, then fill it in. Never overwrite a stored `xero_user_id` with a different one: refuse the sign-in and audit-log it. No backfill script against production: prod users fill it in at their next sign-in after the merge. Checks run on the preview DB only.
+- **Admin** (correction: was `is_admin` OR `ADMIN_EMAILS`, and sign-in set `is_admin` from the email). Now both are required, and sign-in never sets `is_admin`. An admin sets it once, with an audit row.
+- **Deletion** (correction: the spec called 24-hour deletion of disconnected orgs' data "built"; it isn't). Tokens were wiped but the data wasn't, even though `/connect` promises "we delete your data when you do". Built in Phase 3, with a test.
+- Until the owner decides: session lifetimes as proposed in §1.3, secretbox kept (meets S1), Postgres rate limits.
+- `tests/crawl.test.ts` "facts go stale" hard-coded `2027-03-01`, which stopped being 90 days after "now" around 1 Dec 2026, so it fails on main too. Changed to a date relative to now.
