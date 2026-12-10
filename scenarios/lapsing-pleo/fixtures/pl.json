@@ -1,0 +1,343 @@
+{
+ "Reports": [
+  {
+   "ReportID": "ProfitAndLoss",
+   "ReportName": "Profit and Loss",
+   "ReportType": "ProfitAndLoss",
+   "ReportTitles": [
+    "Profit & Loss",
+    "Tidewater Events Ltd (sample)",
+    "1 April 2026 to 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "31 Oct 26"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Income",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Event Revenue",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "980000.00",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Income"
+        },
+        {
+         "Value": "980000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Cost of Sales",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Venue and Catering Costs",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "350000.00",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Cost of Sales"
+        },
+        {
+         "Value": "350000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Gross Profit"
+        },
+        {
+         "Value": "630000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Operating Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Advertising & Marketing",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Entertainment",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "17500.00",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Rent",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "38500.00",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Wages and Salaries",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "266000.00",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers Pensions",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7700.00",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1183.00",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Travel - National",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Operating Expenses"
+        },
+        {
+         "Value": "414883.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Profit"
+        },
+        {
+         "Value": "215117.00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

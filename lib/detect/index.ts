@@ -16,7 +16,7 @@ import { rulesFile } from "@/lib/catalog/load";
 import { apps as catalogApps } from "@/lib/catalog/load";
 import { enqueueAll, type QueueItem } from "@/lib/queue/enqueue";
 import type { XeroClient } from "@/lib/xero/client";
-import { CHANGED_BILL_STATUSES, bills, spendTransactions } from "@/lib/xero/endpoints";
+import { CHANGED_BILL_STATUSES, billLines, bills, spendTransactions } from "@/lib/xero/endpoints";
 import { monthsBack } from "@/lib/sync/periods";
 import { SpendAggregator, monthOf, type SupplierHints } from "./aggregate";
 import { matchSupplier, type Fingerprint, type Match } from "./match";
@@ -60,6 +60,26 @@ export async function rebuildFrom(c: XeroClient, since: string, cursor: Date | n
   return m > since ? m : since;
 }
 
+/**
+ * ENGINE-V2 Phase 4 (S8), pure: unmatched bill suppliers that look like a subscription (billed in enough months, small
+ * monthly amounts) and whose account codes we don't know yet. Thresholds: rules.yaml → bill_lines_probe.
+ */
+export function probeContacts(rows: { contactId: string; nameNorm: string; month: string; amount: number; source: string }[], hints: SupplierHints, fps: Fingerprint[]): string[] {
+  const p = rulesFile().bill_lines_probe;
+  const byContact = new Map<string, { norm: string; months: Map<string, number> }>();
+  for (const r of rows) {
+    if (r.source !== "bill" || hints.get(r.contactId)?.accountCodes.size) continue;
+    const c = byContact.get(r.contactId) ?? { norm: r.nameNorm, months: new Map<string, number>() };
+    c.months.set(r.month, (c.months.get(r.month) ?? 0) + r.amount);
+    byContact.set(r.contactId, c);
+  }
+  return [...byContact]
+    .filter(([, c]) => c.months.size >= p.min_months && [...c.months.values()].reduce((a, b) => a + b, 0) / c.months.size <= p.max_monthly_gbp && !matchSupplier(c.norm, fps))
+    .sort(([, a], [, b]) => b.months.size - a.months.size)
+    .slice(0, p.max_contacts)
+    .map(([id]) => id);
+}
+
 export async function syncAppsInUse(orgId: string, client: XeroClient, opts: { asAt: string; now?: Date }) {
   const started = opts.now ?? new Date();
   // v1.1 C: 13 months, so an annual app shows two payments.
@@ -80,6 +100,11 @@ export async function syncAppsInUse(orgId: string, client: XeroClient, opts: { a
     for await (const page of bills(client, fromDate)) agg.addBills(page);
     for await (const page of spendTransactions(client, fromDate)) agg.addSpend(page);
     const rows = agg.result();
+    const probe = probeContacts(rows, agg.hints, catalogFingerprints());
+    if (probe.length) {
+      const lines = await billLines(client, probe, new Date(monthsBack(opts.asAt, rulesFile().bill_lines_probe.months_back) + "T00:00:00Z"));
+      if (lines) agg.addBillLines(lines.filter((b) => probe.includes(b.Contact.ContactID)));
+    }
     // Partial rebuild: hints only cover the rebuilt months, which is enough to raise new unknown suppliers.
     hints = agg.hints;
     await withOrg(orgId, async (tx) => {

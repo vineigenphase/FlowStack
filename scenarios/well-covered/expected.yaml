@@ -1,0 +1,22 @@
+# Golden answers for S4 well-covered (SAMPLE): the false-positive check.
+id: well-covered
+sample: true
+now: "2026-11-04T10:00:00Z"
+must_not_flag:
+  - pl:477    # Wages and Salaries         (BrightPay)
+  - pl:478    # Employers National Insurance (BrightPay)
+  - pl:479    # Employers Pensions         (BrightPay)
+  - bs:825    # PAYE & NI Payable          (BrightPay)
+  - cf:825
+  - bs:800    # Accounts Payable           (Dext, Pleo)
+  - cf:800
+  - pl:400    # Advertising & Marketing    (Pleo)
+  - pl:429    # General Expenses           (Pleo)
+  - pl:485    # Software Subscriptions     (Pleo)
+  - pl:493    # Travel - National          (Pleo)
+apps:
+  - { app: dext, state: active, present: true }
+  - { app: pleo, state: active, present: true }
+  - { app: brightpay, state: active, present: true }
+no_queue: [unknown_supplier, fingerprint_check]
+min_candidates: 3

@@ -88,6 +88,10 @@ export const RulesFile = z.object({
   lifecycle: z.object({ leeway_days: z.number().int().min(0).max(60).default(7) }).default({ leeway_days: 7 }),
   /** Round-2 3c (10 Nov): one month holding this share of the year-to-date value marks a possible one-off. */
   one_off: z.object({ concentration: z.number().min(0.3).max(1).default(0.6), min_months: z.number().int().min(2).default(3) }).default({ concentration: 0.6, min_months: 3 }),
+  /** ENGINE-V2 Phase 4 (S8): which unmatched bill suppliers get one line-item lookup to find their account codes. */
+  bill_lines_probe: z
+    .object({ min_months: z.number().int().min(2).default(3), max_monthly_gbp: z.number().positive().default(2000), max_contacts: z.number().int().min(1).max(100).default(50), months_back: z.number().int().min(1).max(6).default(2) })
+    .default({ min_months: 3, max_monthly_gbp: 2000, max_contacts: 50, months_back: 2 }),
 });
 
 export const App = z.object({

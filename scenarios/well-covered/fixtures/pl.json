@@ -1,0 +1,326 @@
+{
+ "Reports": [
+  {
+   "ReportID": "ProfitAndLoss",
+   "ReportName": "Profit and Loss",
+   "ReportType": "ProfitAndLoss",
+   "ReportTitles": [
+    "Profit & Loss",
+    "Quillstone Consulting Ltd (sample)",
+    "1 April 2026 to 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "31 Oct 26"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Income",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Consulting Fees",
+         "Attributes": [
+          {
+           "Value": "47368dee-aa96-470e-ac01-1433af1e65b4",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "840000.00",
+         "Attributes": [
+          {
+           "Value": "47368dee-aa96-470e-ac01-1433af1e65b4",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Income"
+        },
+        {
+         "Value": "840000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Gross Profit"
+        },
+        {
+         "Value": "840000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Operating Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Advertising & Marketing",
+         "Attributes": [
+          {
+           "Value": "b76d745d-e7f6-4194-ab56-2d9e673a4457",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "17500.00",
+         "Attributes": [
+          {
+           "Value": "b76d745d-e7f6-4194-ab56-2d9e673a4457",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "General Expenses",
+         "Attributes": [
+          {
+           "Value": "8cb359eb-6cad-4f3f-ab0e-a1fe607fb80c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "5600.00",
+         "Attributes": [
+          {
+           "Value": "8cb359eb-6cad-4f3f-ab0e-a1fe607fb80c",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Rent",
+         "Attributes": [
+          {
+           "Value": "008bd001-ec8f-40c8-a44c-0c454a9660b9",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "42000.00",
+         "Attributes": [
+          {
+           "Value": "008bd001-ec8f-40c8-a44c-0c454a9660b9",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Wages and Salaries",
+         "Attributes": [
+          {
+           "Value": "bec303ec-3ab7-46f3-a902-234cd241babd",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "385000.00",
+         "Attributes": [
+          {
+           "Value": "bec303ec-3ab7-46f3-a902-234cd241babd",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance",
+         "Attributes": [
+          {
+           "Value": "1c631912-21e1-4baa-af4b-6fcb6e7fa4c0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "42000.00",
+         "Attributes": [
+          {
+           "Value": "1c631912-21e1-4baa-af4b-6fcb6e7fa4c0",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers Pensions",
+         "Attributes": [
+          {
+           "Value": "46a42f60-70b5-441a-af19-402decf515c7",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "11900.00",
+         "Attributes": [
+          {
+           "Value": "46a42f60-70b5-441a-af19-402decf515c7",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions",
+         "Attributes": [
+          {
+           "Value": "70eada92-548f-40f0-aee0-743f583adc4d",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1533.00",
+         "Attributes": [
+          {
+           "Value": "70eada92-548f-40f0-aee0-743f583adc4d",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Telephone & Internet",
+         "Attributes": [
+          {
+           "Value": "a42cebed-9370-476a-a908-6a21d02af630",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2100.00",
+         "Attributes": [
+          {
+           "Value": "a42cebed-9370-476a-a908-6a21d02af630",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Travel - National",
+         "Attributes": [
+          {
+           "Value": "b1775dcd-9823-44e8-a956-36df78abe47c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "24500.00",
+         "Attributes": [
+          {
+           "Value": "b1775dcd-9823-44e8-a956-36df78abe47c",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Operating Expenses"
+        },
+        {
+         "Value": "532133.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Profit"
+        },
+        {
+         "Value": "307867.00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

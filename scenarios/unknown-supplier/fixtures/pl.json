@@ -1,0 +1,234 @@
+{
+ "Reports": [
+  {
+   "ReportID": "ProfitAndLoss",
+   "ReportName": "Profit and Loss",
+   "ReportType": "ProfitAndLoss",
+   "ReportTitles": [
+    "Profit & Loss",
+    "Pennant Robotics Ltd (sample)",
+    "1 April 2026 to 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "31 Oct 26"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Income",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Sales",
+         "Attributes": [
+          {
+           "Value": "a877df60-8e2d-4a99-a105-c709310b481a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "665000.00",
+         "Attributes": [
+          {
+           "Value": "a877df60-8e2d-4a99-a105-c709310b481a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Income"
+        },
+        {
+         "Value": "665000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Gross Profit"
+        },
+        {
+         "Value": "665000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Operating Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Rent",
+         "Attributes": [
+          {
+           "Value": "0d6dfea7-cad3-468c-a001-58435a165db8",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "31500.00",
+         "Attributes": [
+          {
+           "Value": "0d6dfea7-cad3-468c-a001-58435a165db8",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Wages and Salaries",
+         "Attributes": [
+          {
+           "Value": "ee5491e0-e5f2-4f5c-ad6c-c82cb0e32ab6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "294000.00",
+         "Attributes": [
+          {
+           "Value": "ee5491e0-e5f2-4f5c-ad6c-c82cb0e32ab6",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance",
+         "Attributes": [
+          {
+           "Value": "aa994be6-3aea-4cd2-ac62-f0cae1f0195b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "31500.00",
+         "Attributes": [
+          {
+           "Value": "aa994be6-3aea-4cd2-ac62-f0cae1f0195b",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers Pensions",
+         "Attributes": [
+          {
+           "Value": "ffb89158-847e-4c80-a226-e2d9bdb98db2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9100.00",
+         "Attributes": [
+          {
+           "Value": "ffb89158-847e-4c80-a226-e2d9bdb98db2",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions",
+         "Attributes": [
+          {
+           "Value": "31d59183-209c-4545-ace3-e43b7b0f5cd2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1106.00",
+         "Attributes": [
+          {
+           "Value": "31d59183-209c-4545-ace3-e43b7b0f5cd2",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Operating Expenses"
+        },
+        {
+         "Value": "367206.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Profit"
+        },
+        {
+         "Value": "297794.00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

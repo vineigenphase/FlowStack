@@ -1,0 +1,375 @@
+{
+ "Reports": [
+  {
+   "ReportID": "BalanceSheet",
+   "ReportName": "Balance Sheet",
+   "ReportType": "BalanceSheet",
+   "ReportTitles": [
+    "Balance Sheet",
+    "Brightside Homeware Ltd (sample)",
+    "As at 31 Mar 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "31 Mar 2026"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Assets",
+     "Rows": []
+    },
+    {
+     "RowType": "Section",
+     "Title": "Bank",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Business Bank Account",
+         "Attributes": [
+          {
+           "Value": "a152f5bb-3153-4a44-a036-7bd77be3193a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "356916.87",
+         "Attributes": [
+          {
+           "Value": "a152f5bb-3153-4a44-a036-7bd77be3193a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Bank"
+        },
+        {
+         "Value": "356916.87"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Current Assets",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Accounts Receivable",
+         "Attributes": [
+          {
+           "Value": "4a5315cd-5093-46ca-a2a7-e746eceadbcd",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7250.00",
+         "Attributes": [
+          {
+           "Value": "4a5315cd-5093-46ca-a2a7-e746eceadbcd",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Inventory",
+         "Attributes": [
+          {
+           "Value": "ef692584-dc7c-4d15-ae63-4e18c141c689",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "159051.13",
+         "Attributes": [
+          {
+           "Value": "ef692584-dc7c-4d15-ae63-4e18c141c689",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Current Assets"
+        },
+        {
+         "Value": "166301.13"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Total Assets"
+        },
+        {
+         "Value": "523218.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Liabilities",
+     "Rows": []
+    },
+    {
+     "RowType": "Section",
+     "Title": "Current Liabilities",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Accounts Payable",
+         "Attributes": [
+          {
+           "Value": "93d661de-0668-4189-a3d2-c0551cfc6a65",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "69583.33",
+         "Attributes": [
+          {
+           "Value": "93d661de-0668-4189-a3d2-c0551cfc6a65",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "VAT",
+         "Attributes": [
+          {
+           "Value": "0428b907-d3c5-488c-a385-8e041b3ef58f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "30000.00",
+         "Attributes": [
+          {
+           "Value": "0428b907-d3c5-488c-a385-8e041b3ef58f",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "PAYE & NI Payable",
+         "Attributes": [
+          {
+           "Value": "ce9b299a-635a-421b-ae6b-0771add8ad4e",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "15000.00",
+         "Attributes": [
+          {
+           "Value": "ce9b299a-635a-421b-ae6b-0771add8ad4e",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Corporation Tax Payable",
+         "Attributes": [
+          {
+           "Value": "98f9ff4f-af61-4c40-abba-6809988f8ceb",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "20000.00",
+         "Attributes": [
+          {
+           "Value": "98f9ff4f-af61-4c40-abba-6809988f8ceb",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Current Liabilities"
+        },
+        {
+         "Value": "134583.33"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Total Liabilities"
+        },
+        {
+         "Value": "134583.33"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Assets"
+        },
+        {
+         "Value": "388634.67"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Equity",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Share Capital",
+         "Attributes": [
+          {
+           "Value": "a442bed6-b51c-47eb-a4fd-781c69782cbc",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "100.00",
+         "Attributes": [
+          {
+           "Value": "a442bed6-b51c-47eb-a4fd-781c69782cbc",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Retained Earnings",
+         "Attributes": [
+          {
+           "Value": "4c2d378d-0e03-4083-a123-9f716359036c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "175808.51",
+         "Attributes": [
+          {
+           "Value": "4c2d378d-0e03-4083-a123-9f716359036c",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Current Year Earnings"
+        },
+        {
+         "Value": "212726.16"
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Equity"
+        },
+        {
+         "Value": "388634.67"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

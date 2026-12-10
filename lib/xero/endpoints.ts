@@ -107,6 +107,21 @@ export async function* bills(c: XeroClient, since: Date, ifModifiedSince?: Date,
   }
 }
 
+/**
+ * ENGINE-V2 Phase 4 (S8): the recent bills of a few suppliers WITH their lines, so their account codes are known.
+ * One page only (the caller limits how many suppliers and months, so one page holds them). Null when unavailable.
+ */
+export async function billLines(c: XeroClient, contactIds: string[], since: Date): Promise<Bill[] | null> {
+  if (!contactIds.length) return [];
+  const r = await c.get({
+    key: "invoices-lines",
+    path: "/Invoices",
+    query: { ContactIDs: contactIds.join(","), where: `Type=="ACCPAY" AND Date>=${dt(since)}`, Statuses: SPEND_BILL_STATUSES, pageSize: String(PAGE_SIZE) },
+  });
+  if (r.status === 404) return null;
+  return InvoicesResponse.parse(must(r, "invoices-lines")).Invoices;
+}
+
 /** SPEND bank transactions since `since`, one page at a time. */
 export async function* spendTransactions(c: XeroClient, since: Date, ifModifiedSince?: Date): AsyncGenerator<SpendTxn[]> {
   for (let page = 1; ; page++) {

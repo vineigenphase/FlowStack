@@ -1,0 +1,12 @@
+{
+ "Organisations": [
+  {
+   "OrganisationID": "a84806ee-7d70-4ac2-ac58-93826a659b01",
+   "Name": "Lumenfold Software Ltd (sample)",
+   "BaseCurrency": "GBP",
+   "CountryCode": "GB",
+   "FinancialYearEndDay": 31,
+   "FinancialYearEndMonth": 3
+  }
+ ]
+}

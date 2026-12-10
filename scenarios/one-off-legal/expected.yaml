@@ -1,0 +1,8 @@
+# Golden answers for S5 one-off-legal (SAMPLE).
+id: one-off-legal
+sample: true
+now: "2026-11-04T10:00:00Z"
+one_off:
+  - line: pl:441            # Legal Expenses: £40,000 in July 2026, about £300 in other months
+    max_band: low           # 6.6% of revenue is medium on materiality alone; the one-off drops it one band
+min_candidates: 3

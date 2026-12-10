@@ -54,6 +54,15 @@ export class SpendAggregator {
     } else this.agg.set(key, { contactId, contactName: name, nameNorm: normaliseName(name), month, amount, source, lastDate: day });
   }
 
+  /** Account codes from bill lines (the bill-lines probe), added to the same hints as bank-spend lines. */
+  addBillLines(rows: Bill[]) {
+    for (const b of rows) {
+      const h = this.hints.get(b.Contact.ContactID) ?? { accountCodes: new Set<string>() };
+      for (const li of b.LineItems) if (li.AccountCode) h.accountCodes.add(li.AccountCode);
+      this.hints.set(b.Contact.ContactID, h);
+    }
+  }
+
   result(): SpendAgg[] {
     return [...this.agg.values()].map((a) => ({ ...a, amount: Math.round(a.amount * 100) / 100 }));
   }

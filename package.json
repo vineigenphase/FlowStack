@@ -28,7 +28,10 @@
     "engine:coverage": "tsx scripts/engine-coverage.ts",
     "crawl:probe": "tsx scripts/probe-paths.ts",
     "queue": "tsx scripts/queue.ts",
-    "deploy:check": "tsx scripts/deploy-check.ts"
+    "deploy:check": "tsx scripts/deploy-check.ts",
+    "scenarios:build": "tsx scripts/scenarios/build.ts",
+    "scenario:offline": "tsx scripts/scenarios/offline.ts",
+    "scenario:check": "tsx scripts/scenarios/check.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",

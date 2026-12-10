@@ -202,3 +202,14 @@ lifecycle:
 one_off:
   concentration: 0.6
   min_months: 3
+
+# ---------------- Bill-lines probe (ENGINE-V2 Phase 4, scenario S8: PROPOSED 1 Dec 2026) ----------------
+# Bills come summaryOnly (no lines, no account codes), so an unknown software vendor billed by bill was never queued.
+# Suppliers that match no app, are billed in >= min_months months and average <= max_monthly_gbp a month get ONE
+# extra /Invoices call per rebuild (ContactIDs, last months_back months, with lines, at most max_contacts suppliers).
+# A supplier whose lines hit a software account goes to the review queue as unknown_supplier.
+bill_lines_probe:
+  min_months: 3
+  max_monthly_gbp: 2000
+  max_contacts: 50
+  months_back: 2

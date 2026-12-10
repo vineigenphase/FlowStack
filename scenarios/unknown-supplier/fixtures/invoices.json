@@ -1,0 +1,589 @@
+{
+ "Invoices": [
+  {
+   "InvoiceID": "0248d60f-3072-47e4-abb4-ced345311cc6",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2025-10",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "f8e6ad02-8b25-4fdd-a7e1-dd743cb6d1e5",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2025-11",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "3bad55e2-3e4c-46e4-abcd-a39fc9a41f4f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2025-12",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "abcbacb8-8565-4fef-ab04-bbb1cd4e3d75",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-01",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "ffd4174e-9642-43ee-a1b6-5c8d31c13e39",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-02",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "2450a9b5-3109-40aa-a4a4-db5bfafa1b34",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-03",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "6a02e179-85c2-466e-ac12-884d19357870",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-04",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "a0b5b265-78ea-430c-adf4-71cad144d49a",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-05",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "1a82a75c-3184-409c-a382-a3cd150a484d",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-06",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "1561e482-a4be-4f63-ae81-7d1aa076d8c2",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-07",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "783d7e41-0749-4989-aca0-34dd906865bd",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-08",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "ed30fe8b-9b3f-4a91-a533-5b7d12be88f2",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-09",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "45f25e16-402d-45c9-a31f-9c6e358252df",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "TILLFLOWLT-2026-10",
+   "Contact": {
+    "ContactID": "ef10accf-edf8-4430-ad6a-9f35ab6b03aa",
+    "Name": "Tillflow Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 79,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "c2701d4b-8f40-454f-a77a-fdbeeb41cbc0",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2025-10",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "df0182f1-37dc-45d4-ada1-c19f2bd72ce3",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2025-11",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "8167487a-946d-4f6e-a1e6-717ccb6f3eeb",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2025-12",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "ea0d6e5f-c04a-4d04-a2e6-4296c4da05f2",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-01",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "0b932e86-a262-414e-a727-92af52537f44",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-02",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "f6e385c0-7eb7-4604-acf4-1af4d8eae8d7",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-03",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "7fbd7843-d030-4a61-a4bf-73269a85cb32",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-04",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "08c7eda7-4309-4f42-a48c-2b66a5f25775",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-05",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "b90b8483-9f49-4200-ad1e-5013bd78269f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-06",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "1fc8b6df-36db-4848-afaa-1928e29fb442",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-07",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "1d2fa3e1-064f-4c64-a067-7fba2e524dcd",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-08",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "62a114ca-94b4-4a2e-a37f-cf24b37d9b37",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-09",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "490a1701-3286-4aaa-a921-720a7c76693e",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-10",
+   "Contact": {
+    "ContactID": "b1997b9c-5ae2-4cb4-aec1-26c3e78bc51e",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "abe95aa0-e9a7-46c3-a486-a63759f8053e",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-10",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "b787b9e0-9bb4-41a8-ab56-50554163d098",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-11",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "72b6c371-f1f2-47b6-ae82-fa8d88ce38b4",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-12",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "e70ef597-312d-4912-a2a5-24e1ce7157e6",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-01",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "0145f2e3-21b3-4437-a785-9e58b37d3642",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-02",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "35214917-2695-42d4-a95d-192dbb864756",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-03",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "6b454eb3-0c3a-4197-a97d-89819ddcfc0b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-04",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "78434423-150c-4035-aa8e-19dbd1eeee26",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-05",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "a7ba09fe-a4ce-4d4c-a177-db5795d44c1b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-06",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "ff1d6c67-808d-4fe5-adf4-4a27272a6dce",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-07",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "2bed6112-0e76-4340-a69c-f2d59374ff48",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-08",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "a84370c4-7b44-4f4e-a8dc-3bb0606fc61c",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-09",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  },
+  {
+   "InvoiceID": "828226b2-2e66-403b-ae8c-01954de52ca4",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-10",
+   "Contact": {
+    "ContactID": "55a20189-7df2-4468-a8c3-c4b39a705403",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1
+  }
+ ]
+}

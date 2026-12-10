@@ -1,0 +1,12 @@
+{
+ "Organisations": [
+  {
+   "OrganisationID": "6c749a90-55f2-4dd4-ab27-27c2b72738e9",
+   "Name": "Fernmoor Design Studio Ltd (sample)",
+   "BaseCurrency": "GBP",
+   "CountryCode": "GB",
+   "FinancialYearEndDay": 31,
+   "FinancialYearEndMonth": 3
+  }
+ ]
+}

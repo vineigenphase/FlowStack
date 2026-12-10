@@ -1,0 +1,257 @@
+{
+ "Reports": [
+  {
+   "ReportID": "ProfitAndLoss",
+   "ReportName": "Profit and Loss",
+   "ReportType": "ProfitAndLoss",
+   "ReportTitles": [
+    "Profit & Loss",
+    "Ashgrove Analytics Ltd (sample)",
+    "1 April 2026 to 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "31 Oct 26"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Income",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Analytics Services",
+         "Attributes": [
+          {
+           "Value": "dae68657-ab4b-4186-a7c7-198182a9339a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "700000.00",
+         "Attributes": [
+          {
+           "Value": "dae68657-ab4b-4186-a7c7-198182a9339a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Income"
+        },
+        {
+         "Value": "700000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Gross Profit"
+        },
+        {
+         "Value": "700000.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Operating Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "General Expenses",
+         "Attributes": [
+          {
+           "Value": "4fb05375-0cde-4764-a4e8-541eeb2963a1",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8330.00",
+         "Attributes": [
+          {
+           "Value": "4fb05375-0cde-4764-a4e8-541eeb2963a1",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Rent",
+         "Attributes": [
+          {
+           "Value": "a5c795ed-e133-476d-a0d7-0ce6d085f40f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "a5c795ed-e133-476d-a0d7-0ce6d085f40f",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Wages and Salaries",
+         "Attributes": [
+          {
+           "Value": "7a9c9323-2e1c-4f87-aba0-4b55266cc52c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "336000.00",
+         "Attributes": [
+          {
+           "Value": "7a9c9323-2e1c-4f87-aba0-4b55266cc52c",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance",
+         "Attributes": [
+          {
+           "Value": "fd6bc92c-74d2-4a4e-a478-f152e8ed4434",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "36400.00",
+         "Attributes": [
+          {
+           "Value": "fd6bc92c-74d2-4a4e-a478-f152e8ed4434",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers Pensions",
+         "Attributes": [
+          {
+           "Value": "e4bd55c0-8158-4100-a30f-a6429d822060",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9800.00",
+         "Attributes": [
+          {
+           "Value": "e4bd55c0-8158-4100-a30f-a6429d822060",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions",
+         "Attributes": [
+          {
+           "Value": "3efd2bb0-baff-460b-abce-26778c8256c3",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1428.00",
+         "Attributes": [
+          {
+           "Value": "3efd2bb0-baff-460b-abce-26778c8256c3",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Operating Expenses"
+        },
+        {
+         "Value": "419958.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Profit"
+        },
+        {
+         "Value": "280042.00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

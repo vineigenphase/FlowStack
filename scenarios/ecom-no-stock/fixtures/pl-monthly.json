@@ -1,0 +1,1775 @@
+{
+ "Reports": [
+  {
+   "ReportID": "ProfitAndLoss",
+   "ReportName": "Profit and Loss",
+   "ReportType": "ProfitAndLoss",
+   "ReportTitles": [
+    "Profit & Loss",
+    "Brightside Homeware Ltd (sample)",
+    "1 October 2026 to 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "Oct 26"
+      },
+      {
+       "Value": "Sep 26"
+      },
+      {
+       "Value": "Aug 26"
+      },
+      {
+       "Value": "Jul 26"
+      },
+      {
+       "Value": "Jun 26"
+      },
+      {
+       "Value": "May 26"
+      },
+      {
+       "Value": "Apr 26"
+      },
+      {
+       "Value": "Mar 26"
+      },
+      {
+       "Value": "Feb 26"
+      },
+      {
+       "Value": "Jan 26"
+      },
+      {
+       "Value": "Dec 25"
+      },
+      {
+       "Value": "Nov 25"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Income",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Sales - Shopify",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "107800.55",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "105686.82",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "103614.53",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "101582.87",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "99591.05",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "97638.28",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "95723.81",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "93846.87",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "92006.73",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "90202.68",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "88434.00",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "86700.00",
+         "Attributes": [
+          {
+           "Value": "47ae48ac-5922-489e-ae11-e0bd4b331ac0",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Sales - Amazon",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "60875.61",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "59681.97",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "58511.73",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "57364.44",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "56239.65",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "55136.91",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "54055.80",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "52995.88",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "51956.74",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "50937.98",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "49939.20",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "48960.00",
+         "Attributes": [
+          {
+           "Value": "fd9a0ef0-deb0-47f8-a137-8cb45b9039af",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Income"
+        },
+        {
+         "Value": "168676.16"
+        },
+        {
+         "Value": "165368.79"
+        },
+        {
+         "Value": "162126.26"
+        },
+        {
+         "Value": "158947.31"
+        },
+        {
+         "Value": "155830.70"
+        },
+        {
+         "Value": "152775.19"
+        },
+        {
+         "Value": "149779.61"
+        },
+        {
+         "Value": "146842.75"
+        },
+        {
+         "Value": "143963.47"
+        },
+        {
+         "Value": "141140.66"
+        },
+        {
+         "Value": "138373.20"
+        },
+        {
+         "Value": "135660.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Cost of Sales",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Cost of Goods Sold",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "80964.56",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "79377.02",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "77820.60",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "76294.71",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "74798.73",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "73332.09",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "71894.21",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "70484.52",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "69102.47",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "67747.52",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "66419.14",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "65116.80",
+         "Attributes": [
+          {
+           "Value": "46985bbd-ebba-4cac-a510-668c2492fd08",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Postage and Fulfilment",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8433.81",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8268.44",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8106.31",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7947.37",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7791.53",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7638.76",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7488.98",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7342.14",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7198.17",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7057.03",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "6918.66",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "6783.00",
+         "Attributes": [
+          {
+           "Value": "86a45963-2e75-4492-ac99-b66cb12a2581",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Marketplace Fees",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9156.34",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8977.30",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8801.76",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8629.67",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8460.95",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8295.54",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "8133.37",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7974.38",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7818.51",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7665.70",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7515.88",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7369.00",
+         "Attributes": [
+          {
+           "Value": "60541fea-9c19-4463-a3cf-7d02c436a43a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Cost of Sales"
+        },
+        {
+         "Value": "98554.71"
+        },
+        {
+         "Value": "96622.76"
+        },
+        {
+         "Value": "94728.67"
+        },
+        {
+         "Value": "92871.75"
+        },
+        {
+         "Value": "91051.21"
+        },
+        {
+         "Value": "89266.39"
+        },
+        {
+         "Value": "87516.56"
+        },
+        {
+         "Value": "85801.04"
+        },
+        {
+         "Value": "84119.15"
+        },
+        {
+         "Value": "82470.25"
+        },
+        {
+         "Value": "80853.68"
+        },
+        {
+         "Value": "79268.80"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Gross Profit"
+        },
+        {
+         "Value": "70121.45"
+        },
+        {
+         "Value": "68746.03"
+        },
+        {
+         "Value": "67397.59"
+        },
+        {
+         "Value": "66075.56"
+        },
+        {
+         "Value": "64779.49"
+        },
+        {
+         "Value": "63508.80"
+        },
+        {
+         "Value": "62263.05"
+        },
+        {
+         "Value": "61041.71"
+        },
+        {
+         "Value": "59844.32"
+        },
+        {
+         "Value": "58670.41"
+        },
+        {
+         "Value": "57519.52"
+        },
+        {
+         "Value": "56391.20"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Operating Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Advertising & Marketing",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "9000.00",
+         "Attributes": [
+          {
+           "Value": "51c93bcd-4c33-4c3e-a430-419ef2d3a8da",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Bank Fees",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "150.00",
+         "Attributes": [
+          {
+           "Value": "e69cc468-53eb-4592-adac-7d611c149ac2",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Warehouse Rent",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4500.00",
+         "Attributes": [
+          {
+           "Value": "26eccb35-ccf8-4e37-ad04-dcb5186f5197",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Wages and Salaries",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "22000.00",
+         "Attributes": [
+          {
+           "Value": "4357e6bf-7b32-4e0b-ade8-50dc9c3c7e26",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2300.00",
+         "Attributes": [
+          {
+           "Value": "17425131-9b5f-4891-ad98-414024be8e3f",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers Pensions",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "650.00",
+         "Attributes": [
+          {
+           "Value": "49ebdf69-0c99-4f31-a585-7d89f52601ca",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "378.00",
+         "Attributes": [
+          {
+           "Value": "09d987f0-88bd-4f28-ab49-4fb2245443c5",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Operating Expenses"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        },
+        {
+         "Value": "38978.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Profit"
+        },
+        {
+         "Value": "31143.45"
+        },
+        {
+         "Value": "29768.03"
+        },
+        {
+         "Value": "28419.59"
+        },
+        {
+         "Value": "27097.56"
+        },
+        {
+         "Value": "25801.49"
+        },
+        {
+         "Value": "24530.80"
+        },
+        {
+         "Value": "23285.05"
+        },
+        {
+         "Value": "22063.71"
+        },
+        {
+         "Value": "20866.32"
+        },
+        {
+         "Value": "19692.41"
+        },
+        {
+         "Value": "18541.52"
+        },
+        {
+         "Value": "17413.20"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

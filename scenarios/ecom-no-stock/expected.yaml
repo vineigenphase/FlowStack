@@ -1,0 +1,25 @@
+# Golden answers for S1 ecom-no-stock (SAMPLE). Written from ENGINE-V2.md §4.1, not from the engine's output.
+id: ecom-no-stock
+sample: true
+now: "2026-11-04T10:00:00Z"
+must_flag:
+  - line: pl:310            # Cost of Goods Sold
+    min_band: high
+    top3_any_of: [cin7, unleashed, katana]
+  - line: bs:630            # Inventory
+    min_band: high
+    top3_any_of: [cin7, unleashed, katana]
+  - line: trend:stock_days
+    min_band: low
+    top3_any_of: [cin7, unleashed, katana]
+rank_checks:
+  - line: pl:200            # Sales - Shopify: covered by Shopify, but the sales-channel bridge is offered
+    top3_any_of: [a2x, linkmybooks]
+  - line: pl:201            # Sales - Amazon
+    top3_any_of: [a2x, linkmybooks]
+must_not_flag: [pl:477, pl:478, pl:479, bs:825]   # BrightPay runs payroll
+apps:
+  - { app: shopify, present: true }
+  - { app: amazon_seller, present: true }
+not_detected: [cin7, unleashed, katana, a2x, linkmybooks]
+min_candidates: 3

@@ -1,0 +1,12 @@
+{
+ "Organisations": [
+  {
+   "OrganisationID": "45840de4-eba8-41cc-a042-6ce0b23f6984",
+   "Name": "Brightside Homeware Ltd (sample)",
+   "BaseCurrency": "GBP",
+   "CountryCode": "GB",
+   "FinancialYearEndDay": 31,
+   "FinancialYearEndMonth": 3
+  }
+ ]
+}

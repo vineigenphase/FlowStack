@@ -1,0 +1,169 @@
+{
+ "Accounts": [
+  {
+   "AccountID": "89ac3352-f4fe-4c12-a25a-8df56151087e",
+   "Code": "200",
+   "Name": "Food Sales",
+   "Type": "REVENUE",
+   "Class": "REVENUE",
+   "Status": "ACTIVE",
+   "ReportingCode": "REV.TUR.SAL"
+  },
+  {
+   "AccountID": "2983bf5a-a178-466b-a5c1-a13f27513cbe",
+   "Code": "201",
+   "Name": "Drink Sales",
+   "Type": "REVENUE",
+   "Class": "REVENUE",
+   "Status": "ACTIVE",
+   "ReportingCode": "REV.TUR.SAL"
+  },
+  {
+   "AccountID": "e60043c9-688a-4022-acec-86b1395cf7ea",
+   "Code": "310",
+   "Name": "Cost of Goods Sold",
+   "Type": "DIRECTCOSTS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.COS.PUR"
+  },
+  {
+   "AccountID": "6ec5d4b9-3e31-4df1-a78c-b31e0cb6783a",
+   "Code": "445",
+   "Name": "Light, Power, Heating",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.EST.UTI"
+  },
+  {
+   "AccountID": "e0001390-a9ae-46c3-a4c3-1a59ffeb7711",
+   "Code": "469",
+   "Name": "Rent",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.EST.REN"
+  },
+  {
+   "AccountID": "ef089aad-d58b-4001-a96b-4dad608e0a7b",
+   "Code": "477",
+   "Name": "Wages and Salaries",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.WAG"
+  },
+  {
+   "AccountID": "69413f85-b0a4-4356-a875-cebf052c2e43",
+   "Code": "478",
+   "Name": "Employers National Insurance",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.ENI"
+  },
+  {
+   "AccountID": "bf661010-5ccc-4951-a5f9-d19b55c2c8ec",
+   "Code": "479",
+   "Name": "Employers Pensions",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.PEN"
+  },
+  {
+   "AccountID": "11082bf4-1931-40b2-a512-25a1785d7f45",
+   "Code": "485",
+   "Name": "Software Subscriptions",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.ADM.SUB"
+  },
+  {
+   "AccountID": "30e1a10a-ce82-46af-a165-947af24087c7",
+   "Code": "090",
+   "Name": "Business Bank Account",
+   "Type": "BANK",
+   "Class": "ASSET",
+   "Status": "ACTIVE"
+  },
+  {
+   "AccountID": "9031b42f-4ee6-467a-a111-0ca0a39740e8",
+   "Code": "610",
+   "Name": "Accounts Receivable",
+   "Type": "CURRENT",
+   "Class": "ASSET",
+   "Status": "ACTIVE",
+   "ReportingCode": "ASS.CUR.REC.TRA",
+   "SystemAccount": "DEBTORS"
+  },
+  {
+   "AccountID": "eb5ec724-8f23-44c9-a7fa-81046546db37",
+   "Code": "630",
+   "Name": "Inventory",
+   "Type": "INVENTORY",
+   "Class": "ASSET",
+   "Status": "ACTIVE",
+   "ReportingCode": "ASS.CUR.INY"
+  },
+  {
+   "AccountID": "958ff3f3-8503-403e-a8e5-691447e8ad24",
+   "Code": "800",
+   "Name": "Accounts Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TRA",
+   "SystemAccount": "CREDITORS"
+  },
+  {
+   "AccountID": "8a5e6903-fee1-4ac1-a1af-564593ebbbb9",
+   "Code": "820",
+   "Name": "VAT",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.VAT",
+   "SystemAccount": "GST"
+  },
+  {
+   "AccountID": "59978f87-8b01-4ada-a98a-1e227526ac37",
+   "Code": "825",
+   "Name": "PAYE & NI Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.OTH"
+  },
+  {
+   "AccountID": "133e6ce8-efb0-4de2-a54b-0a87136f9eb5",
+   "Code": "830",
+   "Name": "Corporation Tax Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.COR"
+  },
+  {
+   "AccountID": "3fd0f8b3-b91e-4361-ad80-8e6be0ceb7fa",
+   "Code": "950",
+   "Name": "Share Capital",
+   "Type": "EQUITY",
+   "Class": "EQUITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "EQU.SHA"
+  },
+  {
+   "AccountID": "93b2f2ec-c4e8-4771-ada2-c8bcd904d289",
+   "Code": "960",
+   "Name": "Retained Earnings",
+   "Type": "EQUITY",
+   "Class": "EQUITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "EQU.RET",
+   "SystemAccount": "RETAINEDEARNINGS"
+  }
+ ]
+}

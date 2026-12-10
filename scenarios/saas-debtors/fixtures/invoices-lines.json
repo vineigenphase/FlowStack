@@ -1,0 +1,1044 @@
+{
+ "Invoices": [
+  {
+   "InvoiceID": "3e25516a-c235-4df1-a889-b5c28575f765",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2025-10",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "c4c737e1-e122-451a-afc8-89a2070aa1f9",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2025-11",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e1e706bf-7891-460a-a816-45b381f278ee",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2025-12",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0a1f5f33-1f6c-4122-aced-93aa9d385711",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-01",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "a2fa1e50-7f27-42e4-a3b9-74b17b13b13b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-02",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "44983ecf-378c-47d8-ae48-579fd7d3a358",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-03",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "352c5129-e590-497b-af60-038a9dcb9861",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-04",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3a4ff078-f05c-419a-a171-de039118e463",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-05",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "499ffc02-247f-47fd-a0f8-d042a2e153c7",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-06",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "bfee4ae1-87a8-42c0-ab92-b531f608ac38",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-07",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "9e04d994-b3eb-4ebe-abb8-6fbfdf6d287f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-08",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "060ca93a-e3f6-486b-a72c-2b24f43ce950",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-09",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "191137a7-2e4c-4685-abe7-d3c94f10f3d4",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "AMAZONWEBS-2026-10",
+   "Contact": {
+    "ContactID": "592a8666-2ad4-439c-aa4d-4cbbe752e478",
+    "Name": "Amazon Web Services EMEA SARL"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 14000,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "310"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "df74b894-d6c1-4853-ac95-0d131a7009ef",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2025-10",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "bc769016-d59c-4385-aefe-9ec5c3b0f210",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2025-11",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "059ed435-6572-4ae2-ab24-ab0b27246234",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2025-12",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "214a217b-daac-4fc3-af11-57a1d1d49979",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-01",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "5fdc9677-88aa-45d9-af67-61eca6416458",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-02",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "86727eaa-b9d2-417b-ae84-3afa9dc7f3b6",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-03",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3cfde9d3-3850-4803-a3e0-3b68bebd9030",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-04",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "6b255ae5-1c5c-47ce-aa74-f354e8664947",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-05",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7a0cb8a4-58d8-4d9d-a7cf-21c8f94197e0",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-06",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "33e243cc-2d01-4682-a72a-b093c51ac8e3",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-07",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "1ddebca2-d354-4584-a175-c753d3870d68",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-08",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "18905cbe-664e-4324-abc7-371b58f14582",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-09",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "89d24f09-6823-4c47-aedf-0dc66072a699",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "REGUSMANAG-2026-10",
+   "Contact": {
+    "ContactID": "cb6b3a10-b0df-47eb-abe1-1ccf4f7a3fbb",
+    "Name": "Regus Management Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 4200,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "469"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "bdc0ce7e-1ac7-4820-a7fe-cc2e234a21cd",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2025-10",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "f996cef1-067c-465a-af61-e2d79a61f717",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2025-11",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "9b68a7f9-c6c4-4dcb-a3ba-af7a779e74f5",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2025-12",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "a5cc51d3-b64d-4c51-a1dc-1ff45e379ea1",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-01",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "39f58762-e9a6-4cfd-a073-8a0bacbfb532",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-02",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "fcebaa50-296d-4f01-a00c-ca3dad1c0e7d",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-03",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "a33bf182-e5e4-4ca5-a9f2-729dfa5552e4",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-04",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0e24de67-1042-4fef-a450-de5c428e90e8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-05",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "b7c54a6b-08ee-4ae2-ae42-8e9b066b7a1b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-06",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "6947922a-d47a-4894-a886-d2a9a02197d7",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-07",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e6f5a311-3ee7-40ff-add1-d3890eac751f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-08",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "ec35b8f0-63be-480f-a1a3-92c2e51d0281",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-09",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e3cdbf1d-8d52-4947-a39f-d0b371176702",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "STAFFOLOGY-2026-10",
+   "Contact": {
+    "ContactID": "e68af850-c215-49e4-a2a6-0ef1693276d7",
+    "Name": "Staffology Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 60,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "57afb5ef-d2e3-4184-a9c2-f6dd2943f9d4",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-10",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "99309bcb-60f1-40e2-ae76-5a67372c8ceb",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-11",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "74b72657-48c8-4ec3-a329-9431c43352a5",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-12",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "ae7c210e-274c-4537-ab8c-8d1d4e9b72c7",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-01",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "b8ea232e-62f5-4bac-af1c-edb1d62c4d35",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-02",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "af75291f-caa3-400e-a5e8-78615b05f943",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-03",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "918bab00-01c1-4750-a976-ba0fc86a35da",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-04",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "63412a2a-900d-470e-a1ed-e3132b9f7f41",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-05",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0223d106-495f-404d-ae32-347550b50eb7",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-06",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "300ecc34-8f94-474e-a067-32c874b99f73",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-07",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "44f56248-6482-4604-a05a-9aa53e546336",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-08",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "13f7a23c-a0cc-4b56-aac7-25ba5421dd80",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-09",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "9331ecca-aeaf-4837-ad69-a7c6e5baa8e3",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-10",
+   "Contact": {
+    "ContactID": "2657e187-e079-4562-a5d7-07a24e7dbe4c",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  }
+ ]
+}

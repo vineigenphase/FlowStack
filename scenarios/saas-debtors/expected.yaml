@@ -1,0 +1,16 @@
+# Golden answers for S2 saas-debtors (SAMPLE).
+id: saas-debtors
+sample: true
+now: "2026-11-04T10:00:00Z"
+must_flag:
+  - line: bs:610            # Accounts Receivable
+    min_band: medium
+    top3_any_of: [chaser, gocardless]
+  - line: trend:debtor_days
+    min_band: low
+    top3_any_of: [chaser, gocardless]
+must_not_flag: [pl:477, pl:478, pl:479, bs:825]   # Staffology runs payroll
+apps:
+  - { app: staffology, present: true }
+not_detected: [stripe, chaser, gocardless]        # Stripe fees are netted from payouts and posted by journal
+min_candidates: 3

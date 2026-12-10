@@ -1,0 +1,12 @@
+{
+ "Organisations": [
+  {
+   "OrganisationID": "6581b9be-51f8-4aa5-a55a-7c104b886d05",
+   "Name": "Tidewater Events Ltd (sample)",
+   "BaseCurrency": "GBP",
+   "CountryCode": "GB",
+   "FinancialYearEndDay": 31,
+   "FinancialYearEndMonth": 3
+  }
+ ]
+}

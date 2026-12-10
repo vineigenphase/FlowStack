@@ -1,0 +1,169 @@
+{
+ "Accounts": [
+  {
+   "AccountID": "a5462a20-81d6-4af7-a089-83136d0ea4a6",
+   "Code": "200",
+   "Name": "Subscription Revenue",
+   "Type": "REVENUE",
+   "Class": "REVENUE",
+   "Status": "ACTIVE",
+   "ReportingCode": "REV.TUR.SAL"
+  },
+  {
+   "AccountID": "a67484e0-af79-422c-a687-db4f4418f28b",
+   "Code": "310",
+   "Name": "Hosting & Infrastructure",
+   "Type": "DIRECTCOSTS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.COS"
+  },
+  {
+   "AccountID": "516f56b6-13f2-4050-a788-c7e1978a35b4",
+   "Code": "320",
+   "Name": "Payment Processing Fees",
+   "Type": "DIRECTCOSTS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.COS"
+  },
+  {
+   "AccountID": "aebf9980-db7c-453b-af4d-3e2b1507a83a",
+   "Code": "400",
+   "Name": "Advertising & Marketing",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP"
+  },
+  {
+   "AccountID": "a9a0a666-5e67-4d68-a0c7-59b78fefc908",
+   "Code": "469",
+   "Name": "Rent",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.EST.REN"
+  },
+  {
+   "AccountID": "dff4296b-4e44-4925-a116-8492037738e2",
+   "Code": "477",
+   "Name": "Salaries",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.WAG"
+  },
+  {
+   "AccountID": "b7ca7f2e-7fc9-4893-ac92-7e1a5a1e2d24",
+   "Code": "478",
+   "Name": "Employers National Insurance",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.ENI"
+  },
+  {
+   "AccountID": "8eac9cdb-08f6-4589-a71e-39001def76ee",
+   "Code": "479",
+   "Name": "Pensions Costs",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.PEN"
+  },
+  {
+   "AccountID": "d0c867fa-1b89-46d7-a8c3-ef4f18f37d44",
+   "Code": "485",
+   "Name": "Software Subscriptions",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.ADM.SUB"
+  },
+  {
+   "AccountID": "3ffa9cc2-282c-44cc-a161-ad5f08e7015f",
+   "Code": "090",
+   "Name": "Business Bank Account",
+   "Type": "BANK",
+   "Class": "ASSET",
+   "Status": "ACTIVE"
+  },
+  {
+   "AccountID": "506b4eac-ffeb-410b-ab32-6fdb1967cf5b",
+   "Code": "610",
+   "Name": "Accounts Receivable",
+   "Type": "CURRENT",
+   "Class": "ASSET",
+   "Status": "ACTIVE",
+   "ReportingCode": "ASS.CUR.REC.TRA",
+   "SystemAccount": "DEBTORS"
+  },
+  {
+   "AccountID": "e5a30eed-0993-41c7-a46a-35c8af9133b8",
+   "Code": "800",
+   "Name": "Accounts Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TRA",
+   "SystemAccount": "CREDITORS"
+  },
+  {
+   "AccountID": "ada3767b-ad73-42cf-aebc-67d81bcc11b9",
+   "Code": "820",
+   "Name": "VAT",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.VAT",
+   "SystemAccount": "GST"
+  },
+  {
+   "AccountID": "7e60c730-cd95-4a2d-ae2a-2734d755ae16",
+   "Code": "825",
+   "Name": "PAYE & NI Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.OTH"
+  },
+  {
+   "AccountID": "3134a9d1-8dcb-4ac8-a769-3116dbec2805",
+   "Code": "830",
+   "Name": "Corporation Tax Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.COR"
+  },
+  {
+   "AccountID": "6464ed7e-0cef-4096-a232-45fde39d2f1f",
+   "Code": "950",
+   "Name": "Share Capital",
+   "Type": "EQUITY",
+   "Class": "EQUITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "EQU.SHA"
+  },
+  {
+   "AccountID": "686689ce-c677-441d-a75e-0366536b9849",
+   "Code": "960",
+   "Name": "Retained Earnings",
+   "Type": "EQUITY",
+   "Class": "EQUITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "EQU.RET",
+   "SystemAccount": "RETAINEDEARNINGS"
+  },
+  {
+   "AccountID": "265774c8-820d-43cc-acde-392e399e5a85",
+   "Code": "835",
+   "Name": "Deferred Revenue",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.ACC"
+  }
+ ]
+}

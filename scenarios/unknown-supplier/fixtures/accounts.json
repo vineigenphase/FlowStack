@@ -1,0 +1,133 @@
+{
+ "Accounts": [
+  {
+   "AccountID": "a877df60-8e2d-4a99-a105-c709310b481a",
+   "Code": "200",
+   "Name": "Sales",
+   "Type": "REVENUE",
+   "Class": "REVENUE",
+   "Status": "ACTIVE",
+   "ReportingCode": "REV.TUR.SAL"
+  },
+  {
+   "AccountID": "0d6dfea7-cad3-468c-a001-58435a165db8",
+   "Code": "469",
+   "Name": "Rent",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.EST.REN"
+  },
+  {
+   "AccountID": "ee5491e0-e5f2-4f5c-ad6c-c82cb0e32ab6",
+   "Code": "477",
+   "Name": "Wages and Salaries",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.WAG"
+  },
+  {
+   "AccountID": "aa994be6-3aea-4cd2-ac62-f0cae1f0195b",
+   "Code": "478",
+   "Name": "Employers National Insurance",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.ENI"
+  },
+  {
+   "AccountID": "ffb89158-847e-4c80-a226-e2d9bdb98db2",
+   "Code": "479",
+   "Name": "Employers Pensions",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.STF.PEN"
+  },
+  {
+   "AccountID": "31d59183-209c-4545-ace3-e43b7b0f5cd2",
+   "Code": "485",
+   "Name": "Software Subscriptions",
+   "Type": "OVERHEADS",
+   "Class": "EXPENSE",
+   "Status": "ACTIVE",
+   "ReportingCode": "EXP.ADM.SUB"
+  },
+  {
+   "AccountID": "ff9bfadd-022f-48e8-a7a6-b227dae2e3dc",
+   "Code": "090",
+   "Name": "Business Bank Account",
+   "Type": "BANK",
+   "Class": "ASSET",
+   "Status": "ACTIVE"
+  },
+  {
+   "AccountID": "5c47a784-d794-407e-afcb-5843af7e9d91",
+   "Code": "610",
+   "Name": "Accounts Receivable",
+   "Type": "CURRENT",
+   "Class": "ASSET",
+   "Status": "ACTIVE",
+   "ReportingCode": "ASS.CUR.REC.TRA",
+   "SystemAccount": "DEBTORS"
+  },
+  {
+   "AccountID": "0f58e732-61e2-47a0-a484-fa90acdfd12a",
+   "Code": "800",
+   "Name": "Accounts Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TRA",
+   "SystemAccount": "CREDITORS"
+  },
+  {
+   "AccountID": "18fda86c-d798-4079-add2-dd153046860d",
+   "Code": "820",
+   "Name": "VAT",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.VAT",
+   "SystemAccount": "GST"
+  },
+  {
+   "AccountID": "8ce1ff36-bb62-48be-a1d2-96c4198d386f",
+   "Code": "825",
+   "Name": "PAYE & NI Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.OTH"
+  },
+  {
+   "AccountID": "cd854bea-7df4-4625-a4a3-ae18c9583d7b",
+   "Code": "830",
+   "Name": "Corporation Tax Payable",
+   "Type": "CURRLIAB",
+   "Class": "LIABILITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "LIA.CUR.TAX.COR"
+  },
+  {
+   "AccountID": "96a26484-2246-44ab-ac14-c1feaa7f79d4",
+   "Code": "950",
+   "Name": "Share Capital",
+   "Type": "EQUITY",
+   "Class": "EQUITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "EQU.SHA"
+  },
+  {
+   "AccountID": "9c0753f1-a62a-4f2a-ab99-8c9a9ad2b153",
+   "Code": "960",
+   "Name": "Retained Earnings",
+   "Type": "EQUITY",
+   "Class": "EQUITY",
+   "Status": "ACTIVE",
+   "ReportingCode": "EQU.RET",
+   "SystemAccount": "RETAINEDEARNINGS"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "Organisations": [
+  {
+   "OrganisationID": "c57049b0-de58-4e56-a2e1-e83314b24584",
+   "Name": "Pennant Robotics Ltd (sample)",
+   "BaseCurrency": "GBP",
+   "CountryCode": "GB",
+   "FinancialYearEndDay": 31,
+   "FinancialYearEndMonth": 3
+  }
+ ]
+}

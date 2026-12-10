@@ -1,0 +1,993 @@
+{
+ "Reports": [
+  {
+   "ReportID": "TrialBalance",
+   "ReportName": "Trial Balance",
+   "ReportType": "TrialBalance",
+   "ReportTitles": [
+    "Trial Balance",
+    "Tidewater Events Ltd (sample)",
+    "As at 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": "Account"
+      },
+      {
+       "Value": "Debit"
+      },
+      {
+       "Value": "Credit"
+      },
+      {
+       "Value": "YTD Debit"
+      },
+      {
+       "Value": "YTD Credit"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Revenue",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Event Revenue (200)",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "140000.00",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "980000.00",
+         "Attributes": [
+          {
+           "Value": "3ca9ffaf-9d84-48fa-a926-1292c22acab2",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Venue and Catering Costs (310)",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "50000.00",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "350000.00",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "1c7f58d3-20b1-4cca-a5b6-8285498a7c1c",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Advertising & Marketing (400)",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4000.00",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "c1d6f149-f380-4c60-a4a2-5602afc01a71",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Entertainment (420)",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "2500.00",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "17500.00",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "8e91f4e3-fef7-439c-aa32-7254fe237f74",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Rent (469)",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "5500.00",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "38500.00",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bbf8c57d-0d1b-407d-a4bc-fa0c3f4abd8a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Wages and Salaries (477)",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "38000.00",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "266000.00",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "fd19039f-ce2e-4924-ad82-c0e0742c39d3",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance (478)",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4000.00",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "7ca3c842-3690-4b67-ac70-2419796a4674",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers Pensions (479)",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1100.00",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "7700.00",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "5fe438d5-a5f5-45ad-aa1e-bf597056786b",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions (485)",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "79.00",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1183.00",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "23a2dd44-fb1a-4989-af56-a532f9e1aa66",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Travel - National (493)",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "4000.00",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28000.00",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "a42f1c79-68f2-4930-a8ca-45f745215ba6",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Assets",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Business Bank Account (090)",
+         "Attributes": [
+          {
+           "Value": "6fa7eab8-7fd1-4318-a56f-e6839e2cb089",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "6fa7eab8-7fd1-4318-a56f-e6839e2cb089",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "6fa7eab8-7fd1-4318-a56f-e6839e2cb089",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "548697.00",
+         "Attributes": [
+          {
+           "Value": "6fa7eab8-7fd1-4318-a56f-e6839e2cb089",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "6fa7eab8-7fd1-4318-a56f-e6839e2cb089",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Accounts Receivable (610)",
+         "Attributes": [
+          {
+           "Value": "0d2bb3a8-406a-47c0-afce-29426e861e2e",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "0d2bb3a8-406a-47c0-afce-29426e861e2e",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "0d2bb3a8-406a-47c0-afce-29426e861e2e",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "90000.00",
+         "Attributes": [
+          {
+           "Value": "0d2bb3a8-406a-47c0-afce-29426e861e2e",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "0d2bb3a8-406a-47c0-afce-29426e861e2e",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Liabilities",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Accounts Payable (800)",
+         "Attributes": [
+          {
+           "Value": "bc1d6469-28ee-4a88-a2f4-b43463085120",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bc1d6469-28ee-4a88-a2f4-b43463085120",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bc1d6469-28ee-4a88-a2f4-b43463085120",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bc1d6469-28ee-4a88-a2f4-b43463085120",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "45000.00",
+         "Attributes": [
+          {
+           "Value": "bc1d6469-28ee-4a88-a2f4-b43463085120",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "VAT (820)",
+         "Attributes": [
+          {
+           "Value": "bf162a37-a66b-46ce-a3e5-c1cd39e02f5d",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bf162a37-a66b-46ce-a3e5-c1cd39e02f5d",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bf162a37-a66b-46ce-a3e5-c1cd39e02f5d",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "bf162a37-a66b-46ce-a3e5-c1cd39e02f5d",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "30000.00",
+         "Attributes": [
+          {
+           "Value": "bf162a37-a66b-46ce-a3e5-c1cd39e02f5d",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "PAYE & NI Payable (825)",
+         "Attributes": [
+          {
+           "Value": "641f46a6-9298-471f-aa04-89b11c9f8df6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "641f46a6-9298-471f-aa04-89b11c9f8df6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "641f46a6-9298-471f-aa04-89b11c9f8df6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "641f46a6-9298-471f-aa04-89b11c9f8df6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "15000.00",
+         "Attributes": [
+          {
+           "Value": "641f46a6-9298-471f-aa04-89b11c9f8df6",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Corporation Tax Payable (830)",
+         "Attributes": [
+          {
+           "Value": "70d6a169-4f0b-435b-a55a-9e8b6cf992ea",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "70d6a169-4f0b-435b-a55a-9e8b6cf992ea",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "70d6a169-4f0b-435b-a55a-9e8b6cf992ea",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "70d6a169-4f0b-435b-a55a-9e8b6cf992ea",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "20000.00",
+         "Attributes": [
+          {
+           "Value": "70d6a169-4f0b-435b-a55a-9e8b6cf992ea",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Equity",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Share Capital (950)",
+         "Attributes": [
+          {
+           "Value": "e8a36264-fa08-47cb-a8cc-d69f44c8cbdd",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "e8a36264-fa08-47cb-a8cc-d69f44c8cbdd",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "e8a36264-fa08-47cb-a8cc-d69f44c8cbdd",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "e8a36264-fa08-47cb-a8cc-d69f44c8cbdd",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "100.00",
+         "Attributes": [
+          {
+           "Value": "e8a36264-fa08-47cb-a8cc-d69f44c8cbdd",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Retained Earnings (960)",
+         "Attributes": [
+          {
+           "Value": "1e07fe88-4115-4b8c-ada7-7105df7455c0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "1e07fe88-4115-4b8c-ada7-7105df7455c0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "1e07fe88-4115-4b8c-ada7-7105df7455c0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "",
+         "Attributes": [
+          {
+           "Value": "1e07fe88-4115-4b8c-ada7-7105df7455c0",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "313480.00",
+         "Attributes": [
+          {
+           "Value": "1e07fe88-4115-4b8c-ada7-7105df7455c0",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total"
+        },
+        {
+         "Value": ""
+        },
+        {
+         "Value": ""
+        },
+        {
+         "Value": "1403580.00"
+        },
+        {
+         "Value": "1403580.00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

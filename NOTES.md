@@ -550,3 +550,56 @@ ENGINE-V2.md (owner, 22 Nov) saved in the repo as received. It wins over the oth
 - `/admin` is the front door: admins go to `/admin/links`; anyone else gets "Sign in with Xero", which returns to the page they came from (`?next=`, same-site paths only, carried in the OAuth cookie). Every `/admin/*` page shows the same block instead of a dead end; a signed-in non-admin sees which email they're on.
 - `requireAdmin` also checks `ADMIN_EMAILS` live, so a new admin email works without reconnecting Xero. The list itself lives only in Vercel (Production + Preview), not in the repo.
 - Sign-in is still Xero-only: an admin needs a Xero login under that email with at least one organisation (the free Demo Company counts). Preview has no Xero app keys, so sign-in only works on production until XERO_CLIENT_ID/SECRET and a preview redirect URI are added there.
+
+## ENGINE-V2 Phase 4: test businesses with known problems (1 Dec 2026, branch `engine-v2`, not merged)
+- **Offline: 8/8 pass.** `pnpm scenarios:build` writes `scenarios/<id>/fixtures` (Xero API shapes, including 12-month
+  monthly reports) from one ledger model per business (`lib/scenarios/model.ts`, specs in `specs.ts`): 13 months
+  Oct 2025–Oct 2026, UK, year end 31 March, "now" 4 Nov 2026. Bills are the only app spend (no bank lines).
+  `expected.yaml` (hand-written golden answers) and the README story are never overwritten; the README's numbers
+  half is regenerated. `pnpm scenario:offline <id|all> [--verbose]` runs the real refresh on a throwaway PGlite
+  (blanks DATABASE_URL*, never reads .env) and prints pass/fail with the v2 trace for failing lines; the same runs in
+  CI as `tests/scenarios-offline.test.ts` (~45 s).
+- **Live:** `pnpm scenario:check <id> --org <orgId>` and `/admin/scenarios` (rail → Checks) compare a business's
+  latest ok/partial run. Runbook `docs/LIVE-TEST.md`, results `docs/live-test-results.md` (not run yet).
+- **Xero import CSVs not generated yet:** they copy the header row of Xero's own templates, which must be downloaded
+  into `fixtures/xero-import-templates/` (README there lists the five). Not guessed, per §4.2. Live won't match
+  offline exactly: Xero imports no payments (invoices and bills stay unpaid) and manual journals can't touch bank or
+  system accounts (they balance against `9990 Scenario Clearing (sample)`). Tax "No VAT" everywhere.
+- **Engine change (S8), PROPOSED, needs owner OK:** bills come summaryOnly, so an unknown software vendor billed by
+  bill was never queued (only bank-spend lines carry account codes). New bill-lines probe: unmatched bill suppliers
+  billed in ≥3 months averaging ≤£2,000/month get ONE extra `/Invoices?ContactIDs=…` call per rebuild (last 2 months,
+  with lines, ≤50 suppliers); a supplier whose lines hit a software account → `unknown_supplier`. Thresholds in
+  rules.yaml → `bill_lines_probe`. Cost: +1 Xero call on refreshes that rebuild spend; egress small (a few bills).
+  Fixture sets without `invoices-lines.json` skip it.
+- **S6 reading:** §4.1 says Pleo "stops in month 11" but must stay cover with a "Still using?" question. Under the
+  lifecycle rule that is exactly one missed payment, so month 11 is read as the last paid month counting from 0
+  (Sep 2026). Two misses would make Pleo inactive (not cover). Owner may want to confirm.
+- **Findings from the scenarios (engine behaviour, not in the golden answers; owner to decide):**
+  1. *SaaS direct costs get inventory apps.* S2's "Hosting & Infrastructure" and "Payment Processing Fees"
+     (DIRECTCOSTS) map to cost_of_sales, so `cost_of_sales_stock` flags them and ranks inventory/MRP listings
+     (xa-motordesk, HireHop…). A false positive for SaaS; same for S6's "Venue and Catering Costs" (events).
+     Options: an industry exclusion on the rule, or mapping "processing fee" names to card_fees before the type rule.
+  2. *Rota apps rank on covered payroll lines.* S2 (Staffology in use) shows Deputy/Rotaready as top v2 candidates
+     on wages: app_categories includes rota, so a rota app is "an alternative" to the payroll app in use.
+  3. *Long tail at the top.* Many top-3 slots are Xero listings with no curated entry (xa-freshpay, xa-pixiebooks,
+     xa-billbjorn…) beating well-known apps, mostly on keyword/function match. Expected for v2 but worth a look
+     before ENGINE_VERSION=v2.
+  4. *Every services business is flagged on sales.* Invoiced revenue with no billing app → `sales_capture` high
+     (S4, S5, S8). Probably right, but it's the loudest flag on businesses that are otherwise fine.
+- **Data assumptions (owner, 1 Dec: the database will change soon).** What the scenarios assume, and what they don't:
+  - Golden answers name **catalogue apps only** (catalog/apps.yaml ids), never Xero listing ids (`xa-`/`ext-`).
+    A test enforces it, and another checks that every app a scenario expects to be detected still has a bill whose
+    supplier matches that app's fingerprint. So a catalogue change fails with "no bill matches X", not as a
+    puzzling ranking failure.
+  - **Rankings depend on the app database** (data/xero-apps, as of 18 Nov 2026, 723 listings + workbook). The 8/8
+    pass is against that snapshot. Every failing report prints which snapshot it ranked from (`ranked from:`).
+    Close calls likely to move with new data: S2 Chaser is rank 3 on debtors; S1 A2X/Link My Books are ranks 1–2 on
+    covered sales lines.
+  - The **findings above** (xa- long tail, rota apps on payroll, inventory apps on SaaS costs) were seen on that
+    snapshot. Re-run `pnpm scenario:offline all --verbose` after the new database lands and re-judge them; don't
+    carry them forward as facts.
+  - Market facts used in READMEs (e.g. "Gusto is US-only" in S3) come from catalog/apps.yaml `markets`, not the
+    listings.
+  - The Postgres side: lib/scenarios reads flags, recommendations_v2, detected_apps, review_queue, statements and
+    sync_runs through Drizzle, so a schema change breaks the build (tsc) rather than silently returning wrong data.
+- Phase 5 (v1 vs v2 comparison per scenario, owner decides ENGINE_VERSION) not started.

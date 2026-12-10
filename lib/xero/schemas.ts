@@ -95,6 +95,8 @@ export const InvoicesResponse = z.object({
       Total: z.number(),
       CurrencyCode: z.string().optional(),
       CurrencyRate: z.number().optional(),
+      /** Only on full (not summaryOnly) responses: the bill-lines probe (ENGINE-V2 Phase 4, S8). */
+      LineItems: z.array(z.object({ AccountCode: z.string().optional() })).optional().default([]),
     }),
   ),
 });

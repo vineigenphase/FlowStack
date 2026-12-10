@@ -1,0 +1,9 @@
+# Golden answers for S6 lapsing-pleo (SAMPLE).
+id: lapsing-pleo
+sample: true
+now: "2026-11-04T10:00:00Z"
+lifecycle_questions: [pleo]
+apps:
+  - { app: pleo, state: lapsing, present: true }
+must_not_flag: [pl:400, pl:420, pl:493, bs:800]   # Pleo still counts as cover while lapsing
+min_candidates: 3

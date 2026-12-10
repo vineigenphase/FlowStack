@@ -1,0 +1,320 @@
+{
+ "Reports": [
+  {
+   "ReportID": "ProfitAndLoss",
+   "ReportName": "Profit and Loss",
+   "ReportType": "ProfitAndLoss",
+   "ReportTitles": [
+    "Profit & Loss",
+    "Lumenfold Software Ltd (sample)",
+    "1 April 2026 to 31 October 2026"
+   ],
+   "ReportDate": "4 November 2026",
+   "Rows": [
+    {
+     "RowType": "Header",
+     "Cells": [
+      {
+       "Value": ""
+      },
+      {
+       "Value": "31 Oct 26"
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Income",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Subscription Revenue",
+         "Attributes": [
+          {
+           "Value": "a5462a20-81d6-4af7-a089-83136d0ea4a6",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "1148596.94",
+         "Attributes": [
+          {
+           "Value": "a5462a20-81d6-4af7-a089-83136d0ea4a6",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Income"
+        },
+        {
+         "Value": "1148596.94"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Cost of Sales",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Hosting & Infrastructure",
+         "Attributes": [
+          {
+           "Value": "a67484e0-af79-422c-a687-db4f4418f28b",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "98000.00",
+         "Attributes": [
+          {
+           "Value": "a67484e0-af79-422c-a687-db4f4418f28b",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Payment Processing Fees",
+         "Attributes": [
+          {
+           "Value": "516f56b6-13f2-4050-a788-c7e1978a35b4",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "28714.92",
+         "Attributes": [
+          {
+           "Value": "516f56b6-13f2-4050-a788-c7e1978a35b4",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Cost of Sales"
+        },
+        {
+         "Value": "126714.92"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Gross Profit"
+        },
+        {
+         "Value": "1021882.02"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "Less Operating Expenses",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Advertising & Marketing",
+         "Attributes": [
+          {
+           "Value": "aebf9980-db7c-453b-af4d-3e2b1507a83a",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "56000.00",
+         "Attributes": [
+          {
+           "Value": "aebf9980-db7c-453b-af4d-3e2b1507a83a",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Rent",
+         "Attributes": [
+          {
+           "Value": "a9a0a666-5e67-4d68-a0c7-59b78fefc908",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "29400.00",
+         "Attributes": [
+          {
+           "Value": "a9a0a666-5e67-4d68-a0c7-59b78fefc908",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Salaries",
+         "Attributes": [
+          {
+           "Value": "dff4296b-4e44-4925-a116-8492037738e2",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "490000.00",
+         "Attributes": [
+          {
+           "Value": "dff4296b-4e44-4925-a116-8492037738e2",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Employers National Insurance",
+         "Attributes": [
+          {
+           "Value": "b7ca7f2e-7fc9-4893-ac92-7e1a5a1e2d24",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "56000.00",
+         "Attributes": [
+          {
+           "Value": "b7ca7f2e-7fc9-4893-ac92-7e1a5a1e2d24",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Pensions Costs",
+         "Attributes": [
+          {
+           "Value": "8eac9cdb-08f6-4589-a71e-39001def76ee",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "17500.00",
+         "Attributes": [
+          {
+           "Value": "8eac9cdb-08f6-4589-a71e-39001def76ee",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Software Subscriptions",
+         "Attributes": [
+          {
+           "Value": "d0c867fa-1b89-46d7-a8c3-ef4f18f37d44",
+           "Id": "account"
+          }
+         ]
+        },
+        {
+         "Value": "833.00",
+         "Attributes": [
+          {
+           "Value": "d0c867fa-1b89-46d7-a8c3-ef4f18f37d44",
+           "Id": "account"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "RowType": "SummaryRow",
+       "Cells": [
+        {
+         "Value": "Total Operating Expenses"
+        },
+        {
+         "Value": "649733.00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "RowType": "Section",
+     "Title": "",
+     "Rows": [
+      {
+       "RowType": "Row",
+       "Cells": [
+        {
+         "Value": "Net Profit"
+        },
+        {
+         "Value": "372149.02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

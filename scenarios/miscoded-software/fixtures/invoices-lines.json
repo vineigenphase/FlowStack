@@ -1,0 +1,1824 @@
+{
+ "Invoices": [
+  {
+   "InvoiceID": "006f1f9d-9f73-4b86-ae72-15731d02ae07",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2025-10",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0c28c00e-bbac-40d0-a9f1-4f82b1a326cb",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2025-11",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3cd52ed9-e7dd-45ef-a44b-0ae3daad60a9",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2025-12",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0ada616d-5190-40d9-a401-03f41c586d31",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-01",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7544475b-6ab6-430f-a93f-212b4d89723b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-02",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "4122685a-8262-43e9-a346-d91f3ebf624f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-03",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7bbae0c3-cb69-4c67-a79f-c5f007279c1f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-04",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "8a474415-a3b5-4db8-a05a-4e332eac4fa4",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-05",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7dd554c1-6546-4d64-a4d1-98c8691cacf9",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-06",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3e66a717-251a-44b6-a709-f4b798e20b08",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-07",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3bfb4001-86b8-4a62-a6e5-b21e5eaf4e22",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-08",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "393e0b63-2c13-4f6d-a7a0-0775237dd4b7",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-09",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "d82976f5-2558-4461-a797-6a7149c15d14",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "SLACKTECHN-2026-10",
+   "Contact": {
+    "ContactID": "8b49732c-6470-429b-a3b7-04107f21f5dc",
+    "Name": "Slack Technologies"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 420,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "a7e36070-ded3-4b1f-af11-269104a14991",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2025-10",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "313bc239-1729-40e2-a5e0-3add1bd26827",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2025-11",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "53716d53-560a-4d1d-a88a-2cd23a650bb8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2025-12",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "46a5a6aa-6b36-4d31-ae28-156692b46989",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-01",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "49045dc0-9256-4448-ac1b-5819f8c20a0d",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-02",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "6f81423e-7e73-4fd6-ac89-7043acf3a7a8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-03",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "83e32a59-b265-4ad6-ac10-4a1951d25988",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-04",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "a38673f7-10b8-410a-ac24-00e184975faf",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-05",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3f28f64d-30e8-4098-a339-eb5a94fb509f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-06",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "10efd755-a665-4fbe-a0a4-cf27409dab0c",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-07",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "82b312c5-5906-4b11-a7b7-7c9d987e1907",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-08",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "cbd6de1f-2204-4e72-a587-91ed6131e783",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-09",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "515cf437-c499-411d-abb2-288c1b5c2cd0",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "MICROSOFT3-2026-10",
+   "Contact": {
+    "ContactID": "1448e4e7-2a72-4d0e-a30d-83ef92a8f24f",
+    "Name": "Microsoft 365 (MSFT)"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 310,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "45d624b1-ba21-4a20-af72-d7c491998d09",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2025-10",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0aaa157a-dc02-4d34-a239-f14be606dace",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2025-11",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "b5a94491-7eaf-4469-a9db-3068b3d493e1",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2025-12",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "4d2e2bac-0cc9-4de2-ac2c-884103103f4f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-01",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "76f561ba-af37-40b8-af79-f1559aa27580",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-02",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "067579a2-4182-45a7-af2b-9dec8510602c",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-03",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "4f7004a7-7ac0-4f4f-a054-a1e026441060",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-04",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "ad0a8a7d-13ff-471f-aef2-81a79dc532a8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-05",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "c929cef2-3b16-46f4-a364-47fd7a7cdf5b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-06",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "36ea2e01-0a03-44aa-a032-4f0974c86b10",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-07",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "420f392a-9ead-4e9a-a63b-26b4ab78a0c8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-08",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "974a2c7c-e12b-4138-ac19-c46a9d8c4ddc",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-09",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "4cf0f0d0-237c-4d9e-a93c-b8a33cf40de6",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOOGLEWORK-2026-10",
+   "Contact": {
+    "ContactID": "e837afdf-9ac8-4690-a30f-f3226a9d5805",
+    "Name": "Google Workspace"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 260,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "429"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "69540c42-f47a-4e83-aaf0-fd05a3b05815",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2025-10",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "c379dc5c-7f88-49a6-a11c-0a0b2943a538",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2025-11",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "9f769309-a74e-4321-ab40-d3752d9b9ec2",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2025-12",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "066f77c6-f6b7-40ee-af0c-dda02f4664be",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-01",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "ab45031b-83b9-4015-af49-6d7bb3519604",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-02",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7b0da1a9-ceb9-4cc4-a0d2-80f2a67762ea",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-03",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3d9e8cf8-053a-41b0-aad2-3df7c5fd98a8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-04",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "ada5d6ee-0b6a-483e-a3bb-1bee4e568189",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-05",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "cd1b64a6-2e4d-46c1-a444-6ff9b541bf04",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-06",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7f56ac00-d8a7-409d-a939-7b2066b37eac",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-07",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0e44dd04-d8d5-46d8-a17b-87280fa7ad63",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-08",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "d19d2a0e-8d11-4df2-ad6e-e4eb9aa66c80",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-09",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "8c289e31-f281-40e0-a364-5b6b2f7457fa",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "DEXTSOFTWA-2026-10",
+   "Contact": {
+    "ContactID": "d028abd9-4131-438c-a2cc-f102dd855860",
+    "Name": "Dext Software Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 30,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "b4141937-8662-4411-a4d6-447186039c0c",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2025-10",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "bc2a440d-2fc2-4624-a2ee-c2ab0ddec247",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2025-11",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "159cd91a-d713-4a44-ab78-2e6b835bd681",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2025-12",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "72795a23-fbd8-4102-a440-92c1eb945acf",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-01",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "6ea2fca5-acb6-4ca4-a8fc-e9b3416284c3",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-02",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7ba2fd44-b9b7-44f8-a4ff-47bdb2dac73d",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-03",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e6dc8732-1da0-479f-a253-bbe43ad5a7e9",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-04",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "6c0e6e74-4294-4b80-a6c3-26429f06583f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-05",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "09246cd4-e785-4f1a-a8b6-bbc6f105fc20",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-06",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "87dccfe0-7b89-4db1-a0ae-73e93a2d3229",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-07",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "54377b42-30f1-41a5-a509-d34b43e740ec",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-08",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "b11129f5-12f9-48f1-ab9b-b077e007431e",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-09",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "28a2e2f7-394a-4534-a5f8-c67e705ca8e9",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "GOCARDLESS-2026-10",
+   "Contact": {
+    "ContactID": "da7046a2-9b5c-4765-a130-2be06009390f",
+    "Name": "GoCardless Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 95,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "fa020afe-c92f-4ad0-a93f-4879e6d756aa",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2025-10",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "32904cb8-526c-4fe6-a7a2-dbf2a63b2799",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2025-11",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "066d5c2b-0970-4743-a06a-0a1240e75565",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2025-12",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "64942924-6b1e-427f-ab06-58094ccb203a",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-01",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0823013a-c982-4160-a540-144b24b54056",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-02",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "cc3c6474-9563-4161-a7d3-092e08ec5acd",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-03",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "c631e7fe-a873-4bfc-abab-d1cb9941e30d",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-04",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "656df904-e164-425a-a795-1a97868b676e",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-05",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "54abba0f-590f-4f39-abf6-7f27e0387636",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-06",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00a97b3a-b439-4555-a81e-7dbc255c46ae",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-07",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "3d160a86-d22e-4441-ad58-050f2d519f61",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-08",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "7f86935f-c485-454a-afa0-ed9c0d932fdf",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-09",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "5cee4036-8ad3-4629-a152-0d4400884bb3",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "BRIGHTPAYC-2026-10",
+   "Contact": {
+    "ContactID": "3435af46-6cf0-406d-a597-581567e88721",
+    "Name": "BrightPay Connect"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 20,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "805668bc-57e0-4622-a700-91c786b9892c",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-10",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1760486400000+0000)/",
+   "DateString": "2025-10-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e1f8b1d2-e32d-43f6-adb8-3d513d725b37",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-11",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1763164800000+0000)/",
+   "DateString": "2025-11-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "03bbd1f7-73b5-4ef5-a445-d9f7d7fdb54f",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2025-12",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1765756800000+0000)/",
+   "DateString": "2025-12-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "0efe3e73-ccc1-4a2c-a3f2-6a96a239517e",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-01",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1768435200000+0000)/",
+   "DateString": "2026-01-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "f1e70269-9c63-4cf9-a1e6-878f653798f8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-02",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1771113600000+0000)/",
+   "DateString": "2026-02-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e6bd514b-9eb2-4dd9-a3a4-c3a77f134bb8",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-03",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1773532800000+0000)/",
+   "DateString": "2026-03-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "d40df2ae-09ab-445d-ae4b-87acd0e23a4d",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-04",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1776211200000+0000)/",
+   "DateString": "2026-04-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "4ccbc8e6-3a17-4784-a411-922364fd73cf",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-05",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1778803200000+0000)/",
+   "DateString": "2026-05-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "9c165954-8b4c-439d-add1-94b32c0aee56",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-06",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1781481600000+0000)/",
+   "DateString": "2026-06-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "17ad48f4-41a4-4cea-a8e1-d96433409d3b",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-07",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1784073600000+0000)/",
+   "DateString": "2026-07-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "17e02eb7-322a-4c93-a00a-bfba8c0351f6",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-08",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1786752000000+0000)/",
+   "DateString": "2026-08-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "e0a470f4-1897-42f1-a0e5-8a2ae41da0b6",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-09",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1789430400000+0000)/",
+   "DateString": "2026-09-15T00:00:00",
+   "Status": "PAID",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  },
+  {
+   "InvoiceID": "044db7f0-9ba0-4180-a5d6-ef210bf04513",
+   "Type": "ACCPAY",
+   "InvoiceNumber": "XEROUKLTD-2026-10",
+   "Contact": {
+    "ContactID": "c478232d-90dc-40cb-a288-102fa2d2f70f",
+    "Name": "Xero (UK) Ltd"
+   },
+   "Date": "/Date(1792022400000+0000)/",
+   "DateString": "2026-10-15T00:00:00",
+   "Status": "AUTHORISED",
+   "Total": 59,
+   "CurrencyCode": "GBP",
+   "CurrencyRate": 1,
+   "LineItems": [
+    {
+     "AccountCode": "485"
+    }
+   ]
+  }
+ ]
+}
