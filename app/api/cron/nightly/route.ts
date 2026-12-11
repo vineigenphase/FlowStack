@@ -9,6 +9,7 @@ import { peerBand } from "@/lib/prices";
 import { runRefresh } from "@/lib/sync/refresh";
 import { log } from "@/lib/log";
 import { purgeGuests } from "@/lib/demo";
+import { purgeRateLimits } from "@/lib/http/rate-limit";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;
@@ -28,6 +29,8 @@ export const GET = handle(async (req: Request) => {
   const stale = await markStale();
   // /demo guests: forget what they did after 24 hours (NEXT-STEPS P0.2).
   const guestActionsPurged = await purgeGuests();
+  // SECURITY-BUILD §2.4: rate-limit buckets idle for a day.
+  const rateLimitsPurged = await purgeRateLimits();
   const db = await adminDb();
   const due = await orgsWithDueCheckins();
   let refreshed = 0;
@@ -46,5 +49,5 @@ export const GET = handle(async (req: Request) => {
       log.error({ err: { message: (e as Error).message }, orgId }, "nightly check-ins failed for org");
     }
   }
-  return { stale, guestActionsPurged, checkins: { orgs: due.length, refreshed, judged } };
+  return { stale, guestActionsPurged, rateLimitsPurged, checkins: { orgs: due.length, refreshed, judged } };
 });

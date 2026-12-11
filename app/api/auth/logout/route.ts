@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
  * 302s to /. `?everywhere=1` also revokes every other session of this user ("Sign out everywhere" in Settings).
  */
 export const POST = handle(async (req: Request) => {
-  assertSameOrigin(req);
+  await assertSameOrigin(req);
   const s = await getSession();
   const userId = s.userId;
   const everywhere = new URL(req.url).searchParams.get("everywhere") === "1";

@@ -5,6 +5,7 @@ import { getOAuthState } from "@/lib/auth/session";
 import { authorizeUrl, newPkce } from "@/lib/xero/oauth";
 import { connectionUse } from "@/lib/me";
 import { safeNext } from "@/lib/ui/signin";
+import { ipKey, rateLimit } from "@/lib/http/rate-limit";
 
 export const dynamic = "force-dynamic";
 
@@ -13,6 +14,7 @@ export const dynamic = "force-dynamic";
  * GET or POST; always a 302, never HTML (S2). Scopes and redirect_uri come only from env; nothing in the request sets them.
  */
 async function start(req: NextRequest) {
+  await rateLimit("auth", ipKey(req), req);
   if (!env().XERO_CLIENT_ID || !env().XERO_CLIENT_SECRET) {
     throw new HttpError(503, "Xero app not configured: set XERO_CLIENT_ID and XERO_CLIENT_SECRET (or use /api/dev/login in fixtures mode)");
   }

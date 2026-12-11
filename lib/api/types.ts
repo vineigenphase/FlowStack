@@ -18,7 +18,8 @@ export interface ApiError { code: ErrorCode; message: string; retryable: boolean
 export type ErrorCode =
   | "UNAUTHENTICATED" | "FORBIDDEN" | "NOT_FOUND" | "VALIDATION"
   | "XERO_NOT_CONNECTED" | "XERO_RATE_LIMITED" | "XERO_CONNECTION_CAP" | "XERO_UNAVAILABLE"
-  | "REFRESH_IN_PROGRESS" | "BILLING_REQUIRED" | "INTERNAL";
+  | "REFRESH_IN_PROGRESS" | "BILLING_REQUIRED" | "INTERNAL"
+  | "RATE_LIMITED";   // SECURITY-BUILD §2.4: our own limits (Retry-After header); XERO_RATE_LIMITED is Xero's
 
 export interface Period { label: string; from: ISODate | null; to: ISODate }   // from null for "as at"
 export interface FactValue<T> { value: T | null; state: FactState; source?: { url: string; checkedAt: ISODate }; quote?: string }

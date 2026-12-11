@@ -35,6 +35,7 @@ export function WaitlistForm() {
         role: f.get("role"),
         industry: f.get("industry"),
         consent: f.get("consent") === "on",
+        website: f.get("website") ?? "",
       }),
     }).catch(() => null);
     if (res?.ok) return setState("done");
@@ -51,6 +52,13 @@ export function WaitlistForm() {
         void submit(e.currentTarget);
       }}
     >
+      {/* Honeypot (SECURITY-BUILD §2.4): hidden from people and screen readers; bots that fill it are ignored. */}
+      <div className="hp" aria-hidden="true">
+        <label>
+          Website
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <label>
         Work email
         <input name="email" type="email" autoComplete="email" required maxLength={200} />

@@ -15,6 +15,7 @@ import { AccessDeniedError } from "@/lib/access";
 import { executeRefresh, startRefresh, type RunRow } from "@/lib/sync/refresh";
 import { errorText } from "@/lib/sync/error-text";
 import { safeNext, sameOrigin } from "@/lib/ui/signin";
+import { ipKey, rateLimit } from "@/lib/http/rate-limit";
 
 export const dynamic = "force-dynamic";
 
@@ -45,6 +46,7 @@ function redirectTo(path: string) {
 /** Exchange the code, verify the id_token, upsert user/org/connection, start the first refresh. */
 export const GET = handle(async (req: NextRequest) => {
   const url = new URL(req.url);
+  await rateLimit("auth", ipKey(req), req);
   // fs_oauth (verifier, state, invite, next) is single-use: read it, then clear it whatever happens next.
   const oauth = await getOAuthState();
   const saved = { state: oauth.state, verifier: oauth.verifier, nonce: oauth.nonce, invite: oauth.invite ?? null, next: oauth.next };

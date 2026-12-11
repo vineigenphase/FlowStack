@@ -1,6 +1,7 @@
 import { body, handle, HttpError } from "@/lib/api";
 import { getSession, guestOn } from "@/lib/auth/session";
 import { isMember } from "@/lib/me";
+import { ipKey, rateLimit } from "@/lib/http/rate-limit";
 import { orgFromUrl, ReportInput, submitReport } from "@/lib/report";
 
 export const dynamic = "force-dynamic";
@@ -18,5 +19,6 @@ export const POST = handle(async (req: Request) => {
     if (guestId || (s.userId && (await isMember(s.userId, pageOrg)))) orgId = pageOrg;
   }
   if (!s.userId && !guestId) throw new HttpError(401, "Sign in, or open the demo, to send a report");
+  await rateLimit("report", s.userId ? `user:${s.userId}` : guestId ? `guest:${guestId}` : `ip:${ipKey(req)}`, req);
   return submitReport(b, { email: s.email ?? null, guestId }, orgId);
 });

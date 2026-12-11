@@ -563,3 +563,21 @@ Branch `security` off `hotfix/open-redirect` (= main c1dd2e9 + 84524df). Not mer
 - **Deletion** (correction: the spec called 24-hour deletion of disconnected orgs' data "built"; it isn't). Tokens were wiped but the data wasn't, even though `/connect` promises "we delete your data when you do". Built in Phase 3, with a test.
 - Until the owner decides: session lifetimes as proposed in §1.3, secretbox kept (meets S1), Postgres rate limits.
 - `tests/crawl.test.ts` "facts go stale" hard-coded `2027-03-01`, which stopped being 90 days after "now" around 1 Dec 2026, so it fails on main too. Changed to a date relative to now.
+
+### Phase 1 findings (10 Dec 2026)
+- **prompt=login**: Xero's discovery document doesn't list `prompt_values_supported`, so forcing re-entry of the password for admin re-auth is behind `XERO_PROMPT_LOGIN` (default off). The owner can try it on production (owner-actions.md). Without it, admin re-auth is a fresh OAuth round trip, which Xero may satisfy from its own session.
+- Admin **pages** still show the "Sign in with Xero" block to non-admins (owner's 24 Nov design); admin **APIs** answer 404. A test pins both.
+- With an empty `ADMIN_EMAILS` and dev login allowed (fixtures mode, not production), `dev@localhost` counts as an admin email, so local dev tools keep working. Never in production.
+- The session cookie got the `__Host-` prefix, so **everyone is signed out once** after the merge (owner-actions.md).
+- Token keys: `TOKEN_ENC_KEYS="v1:…,v2:…"`; the old `TOKEN_ENC_KEY` still works as v1. Rotation is `pnpm keys:rotate` (guarded by guard-env; never run against production by me).
+
+### Phase 2: web hardening (10 Dec 2026)
+- **Headers** in `next.config.ts` (static) and **CSP** in `proxy.ts` (Next 16's name for middleware) with a per-request nonce. Report-only until `CSP_ENFORCE=true` (owner flips it after a week of clean `/api/csp-report` logs). HSTS without `preload` until the owner confirms the domain.
+- Side effect: the root layout reads the nonce from `headers()`, so **every page is now dynamically rendered**. A nonce CSP needs that anyway (a static page's inline script can't carry a per-request nonce). Pages were already mostly dynamic (`force-dynamic`); the landing and catalogue pages lose static caching.
+- `style-src-attr 'unsafe-inline'` is allowed: React `style={{…}}` attributes (13 of them) can't run script. `<style>` and `<script>` elements need the nonce.
+- **Origin check** for every POST/PUT/PATCH/DELETE under `/api` lives in `proxy.ts` (exempt: Stripe webhook, cron, csp-report). The API matcher entry has no prefetch exclusion, so a `purpose: prefetch` header can't skip it. There are no server actions in the app (checked); if any are added, they're POSTs to page routes and need their own check.
+- `/api/join/[token]` no longer joins on GET: GET → `/practice/join/[token]` confirmation page → its button POSTs.
+- **Unknown keys**: the shared `body()` helper refuses keys an object schema doesn't declare, looking through `.and()`, unions and transforms, so every route gets `.strict()` behaviour without rewriting each schema. Records/catchall schemas are untouched.
+- **Rate limits**: Postgres token bucket (`rate_limits`, migration 0029, RLS on, owner role only), one atomic upsert per hit. Keys are `bucket:<HMAC(IP)|user:|org:|guest:>`, never a raw IP. 429 + `Retry-After`, code `RATE_LIMITED`; auth limits also write an `auth.rate_limited` audit row. Idle buckets purged nightly. Waitlist has a honeypot (`website`) that gets the same "ok".
+- Tests: `route-guards` (every route guarded or public with a reason; no GET writes; no `sql.raw`; only the theme script uses `dangerouslySetInnerHTML`), `idor` (every org/firm/flag handler × method as a member of another business → refused, mutation-checked; forged `activeOrgId`; firm scope; guests can't write), `web-hardening`, `security-check`.
+- `pnpm security:check`: client-bundle secret scan, NODE_ENV, DEV_TOOLS in production only with `DEV_TOOLS_DELIBERATE=1`, no fixtures mode on a deploy, `sslmode=require` on remote DB URLs. `/api/health` also reports `db_tls`.

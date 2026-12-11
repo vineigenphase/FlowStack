@@ -33,12 +33,14 @@ export function codeFor(status: number): ErrorCode {
  * Error body: the UI-SPEC ApiError fields plus `error` (same text as `message`) for components written before it.
  * requestId is also the x-request-id header and is logged with server errors, so a bug report can quote it.
  */
-function errorResponse(status: number, e: { message: string; code?: ErrorCode; details?: unknown }, requestId: string): Response {
+function errorResponse(status: number, e: { message: string; code?: ErrorCode; details?: unknown; retryAfter?: number }, requestId: string): Response {
   const code = e.code ?? codeFor(status);
   const retryable = status >= 500 || status === 429 || code === "REFRESH_IN_PROGRESS";
   const out: ApiError & { error: string; details?: unknown } = { code, message: e.message, retryable, requestId, error: e.message };
   if (e.details !== undefined) out.details = e.details;
-  return NextResponse.json(out, { status, headers: { "x-request-id": requestId } });
+  const headers: Record<string, string> = { "x-request-id": requestId };
+  if (status === 429 && e.retryAfter) headers["retry-after"] = String(e.retryAfter);
+  return NextResponse.json(out, { status, headers });
 }
 
 /** Wrap a route handler: typed errors → JSON, Zod errors → 400, anything else → 500 without internals. */
@@ -59,12 +61,57 @@ export function handle<A extends unknown[]>(fn: (...args: A) => Promise<Response
   };
 }
 
+type Def = { type: string; shape?: Record<string, unknown>; left?: unknown; right?: unknown; in?: unknown; options?: unknown[]; innerType?: unknown; catchall?: unknown };
+const defOf = (s: unknown): Def | undefined => (s as { _zod?: { def?: Def } } | undefined)?._zod?.def;
+
+/**
+ * The keys an object schema accepts, looking through intersections, unions, transforms and optional/default
+ * wrappers. null = can't tell (records, catchall objects, non-objects): unknown keys are then not checked.
+ */
+export function knownKeys(schema: unknown): Set<string> | null {
+  const d = defOf(schema);
+  if (!d) return null;
+  switch (d.type) {
+    case "object": {
+      if (d.catchall && defOf(d.catchall)?.type !== "never") return null;
+      return new Set(Object.keys(d.shape ?? {}));
+    }
+    case "intersection": {
+      const a = knownKeys(d.left);
+      const b = knownKeys(d.right);
+      return a && b ? new Set([...a, ...b]) : null;
+    }
+    case "union": {
+      const sets = (d.options ?? []).map(knownKeys);
+      return sets.every(Boolean) ? new Set(sets.flatMap((x) => [...x!])) : null;
+    }
+    case "pipe":
+      return knownKeys(d.in);
+    case "optional":
+    case "nullable":
+    case "default":
+    case "readonly":
+      return knownKeys(d.innerType);
+    default:
+      return null;
+  }
+}
+
+/**
+ * Parse a JSON body with Zod (SECURITY-BUILD §2.3). Unknown top-level keys are refused (400), the same as
+ * `.strict()`, for every object schema, including intersections and transforms.
+ */
 export async function body<T extends z.ZodType>(req: Request, schema: T): Promise<z.infer<T>> {
   let json: unknown;
   try {
     json = await req.json();
   } catch {
     throw new HttpError(400, "Body must be JSON");
+  }
+  const keys = json && typeof json === "object" && !Array.isArray(json) ? knownKeys(schema) : null;
+  if (keys) {
+    const extra = Object.keys(json as object).filter((k) => !keys.has(k));
+    if (extra.length) throw new HttpError(400, "Invalid request", [{ code: "unrecognized_keys", keys: extra.slice(0, 10), path: [] }]);
   }
   return schema.parse(json);
 }

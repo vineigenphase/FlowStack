@@ -27,6 +27,7 @@ vi.mock("@/lib/auth/connect", async (orig) => ({
 }));
 const audited: { action: string; outcome?: string; reason?: string }[] = [];
 vi.mock("@/lib/audit", () => ({ audit: async (e: { action: string; outcome?: string; reason?: string }) => void audited.push(e) }));
+vi.mock("@/lib/http/rate-limit", () => ({ rateLimit: async () => {}, ipKey: () => "ip" }));
 vi.mock("@/lib/sync/refresh", () => ({ startRefresh: async () => ({ id: "run-1" }), executeRefresh: async () => {} }));
 vi.mock("next/server", async (orig) => ({ ...(await orig<typeof import("next/server")>()), after: () => {} }));
 

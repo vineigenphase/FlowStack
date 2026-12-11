@@ -9,6 +9,7 @@ import {
   customType,
   date,
   index,
+  doublePrecision,
   integer,
   jsonb,
   numeric,
@@ -68,6 +69,16 @@ export const sessions = pgTable(
   },
   (t) => [index("sessions_user").on(t.userId, t.revokedAt)],
 );
+
+/**
+ * Token buckets for rate limits (SECURITY-BUILD §2.4). key = "<bucket>:<HMAC of IP | user id | org id>", never a raw
+ * IP. Rows idle for a day are purged nightly. Owner connection only.
+ */
+export const rateLimits = pgTable("rate_limits", {
+  key: text("key").primaryKey(),
+  tokens: doublePrecision("tokens").notNull(),
+  updatedAt: ts("updated_at").notNull().defaultNow(),
+});
 
 export const orgs = pgTable("orgs", {
   id: uuid("id").primaryKey().defaultRandom(),

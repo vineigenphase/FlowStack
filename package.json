@@ -29,7 +29,8 @@
     "crawl:probe": "tsx scripts/probe-paths.ts",
     "queue": "tsx scripts/queue.ts",
     "deploy:check": "tsx scripts/deploy-check.ts",
-    "keys:rotate": "tsx scripts/keys-rotate.ts"
+    "keys:rotate": "tsx scripts/keys-rotate.ts",
+    "security:check": "tsx scripts/security-check.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",

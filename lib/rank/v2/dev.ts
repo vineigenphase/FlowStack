@@ -7,6 +7,7 @@ import { detectedApps, flags, orgs, recommendations, statementLines, statements 
 import { HttpError } from "@/lib/api";
 import { getSession } from "@/lib/auth/session";
 import { isAdminUser } from "@/lib/auth/admin";
+import { rateLimit } from "@/lib/http/rate-limit";
 import { apps as catalogApps, rulesFile, type ScoringV2 } from "@/lib/catalog/load";
 import { withOrg } from "@/lib/db/client";
 import { env } from "@/lib/env";
@@ -22,6 +23,7 @@ export async function requireDevTools(): Promise<{ userId: string }> {
   const s = await getSession();
   if (!s.userId) throw new HttpError(404, "Not found");
   if (!(await isAdminUser(s.userId))) throw new HttpError(404, "Not found");
+  await rateLimit("dev", `user:${s.userId}`);
   return { userId: s.userId };
 }
 

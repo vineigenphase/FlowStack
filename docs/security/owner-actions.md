@@ -14,6 +14,14 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] Vercel (Production + Preview): set `TOKEN_ENC_KEYS=v1:<the current TOKEN_ENC_KEY>`. The old variable still works as v1, so this can wait. Also set `IP_HASH_SALT` (`openssl rand -base64 32`); without it no IP hash is stored.
 - [ ] Optional: try `prompt=login` on preview with `XERO_PROMPT_LOGIN=true` (Xero doesn't advertise support), then decide whether to turn it on in prod.
 
+## After merging `security` (Phase 2)
+- [ ] Watch `csp violation` lines in Vercel logs for about a week (the CSP is report-only). When only expected noise remains (browser extensions), set `CSP_ENFORCE=true` in Production + Preview.
+- [ ] Check `GET /api/health` shows `"db_tls": true` on production and preview. If false, add `?sslmode=require` to that environment's Neon URLs.
+- [ ] Vercel → Domains: check the custom domain serves TLS 1.2+ only (Vercel's default). Once you're sure every subdomain is HTTPS-only, decide whether to add `preload` to HSTS (hard to undo: browsers cache the preload list for months).
+- [ ] Waitlist spam: a honeypot plus 5/hour per IP for now. Add a CAPTCHA only if spam gets through (your call).
+- [ ] `DEV_TOOLS` on production now fails `pnpm security:check` unless `DEV_TOOLS_DELIBERATE=1` is also set. If you keep dev tools on in production on purpose, set that too.
+- [ ] The landing and catalogue pages are no longer statically cached (a nonce CSP needs each page rendered per request). Watch function usage on Vercel for the first week.
+
 ## Laptop
 - [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Scripts now refuse remote databases unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1`. `keys:rotate` is guarded now; the other scripts get the guard in Phase 3.
 - [ ] Your personal email was in the repo (crawler User-Agent, `.env.example`, `BACKEND.md`, `scripts/vercel-env.sh`, two tests). It's removed on `security`, but it stays in git history. The crawler sent it to every vendor site it fetched. Optional: set `CRAWL_CONTACT` to a role address.

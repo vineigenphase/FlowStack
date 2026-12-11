@@ -204,6 +204,13 @@
       "when": 1796905364980,
       "tag": "0028_security_key_version",
       "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1796920463024,
+      "tag": "0029_security_rate_limits",
+      "breakpoints": true
     }
   ]
 }
