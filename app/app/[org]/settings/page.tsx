@@ -6,11 +6,13 @@ import { ActiveSessions } from "@/components/active-sessions";
 import { ThemeToggle } from "@/components/theme-toggle";
 import Link from "next/link";
 import { subscriptionOf } from "@/lib/api/contract";
+import { YourData } from "@/components/your-data";
 
 export const dynamic = "force-dynamic";
 
-export default async function SettingsPage({ params }: { params: Promise<{ org: string }> }) {
+export default async function SettingsPage({ params, searchParams }: { params: Promise<{ org: string }>; searchParams: Promise<{ delete?: string }> }) {
   const { org } = await params;
+  const mismatch = (await searchParams).delete === "confirm";
   if (await guestOn(org)) {
     return (
       <section className="panel">
@@ -19,8 +21,9 @@ export default async function SettingsPage({ params }: { params: Promise<{ org: 
       </section>
     );
   }
+  let via: string;
   try {
-    await requireOrgMember(org);
+    via = (await requireOrgMember(org)).via;
   } catch {
     return null;
   }
@@ -42,6 +45,8 @@ export default async function SettingsPage({ params }: { params: Promise<{ org: 
       <p>
         <Link href={`/app/${org}/billing`}>Plans and billing</Link>
       </p>
+
+      <YourData org={org} canExport={via === "org"} mismatch={mismatch} />
     </>
   );
 }

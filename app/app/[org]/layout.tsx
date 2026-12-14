@@ -12,6 +12,7 @@ import { OrgSwitcher } from "@/components/org-switcher";
 import { ReportProblem } from "@/components/report-problem";
 import { myOrgs } from "@/lib/me";
 import { DevMount } from "@/components/dev/dev-mount";
+import { LegalLinks } from "@/components/legal";
 
 export const dynamic = "force-dynamic";
 
@@ -75,6 +76,7 @@ export default async function OrgLayout({ children, params }: { children: ReactN
       <main className="wrap">{children}</main>
       <footer className="wrap foot">
         <ReportProblem />
+        <LegalLinks />
       </footer>
       {guest ? null : <DevMount org={org} />}
     </>

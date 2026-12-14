@@ -52,6 +52,16 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] Read `docs/security/incident-response.md`, check the names (Vinu lead, Luke backup), and keep an offline copy. Try `pnpm incident:revoke-all` and `pnpm incident:rotate` once on a local or preview database so you know what they do.
 - [ ] Sentry v11 no longer has `sendDefaultPii`; `dataCollection` in `instrumentation.ts` is its replacement and collects nothing extra. Mention this if Xero's reviewer asks for `sendDefaultPii: false`.
 
+## After pushing `security` (Phase 6)
+- [ ] **Legal text:** `/privacy`, `/terms` and `docs/legal/dpa-template.md` are drafts marked DRAFT, NOT LEGAL ADVICE. Give them to your lawyer; fill every [square bracket] (company name and number, address, privacy contact email, plans and refunds, liability, governing law). Send me the final text and I'll replace the drafts and remove the banner.
+- [ ] **ICO registration:** register with the ICO (data protection fee) and send me the number for the privacy page.
+- [ ] **Sentry region:** check the DSN host in Vercel. `*.ingest.de.sentry.io` = EU; `*.ingest.sentry.io` = US. If US, keep it (it's in the sub-processor list as US) or move to an EU-region Sentry org. Tell me which and I'll update `lib/legal/processors.ts`.
+- [ ] **DPAs:** accept the DPA in each provider's dashboard (Vercel, Neon, Stripe, Sentry, Anthropic) and keep copies. Confirm the transfer safeguard listed for each in `docs/security/sub-processors.md` against its current DPA.
+- [ ] **Email provider:** when you choose one, add it to `lib/legal/processors.ts` (`pnpm subprocessors:doc`) and give customers 30 days' notice, as the DPA template promises.
+- [ ] Data location (S9) checked: Neon is London (`aws-eu-west-2`), Vercel functions London (`lhr1`). Nothing to move.
+- [ ] **Decide:** should disconnecting also cancel Stripe? Today only "Delete my account and data" does; the nightly deletion after a disconnect leaves the Stripe subscription running (data-inventory Gap 5). I'd make it cancel.
+- [ ] Try "Download this business's data" and "Delete my account and data" (Settings → Your data) on a preview with a test account.
+
 ## Laptop
 - [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Every script that opens a database now refuses a remote one unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1` (Phase 3: the guard runs in `openDb`).
 - [ ] Your personal email was in the repo (crawler User-Agent, `.env.example`, `BACKEND.md`, `scripts/vercel-env.sh`, two tests). It's removed on `security`, but it stays in git history. The crawler sent it to every vendor site it fetched. Optional: set `CRAWL_CONTACT` to a role address.

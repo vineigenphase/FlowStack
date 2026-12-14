@@ -23,6 +23,8 @@ const PUBLIC: Record<string, string> = {
   "app/apps/page.tsx": "public app directory (catalogue data, no customer data)",
   "app/apps/[id]/page.tsx": "public app dossier",
   "app/connect/page.tsx": "before-you-connect page",
+  "app/privacy/page.tsx": "privacy notice and sub-processors (static text)",
+  "app/terms/page.tsx": "terms of service (static text)",
   "app/connect/limit/page.tsx": "plan cap explainer",
   "app/p/[token]/page.tsx": "client proposal: the unguessable token is the key",
   "app/practice/join/[token]/page.tsx": "invite confirmation; requireUser decides what's shown, joining is a POST",

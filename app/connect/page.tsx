@@ -2,6 +2,7 @@ import Link from "next/link";
 import { accessMode } from "@/lib/access";
 import { signInHref } from "@/lib/ui/signin";
 import { demoEnabled } from "@/lib/demo";
+import { LegalLinks } from "@/components/legal";
 
 export const dynamic = "force-dynamic";
 
@@ -42,7 +43,11 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
           <li>Train AI on your data.</li>
           <li>Sell your data.</li>
         </ul>
-        <p className="muted small">You can disconnect at any time in Settings; we delete your data when you do.</p>
+        <p className="muted small">
+          You can disconnect at any time in Settings; we delete your data within 24 hours when you do. Read our{" "}
+          <Link href="/privacy">privacy notice</Link> (including <Link href="/privacy#processors">who processes data for us</Link>) and{" "}
+          <Link href="/terms">terms</Link> before you connect.
+        </p>
       </section>
 
       {invite && !si.dev ? (
@@ -69,6 +74,9 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
           </>
         ) : null}
       </p>
+      <footer className="foot">
+        <LegalLinks />
+      </footer>
     </main>
   );
 }

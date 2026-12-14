@@ -44,6 +44,7 @@ main.wrap { padding-bottom: 64px; }
 .btn:focus-visible, .link-btn:focus-visible, a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .btn:disabled { cursor: default; opacity: 0.55; }
 .btn.ghost { color: var(--text); background: var(--surface); border-color: var(--border-strong); }
+.btn.danger { color: var(--danger); background: var(--surface); border-color: var(--danger); box-shadow: none; }
 .btn.ghost[aria-pressed="true"], .btn.ghost[aria-checked="true"] { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
 
 .refresh { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 16px 0 4px; }
@@ -397,3 +398,10 @@ body:has(.dev-rail) { padding-left: 76px; }
 .dev-links h3 { margin: 16px 0 4px; }
 details.card > summary { cursor: pointer; }
 @media (max-width: 640px) { .dev-link-list li { grid-template-columns: 1fr; gap: 2px; } }
+
+/* Legal pages (SECURITY-BUILD §6) */
+.prose { max-width: 820px; }
+.prose ul { padding-left: 20px; }
+.prose li { margin: 6px 0; }
+.table-wrap { overflow-x: auto; }
+.legal-links { margin-top: 24px; }

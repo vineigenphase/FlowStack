@@ -11,7 +11,7 @@ import path from "node:path";
 import Stripe from "stripe";
 import { parse } from "yaml";
 import { z } from "zod";
-import { eq } from "drizzle-orm";
+import { eq, inArray, or } from "drizzle-orm";
 import { paymentsLog, subscriptions } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
 import { env } from "@/lib/env";
@@ -147,6 +147,34 @@ export async function createPortal(owner: Owner) {
   const back = backPath(owner);
   const session = await stripe().billingPortal.sessions.create({ customer: sub.stripeCustomerId, return_url: `${env().APP_URL}${back}` });
   return { url: session.url };
+}
+
+/**
+ * Cancel at Stripe, now, every live subscription of these businesses and practices (account deletion, SECURITY-BUILD
+ * §6). Best effort per subscription: returns how many were cancelled and how many failed, so the caller can audit it.
+ * With billing off (no Stripe key) nothing can be live at Stripe, so there is nothing to cancel.
+ */
+export async function cancelSubscriptionsFor(owners: { orgIds: string[]; firmIds: string[] }, deps: { stripe?: Stripe } = {}) {
+  if (!owners.orgIds.length && !owners.firmIds.length) return { cancelled: 0, failed: 0 };
+  const db = await adminDb();
+  const rows = await db
+    .select({ id: subscriptions.stripeSubscriptionId, status: subscriptions.status })
+    .from(subscriptions)
+    .where(or(owners.orgIds.length ? inArray(subscriptions.orgId, owners.orgIds) : undefined, owners.firmIds.length ? inArray(subscriptions.firmId, owners.firmIds) : undefined));
+  const live = rows.filter((r) => r.status !== "canceled" && r.status !== "incomplete_expired");
+  if (!live.length) return { cancelled: 0, failed: 0 };
+  if (!deps.stripe && !billingStatus().enabled) return { cancelled: 0, failed: live.length };
+  const s = deps.stripe ?? stripe();
+  let cancelled = 0;
+  for (const r of live) {
+    try {
+      await s.subscriptions.cancel(r.id);
+      cancelled++;
+    } catch {
+      // Reported as failed; the owner cancels it by hand in the Stripe dashboard (docs/security/owner-actions.md).
+    }
+  }
+  return { cancelled, failed: live.length - cancelled };
 }
 
 const periodEnd = (sub: Stripe.Subscription): Date | null => {

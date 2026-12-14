@@ -1,6 +1,7 @@
 import { env } from "@/lib/env";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { LegalLinks } from "@/components/legal";
 import { HttpError } from "@/lib/api";
 import { requireFirmMember } from "@/lib/firms";
 import { FirmNav } from "@/components/firm-nav";
@@ -44,6 +45,9 @@ export default async function FirmLayout({ children, params }: { children: React
         <div className="wrap"><FirmNav firm={firm} digest={env().MONDAY_DIGEST_ENABLED} /></div>
       </header>
       <main className="wrap">{children}</main>
+      <footer className="wrap foot">
+        <LegalLinks />
+      </footer>
     </>
   );
 }
