@@ -1,0 +1,16 @@
+# SECURITY-BUILD Phase 4: weekly dependency and GitHub Actions updates. Security updates also arrive as soon as an
+# advisory is published, once Dependabot security updates are switched on in the repo settings (owner action).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly, day: monday }
+    target-branch: dev
+    open-pull-requests-limit: 10
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly, day: monday }
+    target-branch: dev

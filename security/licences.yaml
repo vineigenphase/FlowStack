@@ -1,0 +1,54 @@
+# Licence policy for dependencies (SECURITY-BUILD Phase 4). Read by `pnpm licences:check`.
+# An SPDX id matches an entry exactly, or by prefix when the entry ends in "*".
+# Expressions: "A OR B" takes the best option, "A AND B" the worst part.
+#
+#   allow  -> fine
+#   review -> needs the owner's review: listed under `exceptions` once reviewed (warns until then)
+#   block  -> fails CI, no exceptions
+#   anything not listed -> fails CI unless the package is under `exceptions`
+
+allow:
+  - MIT
+  - ISC
+  - BSD-2-Clause
+  - BSD-3-Clause
+  - Apache-2.0
+  - 0BSD
+  - CC0-1.0
+  - Unlicense
+  - BlueOak-1.0.0
+  - Python-2.0
+
+review:
+  - MPL-2.0
+  - LGPL-*
+  - CC-BY-*
+
+block:
+  - GPL-*
+  - AGPL-*
+  - SSPL*
+  - BUSL*
+  - Commons-Clause
+  - UNKNOWN
+  - UNLICENSED
+
+# One entry per package (name may end in "*"). status: reviewed (owner said OK) | pending (owner hasn't looked yet).
+# Pending entries keep CI green but are listed as open in docs/security/third-party-licences.md and owner-actions.md.
+exceptions:
+  - package: lightningcss*
+    licence: MPL-2.0
+    status: pending
+    why: CSS minifier used by Next at build time; nothing of it ships modified. MPL is file-level copyleft and only bites if we change its files.
+  - package: caniuse-lite
+    licence: CC-BY-4.0
+    status: pending
+    why: Browser support data used by the build (browserslist). CC-BY asks for attribution, given in NOTICE.
+  - package: "@img/sharp-*"
+    licence: Apache-2.0 AND LGPL-3.0-or-later
+    status: pending
+    why: Prebuilt libvips binary used by Next image optimisation, dynamically linked and unmodified, which LGPL allows.
+  - package: sentry
+    licence: FSL-1.1-Apache-2.0
+    status: pending
+    why: Sentry CLI, pulled in by @sentry/nextjs for source-map upload at build time. Functional Source Licence - any use except a competing product, becomes Apache-2.0 two years after each release.

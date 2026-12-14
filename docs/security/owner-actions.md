@@ -32,6 +32,17 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] Anthropic: arrange **zero data retention** for the API org used by Ask and the crawler (it's an account setting with Anthropic, not code), and keep the confirmation for the evidence pack.
 - [ ] Decide the gaps in data-inventory.md: deleting users with no orgs left (and erasure requests), waitlist retention (proposed 12 months), `payments_log` (proposed 6 years). Also confirm the proposed lawful bases with a lawyer.
 
+## After pushing `security` (Phase 4)
+- [ ] Watch the first run of the new **security** workflow. Two jobs have never run against this repo:
+  - **gitleaks** scans the whole git history. I couldn't run it on the laptop (the download was blocked), so a first-run hit is possible. If one is a real secret, rotate it (removing it from history doesn't make it safe again). If it's a false positive, add a `.gitleaks.toml` allowlist.
+  - **semgrep** (OWASP Top 10 + TypeScript rules) fails on any finding. Expect some findings on the first run; send me the log and I'll fix or justify each one.
+- [ ] GitHub → Settings → Code security: turn on **Dependabot alerts** and **Dependabot security updates**. `.github/dependabot.yml` adds weekly version-update PRs against `dev`.
+- [ ] Optional: protect `main` so the `ci` and `security` checks must pass before a merge.
+- [ ] We use Semgrep, not CodeQL: CodeQL on a private repo needs GitHub's paid Code Security add-on. Switch if you buy it.
+- [ ] **Review 5 licences** (marked `pending` in `security/licences.yaml`; reasons in `docs/security/third-party-licences.md`): `lightningcss` (MPL-2.0), `caniuse-lite` (CC-BY-4.0, credited in NOTICE), `@img/sharp-*` (LGPL-3.0 libvips), and **`sentry`** (the Sentry CLI, FSL-1.1: any use except a product that competes with Sentry; not on your allow/review/block lists). Change `status: pending` to `reviewed` for each you accept.
+- [ ] `pnpm audit` today: 8 moderate, 0 high or critical. CI only fails on high or critical.
+- [ ] `docs/security/data-sources.md`: confirm the Xero App Store terms allow reuse of listing content (ideally in writing from Xero's partner team), and add the Open Government Licence credit for Companies House facts to the vendor page.
+
 ## Laptop
 - [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Every script that opens a database now refuses a remote one unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1` (Phase 3: the guard runs in `openDb`).
 - [ ] Your personal email was in the repo (crawler User-Agent, `.env.example`, `BACKEND.md`, `scripts/vercel-env.sh`, two tests). It's removed on `security`, but it stays in git history. The crawler sent it to every vendor site it fetched. Optional: set `CRAWL_CONTACT` to a role address.
