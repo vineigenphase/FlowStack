@@ -22,8 +22,18 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] `DEV_TOOLS` on production now fails `pnpm security:check` unless `DEV_TOOLS_DELIBERATE=1` is also set. If you keep dev tools on in production on purpose, set that too.
 - [ ] The landing and catalogue pages are no longer statically cached (a nonce CSP needs each page rendered per request). Watch function usage on Vercel for the first week.
 
+## After merging `security` (Phase 3)
+- [ ] Migration 0030 (`xero_connections.disconnected_at`) runs with the merge. Old revoked or error rows use `updated_at` instead, so **any business already disconnected for over 24 h is deleted at the first nightly run after the merge.** Before merging, check what that would delete (read-only):
+  `select o.id, o.name, x.status, x.updated_at from xero_connections x join orgs o on o.id = x.org_id where o.sample = false and x.status <> 'active';`
+- [ ] **Decide:** a business that Xero disconnects (`invalid_grant`) is deleted after **30 days** (a disconnect in FlowStack: within 24 h). Shorter or longer?
+- [ ] `pnpm deploy:check` against a remote database now needs `FLOWSTACK_ALLOW_REMOTE=1` and `--remote-confirmed` (DEPLOY.md updated). The guard also runs inside `openDb` for every script; Vercel is exempt.
+- [ ] Neon restore window is **6 hours** (Free plan). Decide whether to buy a longer window. After any restore, run the nightly cron by hand before reopening the app (data-inventory.md, Backups).
+- [ ] Neon encryption at rest (AES-256): put the link to Neon's security page and a screenshot in the evidence pack.
+- [ ] Anthropic: arrange **zero data retention** for the API org used by Ask and the crawler (it's an account setting with Anthropic, not code), and keep the confirmation for the evidence pack.
+- [ ] Decide the gaps in data-inventory.md: deleting users with no orgs left (and erasure requests), waitlist retention (proposed 12 months), `payments_log` (proposed 6 years). Also confirm the proposed lawful bases with a lawyer.
+
 ## Laptop
-- [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Scripts now refuse remote databases unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1`. `keys:rotate` is guarded now; the other scripts get the guard in Phase 3.
+- [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Every script that opens a database now refuses a remote one unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1` (Phase 3: the guard runs in `openDb`).
 - [ ] Your personal email was in the repo (crawler User-Agent, `.env.example`, `BACKEND.md`, `scripts/vercel-env.sh`, two tests). It's removed on `security`, but it stays in git history. The crawler sent it to every vendor site it fetched. Optional: set `CRAWL_CONTACT` to a role address.
 
 ## Decisions (SECURITY-BUILD §Owner actions)
