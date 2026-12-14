@@ -4,6 +4,7 @@
  * Catalogue tables are global and read-only to the app role.
  */
 import {
+  bigint,
   bigserial,
   boolean,
   customType,
@@ -786,13 +787,27 @@ export const reviewQueue = pgTable(
   (t) => [unique("review_queue_kind_ref").on(t.kind, t.refHash), index("review_queue_open").on(t.status, t.createdAt)],
 );
 
-export const auditLog = pgTable("audit_log", {
-  id: bigserial("id", { mode: "number" }).primaryKey(),
-  actor: text("actor").notNull(),
-  action: text("action").notNull(),
-  target: jsonb("target").notNull(),
-  at: ts("at").notNull().defaultNow(),
-});
+/**
+ * Append-only, hash-chained (SECURITY-BUILD §5.1, migration 0031). A BEFORE INSERT trigger sets seq, prev_hash and
+ * hash under a lock, so callers never set them; UPDATE is refused, and DELETE only for rows over 13 months old.
+ * `pnpm audit:verify` (lib/audit/verify) recomputes the chain.
+ */
+export const auditLog = pgTable(
+  "audit_log",
+  {
+    id: bigserial("id", { mode: "number" }).primaryKey(),
+    actor: text("actor").notNull(),
+    action: text("action").notNull(),
+    target: jsonb("target").notNull(),
+    at: ts("at").notNull().defaultNow(),
+    /** Chain order (set by the trigger; ids can commit out of order). */
+    seq: bigint("seq", { mode: "number" }).unique("audit_log_seq_unique"),
+    prevHash: text("prev_hash"),
+    hash: text("hash"),
+  },
+  // Security alerts count recent rows of one event (SECURITY-BUILD §5.3).
+  (t) => [index("audit_log_action_at").on(t.action, t.at)],
+);
 
 /** Tables that hold one org's data. RLS is enabled on each (see the rls migration). */
 // ---------- billing (v1.1 E) and review rewards (v1.1 O). Owner connection only: RLS on, no grant. ----------

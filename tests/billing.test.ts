@@ -1,10 +1,10 @@
 /** v1.1 E: Stripe billing in test mode. No network: Checkout params are pure; webhooks use Stripe's signing. */
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import Stripe from "stripe";
-import { eq } from "drizzle-orm";
+import { eq, like } from "drizzle-orm";
 import { freshDb } from "./helpers/db";
 import { adminDb } from "@/lib/db/client";
-import { orgs, paymentsLog, subscriptions } from "@/db/schema";
+import { auditLog, orgs, paymentsLog, subscriptions } from "@/db/schema";
 import { resetEnv } from "@/lib/env";
 import { billingStatus, checkoutParams, handleWebhook, plans } from "@/lib/billing";
 
@@ -99,5 +99,16 @@ describe("webhook", () => {
     expect(log).toHaveLength(4);
     // Ids and statuses only.
     expect(JSON.stringify(log.map((l) => l.payloadSummary))).not.toMatch(/card|address|email/i);
+
+    // SECURITY-BUILD §5.1: one audit row per event, the retried delivery of evt_1 not counted twice.
+    const audits = await db.select().from(auditLog).where(like(auditLog.action, "billing.%")).orderBy(auditLog.seq);
+    expect(audits.map((a) => a.action)).toEqual([
+      "billing.checkout.session.completed",
+      "billing.customer.subscription.updated",
+      "billing.invoice.payment_failed",
+      "billing.customer.subscription.deleted",
+    ]);
+    expect(audits[0]!.target).toMatchObject({ org_id: ORG, outcome: "success", stripe_event_id: "evt_1" });
+    expect(audits[2]!.target).toMatchObject({ outcome: "failure" });
   });
 });

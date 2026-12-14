@@ -56,6 +56,15 @@ export function handle<A extends unknown[]>(fn: (...args: A) => Promise<Response
       // errorText drops SQL parameters (ledger values, emails); safeStack keeps only call frames for the same reason.
       const stack = safeStack(e);
       log.error({ requestId, err: { message: errorText(e, 1000), stack } }, "route error");
+      // SECURITY-BUILD §5.3: any 5xx on an auth route alerts (once an hour per route).
+      const req = args[0];
+      if (req instanceof Request) {
+        const route = new URL(req.url).pathname;
+        if (route.startsWith("/api/auth/")) {
+          const { raiseAlert } = await import("@/lib/security/alerts");
+          await raiseAlert("auth_5xx", route, { request_id: requestId });
+        }
+      }
       return errorResponse(500, { message: "Something went wrong" }, requestId);
     }
   };

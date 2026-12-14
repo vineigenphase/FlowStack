@@ -30,7 +30,7 @@ No other column is application-encrypted. Stripe customer and subscription ids a
 |---|---|---|---|---|
 | `users.email`, `name`, `xero_user_id`, `job_title` | the person who signs in with Xero | contract | while they have an account (**no account-deletion job yet**; see Gaps) | server, admins; org members see names of their org's members |
 | `sessions.ip_hash`, `ua` (browser family), timestamps | sign-in sessions | legitimate interests (security) | 90 days after the session ends (`purgeOldSessions`) | server only |
-| `audit_log.actor`, `target` (may hold user id, org id, IP hash) | who did what | legitimate interests (S8) | **not purged**; at least 13 months, policy set in Phase 5 | admins |
+| `audit_log.actor`, `target` (may hold user id, org id, IP hash, browser family, and on sign-ins the country code from Vercel) | who did what | legitimate interests (S8) | at least 13 months: rows younger can't be deleted (trigger, migration 0031); nothing purges older ones yet | admins via `/admin/audit` (email shown for users; IP hash and browser hidden) |
 | `waitlist.email`, `name`, `company`, `role`, `industry`, `consent_at` | landing-page sign-ups | consent | **no limit yet**; see Gaps | server, admins |
 | `quote_requests.reply_to` | email the person gave for vendor replies | consent (given per request) | until the org is deleted | org members, admins (they send it to vendors) |
 | `reviews.body`, `role`, `user_id`; `review_followups.note` | verified reviews | contract; published reviews are public by the reviewer's choice | until the org is deleted or withdrawn | org members; public once published; admins moderate |
@@ -85,5 +85,5 @@ Global, not personal: `apps`, `fingerprints`, `integrations`, `app_facts`, `craw
 1. **Users:** no job deletes a user who has no orgs left, and there is no self-service account deletion. Needed for GDPR erasure requests. Proposed: delete a user 30 days after their last org and firm go, plus an admin "delete user" action.
 2. **Waitlist:** no retention limit. Proposed: delete rows 12 months after `created_at` unless approved.
 3. **`payments_log`:** kept with no limit. UK records duty is 6 years for accounting records; proposed: 6 years, then purge.
-4. **Audit log** policy (13 months minimum) is Phase 5.
+4. **Audit log**: append-only and hash-chained since Phase 5 (migration 0031); kept at least 13 months. Still to do: the monthly export to object-locked storage (owner), then a purge of rows past 13 months once each is exported.
 5. Restore window of 6 h may be too short for incident recovery; a longer window also means deleted data lingers longer. Owner decision.

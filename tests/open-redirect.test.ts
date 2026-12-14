@@ -26,7 +26,13 @@ vi.mock("@/lib/auth/connect", async (orig) => ({
   completeConnect: (...a: unknown[]) => connect(...a),
 }));
 const audited: { action: string; outcome?: string; reason?: string }[] = [];
-vi.mock("@/lib/audit", () => ({ audit: async (e: { action: string; outcome?: string; reason?: string }) => void audited.push(e) }));
+vi.mock("@/lib/audit", () => ({
+  audit: async (e: { action: string; outcome?: string; reason?: string }) => void audited.push(e),
+  ipHash: () => null,
+  clientIp: () => null,
+}));
+// No database here: the security alert checks (SECURITY-BUILD §5.3) are tested in security-alerts.test.ts.
+vi.mock("@/lib/security/alerts", () => ({ checkSignInFailures: async () => false, checkAdminCountry: async () => false, countryOf: () => null }));
 vi.mock("@/lib/http/rate-limit", () => ({ rateLimit: async () => {}, ipKey: () => "ip" }));
 vi.mock("@/lib/sync/refresh", () => ({ startRefresh: async () => ({ id: "run-1" }), executeRefresh: async () => {} }));
 vi.mock("next/server", async (orig) => ({ ...(await orig<typeof import("next/server")>()), after: () => {} }));

@@ -10,6 +10,7 @@ import { env } from "@/lib/env";
 import { HttpError } from "@/lib/api";
 import { log } from "@/lib/log";
 import { audit, clientIp } from "@/lib/audit";
+import { raiseAlert } from "@/lib/security/alerts";
 
 export type Limit = { capacity: number; perSeconds: number };
 
@@ -70,6 +71,8 @@ export async function rateLimit(bucket: Bucket, who: string, req?: Request): Pro
   log.warn({ bucket, route, retryAfter: r.retryAfter }, "rate limited");
   if (bucket === "auth") {
     await audit({ actor: "anonymous", action: "auth.rate_limited", outcome: "failure", reason: "rate_limited", source: route, req }).catch(() => {});
+    // §5.3: 429s on auth alert at once (one an hour per route; the audit rows keep the count).
+    await raiseAlert("auth_rate_limited", route ?? "auth");
   }
   throw new RateLimitError(r.retryAfter);
 }

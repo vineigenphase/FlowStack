@@ -4,7 +4,9 @@
  */
 import type { Instrumentation } from "next";
 
-const SECRET_KEYS = /token|authorization|cookie|secret|password|enc_|refresh|report|rows/i;
+// SECURITY-BUILD §5.2: also the OAuth round trip (code, state, nonce, PKCE verifier). Sentry v11 has no
+// sendDefaultPii; `dataCollection` below is its replacement and is set to collect nothing extra.
+const SECRET_KEYS = /token|authorization|cookie|secret|password|enc_|refresh|report|rows|verifier|^code$|^state$|^nonce$/i;
 
 function scrub(v: unknown, depth = 0): unknown {
   if (depth > 6 || v === null || typeof v !== "object") return v;

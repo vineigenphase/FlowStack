@@ -27,6 +27,7 @@ export function generalLinks(): LinkGroup[] {
         { label: "Review queue", path: "/admin/queue" },
         ...Object.entries(KIND_LABELS).map(([k, label]) => ({ label: `Review queue: ${label}`, path: `/admin/queue#${k}` })),
         { label: "Testers, waitlist and invite codes", path: "/admin/testers" },
+        { label: "Audit log", path: "/admin/audit" },
       ],
     },
     {

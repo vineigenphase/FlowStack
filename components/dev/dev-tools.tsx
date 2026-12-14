@@ -215,6 +215,7 @@ export function DevTools(props: { org: string | null; lines: PanelLine[]; initia
         </div>
         <a className="dev-rail-item" href="/admin/queue#user_report">Reports</a>
         <a className="dev-rail-item" href="/admin/testers">Testers</a>
+        <a className="dev-rail-item" href="/admin/audit">Audit log</a>
         {org ? <a className="dev-rail-item" href={`/admin/debug/${org}`}>Debug</a> : null}
         <span className="dev-rail-item disabled" title="Scenario checks arrive in Phase 4">Checks</span>
         <a className="dev-rail-item" href="/admin/engine-v2">Weights</a>

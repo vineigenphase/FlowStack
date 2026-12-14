@@ -4,6 +4,7 @@ import { z } from "zod";
 import { auditLog, orgs } from "@/db/schema";
 import { adminDb, withOrg } from "@/lib/db/client";
 import { recordObservations } from "@/lib/prices";
+import { audit } from "@/lib/audit";
 
 export const INDUSTRIES = [
   { key: "ecommerce", label: "Ecommerce" },
@@ -59,6 +60,13 @@ export async function saveSettings(orgId: string, userId: string, input: z.infer
     const db = await adminDb();
     await db.insert(auditLog).values({ actor: userId, action: input.digestOptIn ? "digest.on" : "digest.off", target: { org_id: orgId } });
   }
+  // SECURITY-BUILD §5.1: other settings changes, by key only (consent changes have their own events above).
+  const changed = [
+    input.industry !== undefined && input.industry !== before?.industry ? "industry" : null,
+    input.markets && before && input.markets.slice().sort().join() !== before.markets.slice().sort().join() ? "markets" : null,
+    input.includeCurrentMonth !== undefined ? "include_current_month" : null,
+  ].filter(Boolean);
+  if (changed.length) await audit({ actor: userId, action: "org.settings_changed", outcome: "success", orgId, source: "settings", detail: { keys: changed } });
   if (input.sharePrices !== undefined || input.industry !== undefined) await recordObservations(orgId);
   // Markets decide which apps are candidates: re-rank from stored figures (no Xero calls).
   if (input.markets && before && input.markets.slice().sort().join() !== before.markets.slice().sort().join()) {

@@ -1,11 +1,15 @@
 import { NextResponse } from "next/server";
 import { handle } from "@/lib/api";
 import { log } from "@/lib/log";
+import { audit } from "@/lib/audit";
+import { env } from "@/lib/env";
+import { raiseAlert } from "@/lib/security/alerts";
 import { ipKey, rateLimit } from "@/lib/http/rate-limit";
 
 export const dynamic = "force-dynamic";
 
 const MAX_BYTES = 8_192;
+const CSP_AUDIT_SAMPLE_EVERY = 20;
 
 /** Origin + path only: query strings can carry codes or ids, so they're never logged. */
 function bare(u: unknown): string | undefined {
@@ -41,19 +45,30 @@ export const POST = handle(async (req: Request) => {
   } catch {
     return new NextResponse(null, { status: 204 });
   }
+  const ownOrigin = (() => {
+    try {
+      return new URL(env().APP_URL).origin + "/";
+    } catch {
+      return null;
+    }
+  })();
   for (const r of reportsOf(json).slice(0, 10)) {
-    log.warn(
-      {
-        csp: {
-          directive: String(r["effective-directive"] ?? r.effectiveDirective ?? r["violated-directive"] ?? "").slice(0, 60),
-          blocked: bare(r["blocked-uri"] ?? r.blockedURL),
-          page: bare(r["document-uri"] ?? r.documentURL),
-          source: bare(r["source-file"] ?? r.sourceFile),
-          disposition: String(r.disposition ?? "").slice(0, 12),
-        },
-      },
-      "csp violation",
-    );
+    const csp = {
+      directive: String(r["effective-directive"] ?? r.effectiveDirective ?? r["violated-directive"] ?? "").slice(0, 60),
+      blocked: bare(r["blocked-uri"] ?? r.blockedURL),
+      page: bare(r["document-uri"] ?? r.documentURL),
+      source: bare(r["source-file"] ?? r.sourceFile),
+      disposition: String(r.disposition ?? "").slice(0, 12),
+    };
+    log.warn({ csp }, "csp violation");
+    // §5.3: a violation raised by our own script (source file on our origin) is a bug or an injection, not extension
+    // noise: alert, once an hour per directive.
+    if (csp.source && ownOrigin && csp.source.startsWith(ownOrigin)) await raiseAlert("csp_own_script", csp.directive || "unknown", { csp });
+    // SECURITY-BUILD §5.1: sampled into the audit log. Anyone can post here and every audit row takes the chain lock,
+    // so only 1 in CSP_AUDIT_SAMPLE_EVERY reports is kept (the logs keep them all).
+    if (Math.random() * CSP_AUDIT_SAMPLE_EVERY < 1) {
+      await audit({ actor: "anonymous", action: "csp.violation", outcome: "failure", reason: csp.directive || "unknown", source: "csp_report", req, detail: { csp, sampled_1_in: CSP_AUDIT_SAMPLE_EVERY } }).catch(() => {});
+    }
   }
   return new NextResponse(null, { status: 204 });
 });

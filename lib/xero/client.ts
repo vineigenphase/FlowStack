@@ -9,6 +9,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { log } from "@/lib/log";
+import { audit } from "@/lib/audit";
+import { checkXero401 } from "@/lib/security/alerts";
 import { limiter } from "./rate-limit";
 
 export const XERO_API = "https://api.xero.com/api.xro/2.0";
@@ -117,6 +119,11 @@ export class LiveXeroClient implements XeroClient {
       if (res.status === 401 && !forced) {
         forced = true;
         continue;
+      }
+      if (res.status === 401) {
+        // §5.3: a fresh token still refused. Counted in the audit log; 5+ in an hour across businesses alerts.
+        await audit({ actor: "system", action: "xero.unauthorized", outcome: "failure", reason: "401_after_refresh", source: call.key, detail: { org_key: this.orgKey } }).catch(() => {});
+        await checkXero401();
       }
       if (res.status === 429) {
         const ra0 = Number(res.headers.get("retry-after"));

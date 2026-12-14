@@ -6,7 +6,8 @@ import { log } from "@/lib/log";
 import { getOAuthState, startUserSession } from "@/lib/auth/session";
 import { completeConnect, IdentityConflictError } from "@/lib/auth/connect";
 import { adminByRow } from "@/lib/auth/admin";
-import { audit } from "@/lib/audit";
+import { audit, clientIp, ipHash } from "@/lib/audit";
+import { checkAdminCountry, checkSignInFailures, countryOf } from "@/lib/security/alerts";
 import { IdTokenError, TokenError } from "@/lib/xero/oauth";
 import { errors as joseErrors } from "jose";
 
@@ -54,6 +55,7 @@ export const GET = handle(async (req: NextRequest) => {
   // Sign-in failures are audit-logged with a reason code only; never the code, tokens or Xero's text (§1.2 step 8).
   const failed = async (reason: string, to: string) => {
     await audit({ actor: "anonymous", action: "auth.sign_in", outcome: "failure", reason, source: "xero_callback", req }).catch(() => {});
+    await checkSignInFailures(ipHash(clientIp(req))); // §5.3: 10+ from one IP in 10 minutes
     return redirectTo(to);
   };
 
@@ -85,14 +87,16 @@ export const GET = handle(async (req: NextRequest) => {
   }
   const { user, orgIds, created, capped, matched, authEventId } = result;
   const isAdmin = adminByRow(user);
+  const country = countryOf(req);
   await audit({
     actor: user.id,
     action: "auth.sign_in",
     outcome: "success",
     source: "xero_callback",
     req,
-    detail: { matched, orgs: orgIds.length, ...(authEventId ? { xero_auth_event_id: authEventId } : {}) },
+    detail: { matched, orgs: orgIds.length, ...(authEventId ? { xero_auth_event_id: authEventId } : {}), ...(country ? { country } : {}) },
   });
+  if (isAdmin) await checkAdminCountry(user.id, country); // §5.3: admin sign-in from a new country
 
   // Session fixation: the old session is discarded and a new record + cookie are issued (§1.2 step 6).
   await startUserSession(user, isAdmin, req, orgIds[0]);

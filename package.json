@@ -32,7 +32,10 @@
     "keys:rotate": "tsx scripts/keys-rotate.ts",
     "security:check": "tsx scripts/security-check.ts",
     "licences:check": "tsx scripts/licences-check.ts",
-    "sbom": "tsx scripts/sbom.ts"
+    "sbom": "tsx scripts/sbom.ts",
+    "audit:verify": "tsx scripts/audit-verify.ts",
+    "incident:revoke-all": "tsx scripts/incident-revoke-all.ts",
+    "incident:rotate": "tsx scripts/incident-rotate.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",

@@ -18,6 +18,7 @@ import {
 } from "@/lib/xero/oauth";
 import { getAccessToken } from "@/lib/xero/tokens";
 import { AccessDeniedError, checkAccess, type Access } from "@/lib/access";
+import { audit } from "@/lib/audit";
 
 /** The Xero identity doesn't match the account it claims (owner decision 10 Dec 2026). Refused and audit-logged. */
 export class IdentityConflictError extends Error {
@@ -136,6 +137,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
         await tx.insert(xeroConnections).values({ orgId, tenantId: t.tenantId, connectionId: t.id, grantKey, encAccess, encRefresh, keyVersion, expiresAt, scopes });
       }
       await tx.insert(orgMembers).values({ orgId, userId: user!.id, role: existing ? "member" : "owner" }).onConflictDoNothing();
+      await audit({ actor: user!.id, action: existing ? "xero.reconnected" : "xero.connected", outcome: "success", orgId, source: "connect" }, tx as never);
       orgIds.push(orgId);
     }
     return { user, orgIds, created, capped, access, matched, authEventId: who.authentication_event_id ?? null };
@@ -147,7 +149,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
  * Disconnect one org: remove our access to that tenant at Xero, delete its tokens immediately.
  * The refresh token is revoked only when no other active connection shares the grant.
  */
-export async function disconnectOrg(orgId: string, deps: { fetchImpl?: typeof fetch } = {}) {
+export async function disconnectOrg(orgId: string, deps: { fetchImpl?: typeof fetch; actor?: string; req?: Request } = {}) {
   const db = await adminDb();
   const [c] = await db
     .select()
@@ -155,6 +157,7 @@ export async function disconnectOrg(orgId: string, deps: { fetchImpl?: typeof fe
     .where(and(eq(xeroConnections.orgId, orgId), ne(xeroConnections.status, "revoked")));
   if (!c) return { disconnected: false };
 
+  let xeroCleanup = true;
   try {
     const access = await getAccessToken(c.id);
     if (c.connectionId) await deleteConnection(access, c.connectionId, deps.fetchImpl);
@@ -165,10 +168,20 @@ export async function disconnectOrg(orgId: string, deps: { fetchImpl?: typeof fe
     if (!siblings.length && c.encRefresh) await revokeRefreshToken(await open(c.encRefresh, c.keyVersion), deps.fetchImpl);
   } catch {
     // Xero-side cleanup is best effort; our copy of the tokens is deleted regardless.
+    xeroCleanup = false;
   }
   await db
     .update(xeroConnections)
     .set({ encAccess: null, encRefresh: null, expiresAt: null, status: "revoked", disconnectedAt: new Date(), updatedAt: new Date() })
     .where(eq(xeroConnections.id, c.id));
+  await audit({
+    actor: deps.actor ?? "system",
+    action: "xero.disconnected",
+    outcome: "success",
+    orgId,
+    source: "disconnect",
+    req: deps.req,
+    detail: { xero_cleanup: xeroCleanup },
+  });
   return { disconnected: true };
 }

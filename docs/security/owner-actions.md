@@ -43,6 +43,15 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] `pnpm audit` today: 8 moderate, 0 high or critical. CI only fails on high or critical.
 - [ ] `docs/security/data-sources.md`: confirm the Xero App Store terms allow reuse of listing content (ideally in writing from Xero's partner team), and add the Open Government Licence credit for Companies House facts to the vendor page.
 
+## After merging `security` (Phase 5)
+- [ ] Migration 0031 makes `audit_log` append-only and chains the rows already there. Right after the merge deploys, run `pnpm audit:verify` against production (`FLOWSTACK_ALLOW_REMOTE=1 … --remote-confirmed`): it must say `audit chain OK`. Keep the printed anchor and last hash.
+- [ ] **Audit export (S8):** set up a monthly export of `audit_log` to storage with object lock (S3 Object Lock in compliance mode, or Vercel Blob if it offers retention locks by then), kept 13+ months. Tell me which and I'll write the export job. Until then, nothing deletes audit rows.
+- [ ] **Alert routing:** alerts go to the logs (`security alert`, field `alert`) and, with `SENTRY_DSN` set, to Sentry tagged `security_alert`. In Sentry, add an alert rule "event has tag `security_alert`" → email/Slack to you. Without Sentry, add a Vercel log drain with an alert on the `security alert` message.
+- [ ] Check the thresholds in `lib/security/alerts.ts` after a few weeks of real traffic (`xero_401` in particular has no baseline yet).
+- [ ] The daily summary shows up in the review queue as **Security: daily summary** (high priority if anything alerted). Dismiss each one once read.
+- [ ] Read `docs/security/incident-response.md`, check the names (Vinu lead, Luke backup), and keep an offline copy. Try `pnpm incident:revoke-all` and `pnpm incident:rotate` once on a local or preview database so you know what they do.
+- [ ] Sentry v11 no longer has `sendDefaultPii`; `dataCollection` in `instrumentation.ts` is its replacement and collects nothing extra. Mention this if Xero's reviewer asks for `sendDefaultPii: false`.
+
 ## Laptop
 - [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Every script that opens a database now refuses a remote one unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1` (Phase 3: the guard runs in `openDb`).
 - [ ] Your personal email was in the repo (crawler User-Agent, `.env.example`, `BACKEND.md`, `scripts/vercel-env.sh`, two tests). It's removed on `security`, but it stays in git history. The crawler sent it to every vendor site it fetched. Optional: set `CRAWL_CONTACT` to a role address.

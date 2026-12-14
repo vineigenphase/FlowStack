@@ -8,6 +8,7 @@ import { xeroConnections } from "@/db/schema";
 import { adminDb, type Db } from "@/lib/db/client";
 import { currentKeyVersion, open, seal } from "@/lib/crypto";
 import { audit } from "@/lib/audit";
+import { checkInvalidGrantSpike } from "@/lib/security/alerts";
 import { refreshTokens, TokenError } from "./oauth";
 import type { TokenSet } from "./schemas";
 
@@ -46,6 +47,7 @@ async function deadGrant(connectionId: string) {
   for (const r of rows) {
     await audit({ actor: "system", action: "xero.token_refresh_failed", outcome: "failure", reason: "invalid_grant", orgId: r.orgId, source: "tokens" }, db);
   }
+  if (rows.length) await checkInvalidGrantSpike(); // §5.3: 5+ in an hour
 }
 
 export async function getAccessToken(

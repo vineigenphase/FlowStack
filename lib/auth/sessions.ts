@@ -7,7 +7,7 @@ import { and, desc, eq, isNull, ne } from "drizzle-orm";
 import { sessions } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
 import { env } from "@/lib/env";
-import { clientIp, ipHash, uaFamily } from "@/lib/audit";
+import { audit, clientIp, ipHash, uaFamily } from "@/lib/audit";
 
 export type SessionRow = typeof sessions.$inferSelect;
 export type SessionCheck = { ok: true; row: SessionRow } | { ok: false; reason: "missing" | "revoked" | "idle" | "absolute" | "user_mismatch" };
@@ -60,7 +60,13 @@ export async function checkSession(sid: string, userId: string, now = Date.now()
   const [row] = await db.select().from(sessions).where(eq(sessions.id, sid));
   let check = judge(row, userId, now);
   if (!check.ok && (check.reason === "idle" || check.reason === "absolute") && row && !row.revokedAt) {
-    await db.update(sessions).set({ revokedAt: new Date(now), revokeReason: check.reason }).where(eq(sessions.id, sid));
+    const ended = await db
+      .update(sessions)
+      .set({ revokedAt: new Date(now), revokeReason: check.reason })
+      .where(and(eq(sessions.id, sid), isNull(sessions.revokedAt)))
+      .returning({ id: sessions.id });
+    // Only the request that actually ended it writes the event (concurrent requests race to the same update).
+    if (ended.length) await audit({ actor: row.userId, action: "auth.session_expired", outcome: "success", reason: check.reason, source: "sessions" });
   }
   if (check.ok && now - check.row.lastSeenAt.getTime() > SLIDE_MS) {
     const [slid] = await db.update(sessions).set({ lastSeenAt: new Date(now) }).where(eq(sessions.id, sid)).returning();
@@ -83,6 +89,9 @@ export async function revokeAllForUser(userId: string, reason: string, exceptSid
     ? and(eq(sessions.userId, userId), isNull(sessions.revokedAt), ne(sessions.id, exceptSid))
     : and(eq(sessions.userId, userId), isNull(sessions.revokedAt));
   const rows = await (await adminDb()).update(sessions).set({ revokedAt: new Date(), revokeReason: reason }).where(where).returning({ id: sessions.id });
+  if (rows.length) {
+    await audit({ actor: userId, action: "auth.sessions_revoked", outcome: "success", reason, source: "sessions", detail: { count: rows.length, kept_current: Boolean(exceptSid) } });
+  }
   return rows.length;
 }
 
