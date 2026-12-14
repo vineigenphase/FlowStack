@@ -122,7 +122,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
         orgId = existing.orgId;
         await tx
           .update(xeroConnections)
-          .set({ connectionId: t.id, grantKey, encAccess, encRefresh, keyVersion, expiresAt, scopes, status: "active", lastError: null, updatedAt: new Date() })
+          .set({ connectionId: t.id, grantKey, encAccess, encRefresh, keyVersion, expiresAt, scopes, status: "active", lastError: null, disconnectedAt: null, updatedAt: new Date() })
           .where(eq(xeroConnections.id, existing.id));
       } else if (used >= cap) {
         // Over the cap: don't take on a new business. Reconnecting one we already have always works.
@@ -168,7 +168,7 @@ export async function disconnectOrg(orgId: string, deps: { fetchImpl?: typeof fe
   }
   await db
     .update(xeroConnections)
-    .set({ encAccess: null, encRefresh: null, expiresAt: null, status: "revoked", updatedAt: new Date() })
+    .set({ encAccess: null, encRefresh: null, expiresAt: null, status: "revoked", disconnectedAt: new Date(), updatedAt: new Date() })
     .where(eq(xeroConnections.id, c.id));
   return { disconnected: true };
 }

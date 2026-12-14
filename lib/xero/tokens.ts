@@ -40,7 +40,7 @@ async function deadGrant(connectionId: string) {
   if (!c) return;
   const rows = await db
     .update(xeroConnections)
-    .set({ status: "error", encAccess: null, encRefresh: null, expiresAt: null, lastError: "invalid_grant: reconnect Xero", updatedAt: new Date() })
+    .set({ status: "error", encAccess: null, encRefresh: null, expiresAt: null, lastError: "invalid_grant: reconnect Xero", disconnectedAt: new Date(), updatedAt: new Date() })
     .where(and(eq(xeroConnections.grantKey, c.grantKey), ne(xeroConnections.status, "revoked")))
     .returning({ orgId: xeroConnections.orgId });
   for (const r of rows) {

@@ -10,6 +10,7 @@ import { runRefresh } from "@/lib/sync/refresh";
 import { log } from "@/lib/log";
 import { purgeGuests } from "@/lib/demo";
 import { purgeRateLimits } from "@/lib/http/rate-limit";
+import { runRetention } from "@/lib/retention";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;
@@ -31,6 +32,15 @@ export const GET = handle(async (req: Request) => {
   const guestActionsPurged = await purgeGuests();
   // SECURITY-BUILD §2.4: rate-limit buckets idle for a day.
   const rateLimitsPurged = await purgeRateLimits();
+  // SECURITY-BUILD §3: delete disconnected businesses (within 24 h) and age out old rows. A failure is logged and
+  // reported in the response; it never stops the check-ins below.
+  let retention: Awaited<ReturnType<typeof runRetention>> | { error: string };
+  try {
+    retention = await runRetention();
+  } catch (e) {
+    log.error({ err: (e as Error).name }, "retention failed");
+    retention = { error: "retention_failed" };
+  }
   const db = await adminDb();
   const due = await orgsWithDueCheckins();
   let refreshed = 0;
@@ -49,5 +59,5 @@ export const GET = handle(async (req: Request) => {
       log.error({ err: { message: (e as Error).message }, orgId }, "nightly check-ins failed for org");
     }
   }
-  return { stale, guestActionsPurged, rateLimitsPurged, checkins: { orgs: due.length, refreshed, judged } };
+  return { stale, guestActionsPurged, rateLimitsPurged, retention, checkins: { orgs: due.length, refreshed, judged } };
 });

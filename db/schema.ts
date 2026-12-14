@@ -133,6 +133,12 @@ export const xeroConnections = pgTable("xero_connections", {
   expiresAt: ts("expires_at"),
   scopes: text("scopes").array().notNull().default([]),
   status: text("status", { enum: ["active", "revoked", "error"] }).notNull().default("active"),
+  /**
+   * When the connection stopped (SECURITY-BUILD §3): disconnected here (revoked) or dropped by Xero (error). The
+   * nightly job deletes the business 24 h after a disconnect (30 days after an error). Null while active; rows older
+   * than this column fall back to updated_at.
+   */
+  disconnectedAt: ts("disconnected_at"),
   lastError: text("last_error"),
   updatedAt: ts("updated_at").notNull().defaultNow(),
 });
