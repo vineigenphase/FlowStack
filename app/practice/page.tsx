@@ -5,6 +5,7 @@ import { myFirms } from "@/lib/firms";
 import { SiteHeader } from "@/components/site-header";
 import { CreateFirmForm } from "@/components/practice-forms";
 import { signInHref } from "@/lib/ui/signin";
+import { XeroButton } from "@/components/xero-button";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Practices · FlowStack" };
@@ -23,7 +24,7 @@ export default async function PracticesPage() {
         <main className="wrap">
           <h1>For accounting firms</h1>
           <p>See every client&apos;s stack in one place, ranked by what&apos;s at stake.</p>
-          <p><a className="btn" href={si.href}>{si.dev ? "Sign in (local sample data)" : "Sign in with Xero"}</a></p>
+          <p><XeroButton kind="signin" href={si.href} dev={si.dev} /></p>
         </main>
       </>
     );

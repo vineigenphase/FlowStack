@@ -2,6 +2,7 @@ import { HttpError } from "@/lib/api";
 import { requireUser } from "@/lib/auth/session";
 import { SiteHeader } from "@/components/site-header";
 import { signInHref } from "@/lib/ui/signin";
+import { XeroButton } from "@/components/xero-button";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Join a practice · FlowStack" };
@@ -26,7 +27,7 @@ export default async function JoinPractice({ params }: { params: Promise<{ token
           <p>This invite link isn&apos;t valid. Ask for a new one.</p>
         ) : !email ? (
           <p>
-            <a className="btn" href={si.href}>{si.dev ? "Sign in (local sample data)" : "Sign in with Xero"}</a>
+            <XeroButton kind="signin" href={si.href} dev={si.dev} />
           </p>
         ) : (
           <>

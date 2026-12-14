@@ -3,9 +3,14 @@
  * the whole SQL and its parameters in its message ("Failed query: insert ... params: ..."): the parameters are
  * ledger values, so they must never be stored or logged. Keep the database's own reason instead.
  */
-type PgLike = { code?: unknown; message?: unknown; detail?: unknown; constraint_name?: unknown; constraint?: unknown };
+import { xeroMessage } from "@/lib/xero/errors";
+
+type PgLike ={ code?: unknown; message?: unknown; detail?: unknown; constraint_name?: unknown; constraint?: unknown };
 
 export function errorText(e: unknown, max = 300): string {
+  // Xero failures become a plain sentence (lib/xero/errors); the raw response is never stored or shown.
+  const plain = xeroMessage(e);
+  if (plain) return plain.slice(0, max);
   const err = e as { message?: unknown; cause?: unknown };
   const msg = typeof err?.message === "string" ? err.message : String(e);
   if (/^Failed query:/.test(msg)) {

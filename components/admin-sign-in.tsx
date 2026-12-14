@@ -2,6 +2,7 @@ import { getSessionInfo } from "@/lib/auth/session";
 import { isAdminUser } from "@/lib/auth/admin";
 import { adminFresh } from "@/lib/auth/sessions";
 import { signInHref } from "@/lib/ui/signin";
+import { XeroButton } from "@/components/xero-button";
 
 /**
  * Shown on /admin pages to anyone who isn't an admin right now: a "Sign in with Xero" button that comes back to this
@@ -11,13 +12,12 @@ import { signInHref } from "@/lib/ui/signin";
 export async function AdminSignIn({ next }: { next: string }) {
   const { s, row } = await getSessionInfo();
   const si = signInHref(next);
-  const label = si.dev ? "Sign in (local sample data)" : "Sign in with Xero";
   if (!s.userId || !row) {
     return (
       <>
         <p>This page is for the FlowStack team. Sign in with the Xero login that uses your admin email.</p>
         <p>
-          <a className="btn" href={si.href}>{label}</a>
+          <XeroButton kind="signin" href={si.href} dev={si.dev} />
         </p>
       </>
     );
@@ -31,7 +31,7 @@ export async function AdminSignIn({ next }: { next: string }) {
           again to carry on.
         </p>
         <p>
-          <a className="btn" href={again}>{label}</a>
+          <XeroButton kind="signin" href={again} dev={si.dev} />
         </p>
       </>
     );

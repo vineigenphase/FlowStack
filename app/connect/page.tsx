@@ -3,6 +3,7 @@ import { accessMode } from "@/lib/access";
 import { signInHref } from "@/lib/ui/signin";
 import { demoEnabled } from "@/lib/demo";
 import { LegalLinks } from "@/components/legal";
+import { XeroButton } from "@/components/xero-button";
 
 export const dynamic = "force-dynamic";
 
@@ -55,15 +56,11 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
           <label htmlFor="invite">Invite code</label>
           <input id="invite" name="invite" autoComplete="off" placeholder="FS-XXXX-XXXX" />
           <p className="muted small">Already approved from the waitlist? Leave it empty.</p>
-          <button type="submit" className="btn">
-            Connect Xero
-          </button>
+          <XeroButton kind="connect" submit />
         </form>
       ) : (
         <p>
-          <a className="btn" href={si.href}>
-            {si.dev ? "Sign in (local sample data)" : "Connect Xero"}
-          </a>
+          <XeroButton kind="connect" href={si.href} dev={si.dev} />
         </p>
       )}
       <p className="muted small">

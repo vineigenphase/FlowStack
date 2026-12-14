@@ -617,3 +617,11 @@ Branch `security` off `hotfix/open-redirect` (= main c1dd2e9 + 84524df). Not mer
 - Stripe or Xero failing doesn't block deletion: the data still goes, and the failure count is in the audit row.
 - **DPA:** `docs/legal/dpa-template.md`, DRAFT, built from the data inventory.
 
+### Phase 7: Xero certification readiness (14 Dec 2026)
+- **Evidence:** `docs/security/xero-certification.md` (connection, branding, scopes, errors, data integrity; webhooks none; pen test) and `docs/security/xero-assessment-answers.md` (S1–S10). Xero's certification, branding and security-standard pages couldn't be fetched automatically (browser-rendered or "Not Authorized"), so both say to re-check against Xero's live text; the owner fills in versions and dates.
+- **Errors:** the spec's `AppError` didn't exist; Xero errors were stored raw (`Xero pl → 400: <body>`). `lib/xero/errors.ts` maps each kind (invalid_grant/401, 403, 404, daily and minute 429, 5xx, network, other 4xx) to a plain sentence; `errorText` uses it, so every sync run and step stores the sentence, never Xero's body. Status and endpoint still go to the log (`refresh step failed`).
+- **Connection UX:** Settings → Xero connection (organisation name, Disconnect for owners/admins behind a `<details>`, state when lost or disconnected). `XeroBanner` on every org page when the connection is `error` (disconnected in Xero, 60 days unused) or `revoked`. `lib/xero/connection-state.ts`. A disconnect in Xero surfaces as 401 → forced refresh → invalid_grant → `deadGrant` → `error`; no new code was needed for that, only the banner.
+- **Branding:** every Xero button is `components/xero-button.tsx`: Xero's artwork from `public/xero/*.svg` when the owner has put it there, plain text otherwise (fallback label now "Connect to Xero"). A test fails on a hand-written Xero button elsewhere.
+- **Scopes:** two requested scopes are never called (`accounting.contacts.read`, `accounting.reports.aged.read`); left as BACKEND.md specifies, flagged for the owner to drop.
+- **ZAP:** `.github/workflows/zap.yml` (zaproxy/action-baseline v0.15.0 pinned to de8ad96), passive, on successful Preview deployments or by hand; refuses any URL that isn't `*.vercel.app`; report-only until the first triage (`.zap/rules.tsv`).
+

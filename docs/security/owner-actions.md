@@ -62,6 +62,15 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] **Decide:** should disconnecting also cancel Stripe? Today only "Delete my account and data" does; the nightly deletion after a disconnect leaves the Stripe subscription running (data-inventory Gap 5). I'd make it cancel.
 - [ ] Try "Download this business's data" and "Delete my account and data" (Settings → Your data) on a preview with a test account.
 
+## Phase 7 (Xero certification readiness)
+- [ ] **Official Xero buttons:** download the "Sign in with Xero" and "Connect to Xero" artwork from Xero's developer site (branding guidelines) and save them as `public/xero/sign-in-with-xero.svg` and `public/xero/connect-to-xero.svg`, unchanged. The app switches to them automatically; until then it shows plain text buttons. I couldn't fetch Xero's pages from here (they need a browser).
+- [ ] Fill in the table at the end of `docs/security/xero-certification.md`: the version or date of Xero's certification checkpoints, branding guidelines and security standard pages, and the date you checked them.
+- [ ] Confirm in the Xero developer portal that the Developer Platform Terms are accepted, and record the plan (Core now; Plus needs certification, near 50 connections).
+- [ ] **Decide on 2 scopes** we request but never call: `accounting.contacts.read` and `accounting.reports.aged.read`. I'd drop both until a feature needs them (change `XERO_SCOPES` in Vercel; existing connections keep working, new ones ask for less). Xero reviews scopes against use.
+- [ ] **ZAP scan:** if previews are password-protected, add the repository secret `VERCEL_AUTOMATION_BYPASS_SECRET` (Vercel → Project → Deployment Protection → Protection Bypass for Automation). Then run the `zap` workflow once by hand on a preview URL, send me the report, and I'll triage it and switch the scan to failing.
+- [ ] Confirm the TLS answer in `docs/security/xero-assessment-answers.md` (S2) from Vercel, then paste S1–S10 into Xero's questionnaire when you apply.
+- [ ] Book an external pen test before the 1,000-connection advanced assessment (budget).
+
 ## Laptop
 - [ ] Remove the production Neon URLs from `.env.local` (`DATABASE_URL` and `DATABASE_URL_UNPOOLED` point at `ep-bold…`). Every script that opens a database now refuses a remote one unless `--remote-confirmed` and `FLOWSTACK_ALLOW_REMOTE=1` (Phase 3: the guard runs in `openDb`).
 - [ ] Your personal email was in the repo (crawler User-Agent, `.env.example`, `BACKEND.md`, `scripts/vercel-env.sh`, two tests). It's removed on `security`, but it stays in git history. The crawler sent it to every vendor site it fetched. Optional: set `CRAWL_CONTACT` to a role address.

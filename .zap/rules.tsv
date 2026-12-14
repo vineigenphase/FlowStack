@@ -1,0 +1,1 @@
+# ZAP baseline rules: <rule id>\t<IGNORE|WARN|FAIL>\t<reason>. Add a row only with a reason (SECURITY-BUILD §7.9).

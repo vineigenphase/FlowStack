@@ -405,3 +405,11 @@ details.card > summary { cursor: pointer; }
 .prose li { margin: 6px 0; }
 .table-wrap { overflow-x: auto; }
 .legal-links { margin-top: 24px; }
+
+/* Settings → Xero connection (SECURITY-BUILD §7.4) */
+.disconnect summary { cursor: pointer; color: var(--danger); font-weight: 600; }
+.disconnect[open] summary { margin-bottom: 8px; }
+
+/* Xero's official button artwork, shown as supplied (components/xero-button.tsx) */
+.xero-btn { display: inline-block; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; }
+.xero-btn img { height: 43px; width: auto; }

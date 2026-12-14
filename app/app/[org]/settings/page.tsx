@@ -7,6 +7,10 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import Link from "next/link";
 import { subscriptionOf } from "@/lib/api/contract";
 import { YourData } from "@/components/your-data";
+import { XeroConnection } from "@/components/xero-connection";
+import { orgs } from "@/db/schema";
+import { adminDb } from "@/lib/db/client";
+import { eq } from "drizzle-orm";
 
 export const dynamic = "force-dynamic";
 
@@ -22,13 +26,18 @@ export default async function SettingsPage({ params, searchParams }: { params: P
     );
   }
   let via: string;
+  let canDisconnect: boolean;
   try {
-    via = (await requireOrgMember(org)).via;
+    const m = await requireOrgMember(org);
+    via = m.via;
+    canDisconnect = (m.via === "org" && m.role === "owner") || m.isAdmin;
   } catch {
     return null;
   }
   const s = await getSettings(org);
   if (!s) return null;
+  const [o] = await (await adminDb()).select({ name: orgs.name }).from(orgs).where(eq(orgs.id, org));
+  const orgName = o?.name ?? "this business";
   const tester = (await subscriptionOf(org)).status === "design_partner";
   return (
     <>
@@ -45,6 +54,8 @@ export default async function SettingsPage({ params, searchParams }: { params: P
       <p>
         <Link href={`/app/${org}/billing`}>Plans and billing</Link>
       </p>
+
+      <XeroConnection org={org} orgName={orgName} canDisconnect={canDisconnect} />
 
       <YourData org={org} canExport={via === "org"} mismatch={mismatch} />
     </>

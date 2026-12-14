@@ -136,6 +136,9 @@ export async function executeRefresh(orgId: string, run: RunRow, opts: RefreshOp
       await save();
       return out;
     } catch (e) {
+      // The stored error is the plain message (errorText); keep Xero's status and endpoint in the log for us.
+      const x = e as { status?: unknown; endpoint?: unknown };
+      log.warn({ orgId, runId, step: key, status: typeof x.status === "number" ? x.status : null, endpoint: typeof x.endpoint === "string" ? x.endpoint : null }, "refresh step failed");
       Object.assign(s, { status: "error", error: errorText(e, 300) });
       await save();
       throw e;
