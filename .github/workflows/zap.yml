@@ -5,6 +5,10 @@
 name: zap
 
 on:
+  # TEMPORARY: run on pushes to `security` until zap.yml reaches the default branch (deployment_status and
+  # workflow_dispatch only fire for workflows on the default branch). Remove after the first report is reviewed.
+  push:
+    branches: [security]
   deployment_status:
   workflow_dispatch:
     inputs:
@@ -17,7 +21,7 @@ permissions:
 
 jobs:
   baseline:
-    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview')
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -27,9 +31,10 @@ jobs:
         env:
           FROM_INPUT: ${{ github.event.inputs.target }}
           FROM_DEPLOY: ${{ github.event.deployment_status.environment_url }}
+          FROM_PUSH: ${{ github.event_name == 'push' && 'https://flowstack-git-security-flow-stack1.vercel.app' || '' }}
           BYPASS: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
         run: |
-          url="${FROM_INPUT:-$FROM_DEPLOY}"
+          url="${FROM_INPUT:-${FROM_DEPLOY:-$FROM_PUSH}}"
           case "$url" in https://*.vercel.app|https://*.vercel.app/*) ;; *) echo "Refusing to scan $url: previews only"; exit 1;; esac
           # Vercel deployment protection: the bypass secret sets a cookie on the first request, so ZAP can crawl.
           if [ -n "$BYPASS" ]; then url="${url%/}/?x-vercel-protection-bypass=${BYPASS}&x-vercel-set-bypass-cookie=true"; fi
