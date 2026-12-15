@@ -1,11 +1,14 @@
 # SECURITY-BUILD Phase 4: weekly dependency and GitHub Actions updates. Security updates also arrive as soon as an
 # advisory is published, once Dependabot security updates are switched on in the repo settings (owner action).
+# Cooldown: wait 7 days after a version is published before proposing it (new releases can be malicious). Security
+# updates are not delayed by the cooldown.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
     schedule: { interval: weekly, day: monday }
     target-branch: dev
+    cooldown: { default-days: 7 }
     open-pull-requests-limit: 10
     groups:
       minor-and-patch:
@@ -14,3 +17,4 @@ updates:
     directory: /
     schedule: { interval: weekly, day: monday }
     target-branch: dev
+    cooldown: { default-days: 7 }
