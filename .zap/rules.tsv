@@ -1,3 +1,4 @@
 # ZAP baseline rules: <rule id>\t<IGNORE|WARN|FAIL>\t<reason>. Add a row only with a reason (SECURITY-BUILD §7.9).
 10098	IGNORE	Access-Control-Allow-Origin * only on /_next/static immutable assets (Vercel default); public files, no credentials.
 10031	IGNORE	False positive: role/industry values match the static <option> values; React escapes attributes.
+10202	IGNORE	Only the public waitlist form: no session or account to act on, the real submit is a JSON fetch to /api/waitlist, and proxy.ts rejects cross-origin /api writes (Origin check).
