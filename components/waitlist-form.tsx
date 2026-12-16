@@ -46,6 +46,8 @@ export function WaitlistForm() {
   if (state === "done") return <p role="status">You&apos;re on the list. We&apos;ll email you once.</p>;
   return (
     <form
+      // method="post": if JS has not loaded, a plain GET would put the email and name in the URL (ZAP 10024).
+      method="post"
       className="stack-form"
       onSubmit={(e) => {
         e.preventDefault();
