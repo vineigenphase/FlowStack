@@ -3,6 +3,7 @@ import { sql } from "drizzle-orm";
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import * as schema from "@/db/schema";
 import { env } from "@/lib/env";
+import { assertDbAllowed } from "@/lib/db/guard";
 
 /** Any Drizzle handle (database or transaction) over our schema. */
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
@@ -40,6 +41,8 @@ export async function openDb(url: string): Promise<Handle> {
     const db = drizzle(client, { schema }) as unknown as Db;
     return { db, kind: "pglite", close: () => client.close() };
   }
+  // SECURITY-BUILD §3: a script can't reach a remote database (maybe production) without explicit confirmation.
+  assertDbAllowed(url);
   const { default: postgres } = await import("postgres");
   const { drizzle } = await import("drizzle-orm/postgres-js");
   // Serverless: few connections per instance, through Neon's pooler (transaction mode → no prepared statements).

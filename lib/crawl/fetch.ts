@@ -6,7 +6,13 @@ import { Readability } from "@mozilla/readability";
 import { parseHTML } from "linkedom";
 import { env } from "@/lib/env";
 
-export const USER_AGENT = "FlowStackBot/0.1 (+catalogue facts; contact svinujan10@gmail.com)";
+/**
+ * Sent to vendor sites. No personal address: a contact is added only when CRAWL_CONTACT is set (use a role
+ * address or a URL, never a person's own email). SECURITY-BUILD §2.3.
+ */
+export function userAgent(contact: string = env().CRAWL_CONTACT): string {
+  return `FlowStackBot/0.1 (+catalogue facts${contact ? `; contact ${contact}` : ""})`;
+}
 
 export type FetchedPage = { status: "ok" | "blocked" | "error"; text: string | null; error?: string };
 export type PageFetcher = (url: string) => Promise<FetchedPage>;
@@ -53,7 +59,7 @@ const robotsCache = new Map<string, string>();
 async function robotsFor(origin: string, fetchImpl: typeof fetch) {
   if (!robotsCache.has(origin)) {
     try {
-      const r = await fetchImpl(`${origin}/robots.txt`, { headers: { "user-agent": USER_AGENT } });
+      const r = await fetchImpl(`${origin}/robots.txt`, { headers: { "user-agent": userAgent() } });
       robotsCache.set(origin, r.ok ? await r.text() : "");
     } catch {
       robotsCache.set(origin, "");
@@ -89,7 +95,7 @@ export function makeFetcher(fetchImpl: typeof fetch = fetch): PageFetcher {
         }
         // fall through to plain fetch
       }
-      const r = await fetchImpl(url, { headers: { "user-agent": USER_AGENT, accept: "text/html" }, redirect: "follow" });
+      const r = await fetchImpl(url, { headers: { "user-agent": userAgent(), accept: "text/html" }, redirect: "follow" });
       if (!r.ok) return { status: "error", text: null, error: `HTTP ${r.status}` };
       return { status: "ok", text: htmlToText(await r.text()) };
     } catch (e) {

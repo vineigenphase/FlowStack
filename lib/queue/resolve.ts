@@ -51,6 +51,7 @@ export const ALLOWED: Record<QueueKind, Resolution["action"][]> = {
   // ENGINE-V2: a person adds the app to the crosswalk / catalogue in a PR, then notes it here.
   appdb_match: ["note", "dismiss"],
   catalog_gap: ["note", "dismiss"],
+  security_summary: ["note", "dismiss"],
 };
 
 export async function listQueue(opts: { kind?: string; status?: "open" | "done" | "dismissed"; limit?: number } = {}) {

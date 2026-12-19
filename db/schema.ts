@@ -4,11 +4,13 @@
  * Catalogue tables are global and read-only to the app role.
  */
 import {
+  bigint,
   bigserial,
   boolean,
   customType,
   date,
   index,
+  doublePrecision,
   integer,
   jsonb,
   numeric,
@@ -36,11 +38,47 @@ export const users = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
   email: text("email").notNull().unique(),
   name: text("name"),
-  xeroUserId: text("xero_user_id"),
+  /** The identity key (SECURITY-BUILD §1.2): Xero's user id. Nullable until each existing user signs in again. */
+  xeroUserId: text("xero_user_id").unique("users_xero_user_id_unique"),
+  /** Set only by an admin (setAdmin, audit-logged), never by sign-in. Admin = this AND ADMIN_EMAILS. */
   isAdmin: boolean("is_admin").notNull().default(false),
   /** v1.1 A: asked once (finance director, financial controller, ...). Changes no permissions. */
   jobTitle: text("job_title"),
   createdAt: ts("created_at").notNull().defaultNow(),
+});
+
+/**
+ * Server-side session records (SECURITY-BUILD §1.3). The fs_session cookie carries only the id (sealed); every request
+ * checks the record isn't revoked or past its idle/absolute limit. Owner connection only: no grant to the app role.
+ */
+export const sessions = pgTable(
+  "sessions",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    createdAt: ts("created_at").notNull().defaultNow(),
+    lastSeenAt: ts("last_seen_at").notNull().defaultNow(),
+    /** Last admin action; admin rights lapse after ADMIN_IDLE_MIN without one (re-auth). */
+    adminSeenAt: ts("admin_seen_at"),
+    ipHash: text("ip_hash"),
+    /** Browser family only (lib/audit uaFamily). */
+    ua: text("ua"),
+    revokedAt: ts("revoked_at"),
+    revokeReason: text("revoke_reason"),
+  },
+  (t) => [index("sessions_user").on(t.userId, t.revokedAt)],
+);
+
+/**
+ * Token buckets for rate limits (SECURITY-BUILD §2.4). key = "<bucket>:<HMAC of IP | user id | org id>", never a raw
+ * IP. Rows idle for a day are purged nightly. Owner connection only.
+ */
+export const rateLimits = pgTable("rate_limits", {
+  key: text("key").primaryKey(),
+  tokens: doublePrecision("tokens").notNull(),
+  updatedAt: ts("updated_at").notNull().defaultNow(),
 });
 
 export const orgs = pgTable("orgs", {
@@ -91,9 +129,17 @@ export const xeroConnections = pgTable("xero_connections", {
   grantKey: text("grant_key").notNull(),
   encAccess: bytea("enc_access"),
   encRefresh: bytea("enc_refresh"),
+  /** Which TOKEN_ENC_KEYS version sealed enc_access/enc_refresh (SECURITY-BUILD §1.4). */
+  keyVersion: integer("key_version").notNull().default(1),
   expiresAt: ts("expires_at"),
   scopes: text("scopes").array().notNull().default([]),
   status: text("status", { enum: ["active", "revoked", "error"] }).notNull().default("active"),
+  /**
+   * When the connection stopped (SECURITY-BUILD §3): disconnected here (revoked) or dropped by Xero (error). The
+   * nightly job deletes the business 24 h after a disconnect (30 days after an error). Null while active; rows older
+   * than this column fall back to updated_at.
+   */
+  disconnectedAt: ts("disconnected_at"),
   lastError: text("last_error"),
   updatedAt: ts("updated_at").notNull().defaultNow(),
 });
@@ -741,13 +787,27 @@ export const reviewQueue = pgTable(
   (t) => [unique("review_queue_kind_ref").on(t.kind, t.refHash), index("review_queue_open").on(t.status, t.createdAt)],
 );
 
-export const auditLog = pgTable("audit_log", {
-  id: bigserial("id", { mode: "number" }).primaryKey(),
-  actor: text("actor").notNull(),
-  action: text("action").notNull(),
-  target: jsonb("target").notNull(),
-  at: ts("at").notNull().defaultNow(),
-});
+/**
+ * Append-only, hash-chained (SECURITY-BUILD §5.1, migration 0031). A BEFORE INSERT trigger sets seq, prev_hash and
+ * hash under a lock, so callers never set them; UPDATE is refused, and DELETE only for rows over 13 months old.
+ * `pnpm audit:verify` (lib/audit/verify) recomputes the chain.
+ */
+export const auditLog = pgTable(
+  "audit_log",
+  {
+    id: bigserial("id", { mode: "number" }).primaryKey(),
+    actor: text("actor").notNull(),
+    action: text("action").notNull(),
+    target: jsonb("target").notNull(),
+    at: ts("at").notNull().defaultNow(),
+    /** Chain order (set by the trigger; ids can commit out of order). */
+    seq: bigint("seq", { mode: "number" }).unique("audit_log_seq_unique"),
+    prevHash: text("prev_hash"),
+    hash: text("hash"),
+  },
+  // Security alerts count recent rows of one event (SECURITY-BUILD §5.3).
+  (t) => [index("audit_log_action_at").on(t.action, t.at)],
+);
 
 /** Tables that hold one org's data. RLS is enabled on each (see the rls migration). */
 // ---------- billing (v1.1 E) and review rewards (v1.1 O). Owner connection only: RLS on, no grant. ----------

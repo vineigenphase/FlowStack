@@ -35,7 +35,7 @@ const tenant = () => {
 const undone: string[][] = [];
 const deps = (email: string, t = tenant(), invite?: string) => ({
   exchange: async () => ({ access_token: "a", refresh_token: "r", expires_in: 1800, id_token: "x", scope: "openid", token_type: "Bearer" }),
-  verify: async () => ({ email, sub: email, given_name: "T", family_name: "Ester" }) as never,
+  verify: async () => ({ email, sub: email, xero_userid: `xu-${email}`, given_name: "T", family_name: "Ester" }) as never,
   connections: async () => [t] as never,
   undo: async (_a: string, _r: string, ids: string[]) => {
     undone.push(ids);

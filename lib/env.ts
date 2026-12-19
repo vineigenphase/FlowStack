@@ -28,12 +28,26 @@ const EnvSchema = z.object({
     .default(
       "openid profile email offline_access accounting.settings.read accounting.contacts.read accounting.reports.profitandloss.read accounting.reports.balancesheet.read accounting.reports.trialbalance.read accounting.reports.aged.read accounting.invoices.read accounting.banktransactions.read",
     ),
+  /** Old single token key; still read as v1 (SECURITY-BUILD §1.4). */
   TOKEN_ENC_KEY: z.string().optional().default(""),
+  /** Versioned token keys "v1:<base64>,v2:<base64>"; the newest seals, any opens. */
+  TOKEN_ENC_KEYS: z.string().optional().default(""),
   SESSION_SECRET: z.string().optional().default(""),
+  /** Session lifetimes (SECURITY-BUILD §1.3, PROPOSED until the owner confirms). */
+  SESSION_IDLE_MIN: num(480),
+  SESSION_ABS_HOURS: num(168),
+  ADMIN_IDLE_MIN: num(30),
+  ADMIN_ABS_HOURS: num(12),
+  /** Send prompt=login when an admin re-authenticates. Xero doesn't advertise prompt support: test before turning on. */
+  XERO_PROMPT_LOGIN: bool,
+  /** HMAC salt for IP hashes in audit rows (SECURITY-BUILD §5.1). Unset → no IP data is stored at all. */
+  IP_HASH_SALT: z.string().optional().default(""),
   ADMIN_EMAILS: z.string().default(""),
   LLM_ENABLED: bool,
   ANTHROPIC_API_KEY: z.string().optional().default(""),
   TAVILY_API_KEY: z.string().optional().default(""),
+  /** Optional contact in the crawler's User-Agent: a role address or URL, never a person's own email. */
+  CRAWL_CONTACT: z.string().optional().default(""),
   CRON_SECRET: z.string().optional().default(""),
   SENTRY_DSN: z.string().optional().default(""),
   HIGH_BAND: num(0.1),
@@ -81,12 +95,18 @@ export function env(): Env {
 export function missingForDeploy(e: Env = env()): string[] {
   const missing: string[] = [];
   if (!e.DATABASE_URL) missing.push("DATABASE_URL");
-  if (Buffer.from(e.TOKEN_ENC_KEY || "", "base64").length !== 32) missing.push("TOKEN_ENC_KEY");
+  if (!tokenKeysOk(e)) missing.push("TOKEN_ENC_KEYS");
   if (e.SESSION_SECRET.length < 32) missing.push("SESSION_SECRET");
   if (e.CRON_SECRET.length < 16) missing.push("CRON_SECRET");
   if (e.XERO_MODE === "live" && !(e.XERO_CLIENT_ID && e.XERO_CLIENT_SECRET)) missing.push("XERO_CLIENT_ID/XERO_CLIENT_SECRET");
   if (!/^https:\/\//.test(e.APP_URL)) missing.push("APP_URL (https)");
   return missing;
+}
+
+/** TOKEN_ENC_KEYS (or the old TOKEN_ENC_KEY) parses into at least one 32-byte key. */
+export function tokenKeysOk(e: Env = env()): boolean {
+  const keys = [...e.TOKEN_ENC_KEYS.split(",").map((x) => x.trim().replace(/^v[0-9]{1,4}:/, "")), e.TOKEN_ENC_KEY].filter(Boolean);
+  return keys.length > 0 && keys.every((k) => Buffer.from(k, "base64").length === 32);
 }
 
 export const isDeployed = () => Boolean(process.env.VERCEL);
@@ -95,11 +115,20 @@ export function resetEnv() {
   cached = null;
 }
 
+/** /api/dev/login works only here: never in production, only with fixture data. */
+export function devLoginAllowed(e: Env = env()): boolean {
+  return e.NODE_ENV !== "production" && e.XERO_MODE === "fixtures";
+}
+
+export const DEV_LOGIN_EMAIL = "dev@localhost";
+
 export function adminEmails(): string[] {
-  return env()
+  const list = env()
     .ADMIN_EMAILS.split(",")
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean);
+  // Local fixture mode with no list: the dev-login user is the admin (unreachable wherever dev login is refused).
+  return list.length === 0 && devLoginAllowed() ? [DEV_LOGIN_EMAIL] : list;
 }
 
 /** Scopes we request; guarded so a write scope can never slip in. */

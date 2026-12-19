@@ -1,9 +1,16 @@
 import type { NextConfig } from "next";
+import { STATIC_HEADERS } from "./lib/http/csp";
 
 // ENGINE-V2: the app database engine v2 ranks from (read at runtime by lib/rank/v2/apps.ts).
 const APPDB = ["./data/xero-apps/listings.json", "./data/xero-apps/matches.json"];
 
 const config: NextConfig = {
+  // SECURITY-BUILD §2.1: no X-Powered-By; HSTS, nosniff, Referrer-Policy, Permissions-Policy, COOP, XFO everywhere.
+  // The CSP (per-request nonce) is set in proxy.ts.
+  poweredByHeader: false,
+  async headers() {
+    return [{ source: "/:path*", headers: STATIC_HEADERS }];
+  },
   // e2e runs its own dev server alongside a normal one; keep their build folders apart.
   ...(process.env.NEXT_DIST_DIR ? { distDir: process.env.NEXT_DIST_DIR } : {}),
   // PGlite ships WASM + data files; keep these out of the server bundle.

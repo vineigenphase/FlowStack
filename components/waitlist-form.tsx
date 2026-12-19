@@ -35,6 +35,7 @@ export function WaitlistForm() {
         role: f.get("role"),
         industry: f.get("industry"),
         consent: f.get("consent") === "on",
+        website: f.get("website") ?? "",
       }),
     }).catch(() => null);
     if (res?.ok) return setState("done");
@@ -45,12 +46,21 @@ export function WaitlistForm() {
   if (state === "done") return <p role="status">You&apos;re on the list. We&apos;ll email you once.</p>;
   return (
     <form
+      // method="post": if JS has not loaded, a plain GET would put the email and name in the URL (ZAP 10024).
+      method="post"
       className="stack-form"
       onSubmit={(e) => {
         e.preventDefault();
         void submit(e.currentTarget);
       }}
     >
+      {/* Honeypot (SECURITY-BUILD §2.4): hidden from people and screen readers; bots that fill it are ignored. */}
+      <div className="hp" aria-hidden="true">
+        <label>
+          Website
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <label>
         Work email
         <input name="email" type="email" autoComplete="email" required maxLength={200} />

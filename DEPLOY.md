@@ -46,13 +46,13 @@ Add these for **Preview** and **Production** (`vercel env add NAME preview` / `p
 Then:
 ```bash
 vercel env pull .env.deploy --environment=preview
-DOTENV=.env.deploy pnpm deploy:check   # settings + DB role + RLS; run after the first deploy has migrated
+FLOWSTACK_ALLOW_REMOTE=1 DOTENV=.env.deploy pnpm deploy:check --remote-confirmed   # settings + DB role + RLS; run after the first deploy has migrated (read-only; remote DBs need both confirmations, SECURITY-BUILD §3)
 vercel deploy                          # preview; build runs `pnpm db:migrate && pnpm build`
 ```
 
 ## 4. Done when (BACKEND.md §14, M9)
 1. `GET <preview>/api/health` → `{"ok":true,"missing":[]}`.
-2. `DOTENV=.env.deploy pnpm deploy:check` → Ready.
+2. `FLOWSTACK_ALLOW_REMOTE=1 DOTENV=.env.deploy pnpm deploy:check --remote-confirmed` → Ready.
 3. `<preview>/api/auth/xero/start` → consent → lands on `/app/<org>` with the Demo Company's numbers.
 4. In Neon's SQL editor: `select tenant_id, length(enc_access), length(enc_refresh) from xero_connections;` shows
    encrypted blobs (never readable tokens).

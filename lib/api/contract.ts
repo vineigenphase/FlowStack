@@ -515,6 +515,8 @@ function bannersOf(x: {
   const out: T.Banner[] = [];
   if (x.org.sample) out.push({ kind: "sample", message: "Sample data: not a real business." });
   if (x.conn?.status === "revoked") out.push({ kind: "connection_revoked", message: `Xero is disconnected for ${x.org.name}.`, action: { label: "Reconnect", href: "/connect" } });
+  // invalid_grant (SECURITY-BUILD §1.4): disconnected in Xero, or the connection went unused for 60 days.
+  if (x.conn?.status === "error") out.push({ kind: "connection_revoked", message: `Xero needs you to reconnect ${x.org.name}. It was disconnected in Xero or not used for 60 days.`, action: { label: "Reconnect Xero", href: "/api/auth/xero/start?confirm=1" } });
   if (x.lastRun?.status === "error") {
     const when = (x.lastRun.finishedAt ?? x.lastRun.startedAt).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" });
     out.push({ kind: "refresh_failed", message: `Last update from Xero failed ${when}.`, action: { label: "Try again", href: `/app/${x.org.id}?refresh=1` } });

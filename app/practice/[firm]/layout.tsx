@@ -1,11 +1,13 @@
 import { env } from "@/lib/env";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { LegalLinks } from "@/components/legal";
 import { HttpError } from "@/lib/api";
 import { requireFirmMember } from "@/lib/firms";
 import { FirmNav } from "@/components/firm-nav";
 import { SignOut } from "@/components/sign-out";
 import { signInHref } from "@/lib/ui/signin";
+import { XeroButton } from "@/components/xero-button";
 
 export const dynamic = "force-dynamic";
 
@@ -21,7 +23,7 @@ export default async function FirmLayout({ children, params }: { children: React
       return (
         <main className="wrap">
           <h1>Sign in</h1>
-          <p><a className="btn" href={si.href}>{si.dev ? "Sign in (local sample data)" : "Sign in with Xero"}</a></p>
+          <p><XeroButton kind="signin" href={si.href} dev={si.dev} /></p>
         </main>
       );
     }
@@ -44,6 +46,9 @@ export default async function FirmLayout({ children, params }: { children: React
         <div className="wrap"><FirmNav firm={firm} digest={env().MONDAY_DIGEST_ENABLED} /></div>
       </header>
       <main className="wrap">{children}</main>
+      <footer className="wrap foot">
+        <LegalLinks />
+      </footer>
     </>
   );
 }

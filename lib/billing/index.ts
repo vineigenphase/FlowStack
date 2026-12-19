@@ -11,11 +11,12 @@ import path from "node:path";
 import Stripe from "stripe";
 import { parse } from "yaml";
 import { z } from "zod";
-import { eq } from "drizzle-orm";
+import { eq, inArray, or } from "drizzle-orm";
 import { paymentsLog, subscriptions } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
 import { env } from "@/lib/env";
 import { HttpError } from "@/lib/api";
+import { audit } from "@/lib/audit";
 
 const PlansFile = z.object({
   plans: z.array(
@@ -148,6 +149,34 @@ export async function createPortal(owner: Owner) {
   return { url: session.url };
 }
 
+/**
+ * Cancel at Stripe, now, every live subscription of these businesses and practices (account deletion, SECURITY-BUILD
+ * §6). Best effort per subscription: returns how many were cancelled and how many failed, so the caller can audit it.
+ * With billing off (no Stripe key) nothing can be live at Stripe, so there is nothing to cancel.
+ */
+export async function cancelSubscriptionsFor(owners: { orgIds: string[]; firmIds: string[] }, deps: { stripe?: Stripe } = {}) {
+  if (!owners.orgIds.length && !owners.firmIds.length) return { cancelled: 0, failed: 0 };
+  const db = await adminDb();
+  const rows = await db
+    .select({ id: subscriptions.stripeSubscriptionId, status: subscriptions.status })
+    .from(subscriptions)
+    .where(or(owners.orgIds.length ? inArray(subscriptions.orgId, owners.orgIds) : undefined, owners.firmIds.length ? inArray(subscriptions.firmId, owners.firmIds) : undefined));
+  const live = rows.filter((r) => r.status !== "canceled" && r.status !== "incomplete_expired");
+  if (!live.length) return { cancelled: 0, failed: 0 };
+  if (!deps.stripe && !billingStatus().enabled) return { cancelled: 0, failed: live.length };
+  const s = deps.stripe ?? stripe();
+  let cancelled = 0;
+  for (const r of live) {
+    try {
+      await s.subscriptions.cancel(r.id);
+      cancelled++;
+    } catch {
+      // Reported as failed; the owner cancels it by hand in the Stripe dashboard (docs/security/owner-actions.md).
+    }
+  }
+  return { cancelled, failed: live.length - cancelled };
+}
+
 const periodEnd = (sub: Stripe.Subscription): Date | null => {
   // Newer API versions put the period on each item; older ones on the subscription.
   const t = (sub as unknown as { current_period_end?: number }).current_period_end ?? sub.items?.data?.[0]?.current_period_end;
@@ -159,6 +188,8 @@ const periodEnd = (sub: Stripe.Subscription): Date | null => {
  * `subscriptions` in step. Handles checkout.session.completed, customer.subscription.updated|deleted,
  * invoice.payment_failed; others are logged and ignored.
  */
+const BILLING_EVENTS = new Set(["checkout.session.completed", "customer.subscription.updated", "customer.subscription.deleted", "invoice.payment_failed"]);
+
 export async function handleWebhook(rawBody: string, signature: string | null, deps: { stripe?: Stripe; secret?: string } = {}) {
   const secret = deps.secret ?? env().STRIPE_WEBHOOK_SECRET;
   if (!secret) throw new HttpError(503, "STRIPE_WEBHOOK_SECRET not set");
@@ -206,6 +237,18 @@ export async function handleWebhook(rawBody: string, signature: string | null, d
     default:
       break;
   }
-  await db.insert(paymentsLog).values({ stripeEventId: event.id, type: event.type, payloadSummary: summary }).onConflictDoNothing();
+  const [fresh] = await db.insert(paymentsLog).values({ stripeEventId: event.id, type: event.type, payloadSummary: summary }).onConflictDoNothing().returning({ id: paymentsLog.id });
+  // SECURITY-BUILD §5.1: billing changes in the audit log too (ids and statuses only, as in payments_log).
+  // Only the first delivery of an event (Stripe retries) writes it.
+  if (fresh && BILLING_EVENTS.has(event.type)) {
+    await audit({
+      actor: "stripe",
+      action: `billing.${event.type}`,
+      outcome: event.type === "invoice.payment_failed" ? "failure" : "success",
+      orgId: typeof summary.org_id === "string" ? summary.org_id : null,
+      source: "stripe_webhook",
+      detail: { stripe_event_id: event.id, subscription: summary.subscription ?? null, status: summary.status ?? null, plan: summary.plan ?? null },
+    });
+  }
   return { received: true };
 }

@@ -9,6 +9,9 @@ import { peerBand } from "@/lib/prices";
 import { runRefresh } from "@/lib/sync/refresh";
 import { log } from "@/lib/log";
 import { purgeGuests } from "@/lib/demo";
+import { purgeRateLimits } from "@/lib/http/rate-limit";
+import { runRetention } from "@/lib/retention";
+import { nightlySecurity } from "@/lib/security/summary";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;
@@ -28,6 +31,27 @@ export const GET = handle(async (req: Request) => {
   const stale = await markStale();
   // /demo guests: forget what they did after 24 hours (NEXT-STEPS P0.2).
   const guestActionsPurged = await purgeGuests();
+  // SECURITY-BUILD §2.4: rate-limit buckets idle for a day.
+  const rateLimitsPurged = await purgeRateLimits();
+  // SECURITY-BUILD §3: delete disconnected businesses (within 24 h) and age out old rows. A failure is logged and
+  // reported in the response; it never stops the check-ins below.
+  let retention: Awaited<ReturnType<typeof runRetention>> | { error: string };
+  try {
+    retention = await runRetention();
+  } catch (e) {
+    log.error({ err: (e as Error).name }, "retention failed");
+    retention = { error: "retention_failed" };
+  }
+  // SECURITY-BUILD §5.3: verify the audit chain and queue the daily security summary. After retention, so its
+  // deletions are counted.
+  let security: { chainOk: boolean; alerts: number } | { error: string };
+  try {
+    const s = await nightlySecurity();
+    security = { chainOk: s.chain.ok, alerts: Object.values(s.alerts).reduce((a, b) => a + b, 0) };
+  } catch (e) {
+    log.error({ err: (e as Error).name }, "security summary failed");
+    security = { error: "security_summary_failed" };
+  }
   const db = await adminDb();
   const due = await orgsWithDueCheckins();
   let refreshed = 0;
@@ -46,5 +70,5 @@ export const GET = handle(async (req: Request) => {
       log.error({ err: { message: (e as Error).message }, orgId }, "nightly check-ins failed for org");
     }
   }
-  return { stale, guestActionsPurged, checkins: { orgs: due.length, refreshed, judged } };
+  return { stale, guestActionsPurged, rateLimitsPurged, retention, security, checkins: { orgs: due.length, refreshed, judged } };
 });

@@ -1,0 +1,50 @@
+# SECURITY-BUILD §7.9: OWASP ZAP baseline (passive) against a preview deployment, before applying for certification.
+# Runs when Vercel reports a successful Preview deployment, or by hand with a URL. Passive only: ZAP spiders and
+# reads responses; it sends no attacks. First report triaged 16 Dec 2026: accepted findings are IGNOREd in
+# .zap/rules.tsv with a reason, and any other alert fails the run.
+name: zap
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Preview URL to scan (https://…vercel.app)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Target URL
+        id: target
+        env:
+          FROM_INPUT: ${{ github.event.inputs.target }}
+          FROM_DEPLOY: ${{ github.event.deployment_status.environment_url }}
+        run: |
+          url="${FROM_INPUT:-$FROM_DEPLOY}"
+          case "$url" in https://*.vercel.app|https://*.vercel.app/*) ;; *) echo "Refusing to scan $url: previews only"; exit 1;; esac
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+      - uses: zaproxy/action-baseline@de8ad967d3548d44ef623df22cf95c3b0baf8b25 # v0.15.0
+        with:
+          target: ${{ steps.target.outputs.url }}
+          # Vercel deployment protection: ZAP's replacer sends the bypass secret as a request header on every request.
+          # Never put it in the URL: ZAP writes URLs into the report artifact, which anyone can download (public repo).
+          # GitHub masks the secret in logs.
+          cmd_options: >-
+            -z "-config replacer.full_list(0).description=vercel-bypass
+            -config replacer.full_list(0).enabled=true
+            -config replacer.full_list(0).matchtype=REQ_HEADER
+            -config replacer.full_list(0).matchstr=x-vercel-protection-bypass
+            -config replacer.full_list(0).regex=false
+            -config replacer.full_list(0).replacement=${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}"
+          rules_file_name: .zap/rules.tsv
+          allow_issue_writing: false
+          fail_action: true
+          artifact_name: zap-baseline

@@ -12,6 +12,9 @@ import { OrgSwitcher } from "@/components/org-switcher";
 import { ReportProblem } from "@/components/report-problem";
 import { myOrgs } from "@/lib/me";
 import { DevMount } from "@/components/dev/dev-mount";
+import { LegalLinks } from "@/components/legal";
+import { XeroBanner } from "@/components/xero-connection";
+import { XeroButton } from "@/components/xero-button";
 
 export const dynamic = "force-dynamic";
 
@@ -31,7 +34,7 @@ export default async function OrgLayout({ children, params }: { children: ReactN
         <main className="wrap">
           <h1>Sign in</h1>
           <p>Sign in to see this organisation.</p>
-          <p><a className="btn" href={si.href}>{si.dev ? "Sign in (local sample data)" : "Sign in with Xero"}</a></p>
+          <p><XeroButton kind="signin" href={si.href} dev={si.dev} /></p>
         </main>
       );
     }
@@ -72,9 +75,11 @@ export default async function OrgLayout({ children, params }: { children: ReactN
           </div>
         </div>
       ) : null}
+      <XeroBanner org={org} guest={guest} />
       <main className="wrap">{children}</main>
       <footer className="wrap foot">
         <ReportProblem />
+        <LegalLinks />
       </footer>
       {guest ? null : <DevMount org={org} />}
     </>

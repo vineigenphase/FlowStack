@@ -19,3 +19,6 @@ fixtures/xero/*-live/
 
 # Xero listing pages collected by scripts/catalogue/fetch_xero_listings.py (re-collectable; not committed)
 data/xero-apps/handoff/enrichment_run/raw/
+
+# SBOM (pnpm sbom); CI keeps it as an artifact
+sbom.cdx.json

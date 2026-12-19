@@ -2,11 +2,18 @@ import Link from "next/link";
 import { accessMode } from "@/lib/access";
 import { signInHref } from "@/lib/ui/signin";
 import { demoEnabled } from "@/lib/demo";
+import { LegalLinks } from "@/components/legal";
+import { XeroButton } from "@/components/xero-button";
 
 export const dynamic = "force-dynamic";
 
 const ERRORS: Record<string, string> = {
   access_denied: "You cancelled the Xero connection. Nothing was shared.",
+  expired: "That sign-in link expired or was already used. Start again.",
+  account_conflict:
+    "This email is already linked to a different Xero login. Sign in with that Xero login, or contact us and we'll sort it out.",
+  temporarily_unavailable: "Xero is busy right now. Try again in a minute.",
+  server_error: "Xero had a problem finishing the connection. Try again in a minute.",
   invite_only:
     "FlowStack is invite-only while we test it. Join the waitlist, or enter the invite code you were given. Your Xero connection was removed again.",
 };
@@ -37,7 +44,11 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
           <li>Train AI on your data.</li>
           <li>Sell your data.</li>
         </ul>
-        <p className="muted small">You can disconnect at any time in Settings; we delete your data when you do.</p>
+        <p className="muted small">
+          You can disconnect at any time in Settings; we delete your data within 24 hours when you do. Read our{" "}
+          <Link href="/privacy">privacy notice</Link> (including <Link href="/privacy#processors">who processes data for us</Link>) and{" "}
+          <Link href="/terms">terms</Link> before you connect.
+        </p>
       </section>
 
       {invite && !si.dev ? (
@@ -45,15 +56,11 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
           <label htmlFor="invite">Invite code</label>
           <input id="invite" name="invite" autoComplete="off" placeholder="FS-XXXX-XXXX" />
           <p className="muted small">Already approved from the waitlist? Leave it empty.</p>
-          <button type="submit" className="btn">
-            Connect Xero
-          </button>
+          <XeroButton kind="connect" submit />
         </form>
       ) : (
         <p>
-          <a className="btn" href={si.href}>
-            {si.dev ? "Sign in (local sample data)" : "Connect Xero"}
-          </a>
+          <XeroButton kind="connect" href={si.href} dev={si.dev} />
         </p>
       )}
       <p className="muted small">
@@ -64,6 +71,9 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
           </>
         ) : null}
       </p>
+      <footer className="foot">
+        <LegalLinks />
+      </footer>
     </main>
   );
 }

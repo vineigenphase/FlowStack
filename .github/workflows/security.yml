@@ -1,0 +1,55 @@
+# SECURITY-BUILD Phase 4: dependency audit, licences, SBOM, static analysis and secret scanning.
+# Runs on every PR, on pushes to main/dev, and nightly (new advisories appear without code changes).
+# Actions are pinned to commit SHAs (tag in the comment, looked up 14 Dec 2026); Dependabot keeps them current.
+name: security
+on:
+  pull_request:
+  push:
+    branches: [main, dev]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+        with: { version: 9 }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      # Fails on high or critical advisories in production dependencies.
+      - run: pnpm audit --prod --audit-level=high
+      # Fails on GPL/AGPL/SSPL/BUSL/unknown licences; policy in security/licences.yaml.
+      - run: pnpm licences:check
+      - run: pnpm sbom sbom.cdx.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: sbom-cyclonedx
+          path: sbom.cdx.json
+          retention-days: 90
+
+  # Semgrep instead of CodeQL: CodeQL on a private repo needs GitHub's paid Code Security add-on.
+  semgrep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: pipx install semgrep==1.189.0
+      - run: semgrep scan --config p/owasp-top-ten --config p/typescript --error --exclude node_modules --exclude .next
+
+  gitleaks:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { fetch-depth: 0 }
+      - uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7 # v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

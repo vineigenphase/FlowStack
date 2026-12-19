@@ -3,6 +3,7 @@ import { body, handle, HttpError, type Params } from "@/lib/api";
 import { guestOn, requireOrgMember } from "@/lib/auth/session";
 import { guestFeedback, undoGuestFeedback } from "@/lib/demo";
 import { ANSWERS, flagOrg, SUB_REASONS, submitFeedback, undoFeedback } from "@/lib/feedback";
+import { rateLimit } from "@/lib/http/rate-limit";
 import { lineByFlag } from "@/lib/api/contract";
 import type { FeedbackResult } from "@/lib/api/types";
 
@@ -36,8 +37,10 @@ export const POST = handle(async (req: Request, { params }: Params<{ id: string 
   const b = await body(req, Feedback);
   // A /demo guest: kept 24 hours apart from real answers, never in the false-positive report.
   const g = await guestOn(orgId);
+  if (g) await rateLimit("feedback", `guest:${g}`, req);
   if (g) return guestFeedback(g, orgId, id, { answer: b.answer, subReason: b.subReason, appId: b.appId, appName: b.appName, note: b.note });
   const user = await requireOrgMember(orgId);
+  await rateLimit("feedback", `user:${user.userId}`, req);
   const out = await submitFeedback({ orgId, flagId: id, userId: user.userId, answer: b.answer, subReason: b.subReason, appId: b.appId, appName: b.appName, note: b.note });
   const line = await lineByFlag(orgId, id);
   const result: FeedbackResult = {

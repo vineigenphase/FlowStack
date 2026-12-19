@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SalaryCalculator } from "./salary-calculator";
 import { WaitlistForm } from "./waitlist-form";
+import { LegalLinks } from "@/components/legal";
 
 /**
  * Only stats with a source the visitor can open (NEXT-STEPS P1.11). Add a row only with a first-party link and the
@@ -96,6 +97,9 @@ export function Landing({ demo, signIn }: { demo: boolean; signIn: { href: strin
         Already invited?{" "}
         <a href={signIn.dev ? signIn.href : "/connect"}>{signIn.dev ? "Sign in (local sample data)" : "Connect Xero"}</a>
       </p>
+      <footer className="foot">
+        <LegalLinks />
+      </footer>
     </>
   );
 }

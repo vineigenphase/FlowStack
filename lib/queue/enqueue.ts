@@ -21,7 +21,9 @@ export type QueueKind =
   /** ENGINE-V2: a Xero listing that may be a catalogue app (a person decides). */
   | "appdb_match"
   /** ENGINE-V2 §1.4: a flagged line with fewer than 3 v2 candidates in its category and market. */
-  | "catalog_gap";
+  | "catalog_gap"
+  /** SECURITY-BUILD §5.3: the nightly security summary (counts, alerts, chain check) for a person to read. */
+  | "security_summary";
 
 /** Stable JSON: keys sorted, so the same ref always hashes the same. */
 export function stableJson(v: unknown): string {
