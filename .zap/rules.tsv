@@ -2,3 +2,8 @@
 10098	IGNORE	Access-Control-Allow-Origin * only on /_next/static immutable assets (Vercel default); public files, no credentials.
 10031	IGNORE	False positive: role/industry values match the static <option> values; React escapes attributes.
 10202	IGNORE	Only the public waitlist form: no session or account to act on, the real submit is a JSON fetch to /api/waitlist, and proxy.ts rejects cross-origin /api writes (Origin check).
+10038	IGNORE	CSP is Report-Only until CSP_ENFORCE=true (owner action). When it is enforced, delete this row so a missing CSP fails.
+90004	IGNORE	COEP/CORP not set: require-corp would break cross-origin fonts, Stripe and Xero; COOP is set (lib/http/csp.ts).
+10109	IGNORE	Informational: "modern web application" (Next.js); nothing to fix.
+10049	IGNORE	Informational: cache-control notes; pages are no-store by design, /_next/static is immutable.
+10050	IGNORE	Informational: Vercel CDN cache hit on static assets.

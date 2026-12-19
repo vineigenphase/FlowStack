@@ -1,14 +1,10 @@
 # SECURITY-BUILD §7.9: OWASP ZAP baseline (passive) against a preview deployment, before applying for certification.
 # Runs when Vercel reports a successful Preview deployment, or by hand with a URL. Passive only: ZAP spiders and
-# reads responses; it sends no attacks. Report-only to start (fail_action false): triage the first report, list
-# accepted findings in .zap/rules.tsv, then set fail_action to true.
+# reads responses; it sends no attacks. First report triaged 16 Dec 2026: accepted findings are IGNOREd in
+# .zap/rules.tsv with a reason, and any other alert fails the run.
 name: zap
 
 on:
-  # TEMPORARY: run on pushes to `security` until zap.yml reaches the default branch (deployment_status and
-  # workflow_dispatch only fire for workflows on the default branch). Remove after the first report is reviewed.
-  push:
-    branches: [security]
   deployment_status:
   workflow_dispatch:
     inputs:
@@ -21,7 +17,7 @@ permissions:
 
 jobs:
   baseline:
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview')
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -31,9 +27,8 @@ jobs:
         env:
           FROM_INPUT: ${{ github.event.inputs.target }}
           FROM_DEPLOY: ${{ github.event.deployment_status.environment_url }}
-          FROM_PUSH: ${{ github.event_name == 'push' && 'https://flowstack-git-security-flow-stack1.vercel.app' || '' }}
         run: |
-          url="${FROM_INPUT:-${FROM_DEPLOY:-$FROM_PUSH}}"
+          url="${FROM_INPUT:-$FROM_DEPLOY}"
           case "$url" in https://*.vercel.app|https://*.vercel.app/*) ;; *) echo "Refusing to scan $url: previews only"; exit 1;; esac
           echo "url=$url" >> "$GITHUB_OUTPUT"
       - uses: zaproxy/action-baseline@de8ad967d3548d44ef623df22cf95c3b0baf8b25 # v0.15.0
@@ -51,5 +46,5 @@ jobs:
             -config replacer.full_list(0).replacement=${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}"
           rules_file_name: .zap/rules.tsv
           allow_issue_writing: false
-          fail_action: false
+          fail_action: true
           artifact_name: zap-baseline
