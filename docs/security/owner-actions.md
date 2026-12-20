@@ -6,11 +6,12 @@ Started 10 Dec 2026; added to in each phase.
 - [ ] Merge to main. Note: `tests/crawl.test.ts` "facts go stale" fails on main as well as on the hotfix (a fixed 2027-03-01 date that stopped working around 1 Dec). The fix is on `security`, not in the hotfix.
 
 ## Before merging `security` to main
+- [ ] Migrations do not run on deploy. Prod is on 0025; the merged code needs 0026–0031 (sessions table, etc.), so sign-in breaks until they are applied. Run `pnpm db:migrate` against prod (`FLOWSTACK_ALLOW_REMOTE=1 … --remote-confirmed`) right as the merge deploys, then `pnpm audit:verify`.
 - [ ] **Run this read-only query on prod** (migration 0026 adds a unique constraint):
   `select xero_user_id, count(*) from users where xero_user_id is not null group by 1 having count(*) > 1;`
-  It must return 0 rows. Preview: 0 rows (checked 10 Dec 2026).
+  It must return 0 rows. Preview: 0 rows (checked 10 Dec 2026). **Prod: 0 rows (checked 20 Dec 2026, read-only).**
 - [ ] Everyone is signed out once after the merge. The cookie is renamed to `__Host-fs_session` and old cookies have no session record.
-- [ ] `users.is_admin` is no longer set at sign-in. Check that both admins already have `is_admin = true` in prod (they should, from earlier sign-ins), or grant it via `POST /api/admin/users/:id/admin`.
+- [ ] `users.is_admin` is no longer set at sign-in. Check that both admins already have `is_admin = true` in prod (they should, from earlier sign-ins), or grant it via `POST /api/admin/users/:id/admin`. **Checked 20 Dec 2026: prod has 2 users with `is_admin = true`.**
 - [ ] Vercel (Production + Preview): set `TOKEN_ENC_KEYS=v1:<the current TOKEN_ENC_KEY>`. The old variable still works as v1, so this can wait. Also set `IP_HASH_SALT` (`openssl rand -base64 32`); without it no IP hash is stored.
 - [ ] Optional: try `prompt=login` on preview with `XERO_PROMPT_LOGIN=true` (Xero doesn't advertise support), then decide whether to turn it on in prod.
 
@@ -25,6 +26,7 @@ Started 10 Dec 2026; added to in each phase.
 ## After merging `security` (Phase 3)
 - [ ] Migration 0030 (`xero_connections.disconnected_at`) runs with the merge. Old revoked or error rows use `updated_at` instead, so **any business already disconnected for over 24 h is deleted at the first nightly run after the merge.** Before merging, check what that would delete (read-only):
   `select o.id, o.name, x.status, x.updated_at from xero_connections x join orgs o on o.id = x.org_id where o.sample = false and x.status <> 'active';`
+  **Checked 20 Dec 2026: prod returns 0 rows, so the first nightly run deletes nothing.** Prod has migrations 0000–0025 (26 applied); preview has 0000–0031 (32), and preview `/api/health` is ok with `db_tls: true`.
 - [ ] **Decide:** a business that Xero disconnects (`invalid_grant`) is deleted after **30 days** (a disconnect in FlowStack: within 24 h). Shorter or longer?
 - [ ] `pnpm deploy:check` against a remote database now needs `FLOWSTACK_ALLOW_REMOTE=1` and `--remote-confirmed` (DEPLOY.md updated). The guard also runs inside `openDb` for every script; Vercel is exempt.
 - [ ] Neon restore window is **6 hours** (Free plan). Decide whether to buy a longer window. After any restore, run the nightly cron by hand before reopening the app (data-inventory.md, Backups).
