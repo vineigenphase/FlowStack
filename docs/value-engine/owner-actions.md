@@ -4,8 +4,8 @@ Branch `value-engine`, cut from `dev` at 48ed14d. Not merged. Nothing has been a
 
 ## Before merging
 
-1. **Run the test suites.** These have not run: the laptop had under 2 GB free RAM all night. Run them in two batches with `--maxWorkers=2`, with `DATABASE_URL`, `DATABASE_URL_UNPOOLED` and `DATABASE_ADMIN_URL` blanked. New files: `tests/value.test.ts`, `tests/activity.test.ts`, `tests/value-engine.test.ts` and `tests/model-privacy.test.ts`; `tests/dev-tools.test.ts` and `tests/contract.test.ts` changed. Types pass (`tsc --noEmit` is clean).
-2. **Regenerate the API examples** with `pnpm mocks`, blank DB env as above. The `mocks/lines/*.json` files still carry the old `weights` and `components`, and `tests/model-privacy.test.ts` fails until they're regenerated.
+1. ~~Run the test suites.~~ Done 22 Dec: 687/687 in two batches, eslint and tsc clean, eval gate passes.
+2. ~~Regenerate the API examples.~~ Done (`pnpm mocks`, in-memory database).
 3. **Build and run `pnpm privacy:bundle`.** CI now runs `pnpm build` then the scan. Check the first CI run passes the build step without secrets.
 
 ## Xero

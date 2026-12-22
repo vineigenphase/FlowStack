@@ -631,4 +631,4 @@ Branch `security` off `hotfix/open-redirect` (= main c1dd2e9 + 84524df). Not mer
 - Brief: private match model, value-saved engine, manual-journal signals, free-trial gating. Phase 0 report with 13 decisions: `docs/value-engine/phase-0-report.md`. Owner list: `docs/value-engine/owner-actions.md`.
 - Deviations: branched from dev, not main (main lacks the security build). There's no accuracy lab, so `/admin/match-model` previews draft vs active against an answer key (`match_model_labels`); auto-calibration is not built. Value is computed on v2 and joined onto v1 by (flag, app). Bills and invoices are all counted, because Xero gives no source field. Overdue contacts come from ACCREC invoices. Existing orgs are grandfathered to `business`.
 - The client dev-tools "what-if" weights panel is gone, as is the Weight column in the breakdown. Model tuning is server-only.
-- Tests not yet run (RAM under 2 GB all night); `mocks/` not regenerated.
+- 22 Dec: full suite 687/687 in two batches, eslint + tsc clean, eval gate passes; mocks regenerated. Landing calculator default changed £55,000 → £50,000 (private constant out of the bundle).
