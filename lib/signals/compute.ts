@@ -56,7 +56,15 @@ export type FlagCtx = {
   scoring: Scoring;
   /** Round-2 3c: P&L lines whose year-to-date value sits mostly in one month (lib/signals/one-off.ts). */
   oneOff?: Map<string, OneOff>;
+  /**
+   * Value engine §3: manual journals per account code (last 12 months). A line is flagged on manual-journal grounds
+   * at `minCount` or more, or when a narration pattern recurs; an app that made most of them covers the line.
+   */
+  manualJournals?: { byCode: Map<string, { count: number; recurring: boolean; automatedBy: { name: string; appId: string | null; share: number } | null }>; minCount: number };
 };
+
+/** An app made at least this share of the account's sampled journals: "Already handled by <app>". */
+export const AUTOMATED_SHARE = 0.5;
 
 /** Recommendation kinds in 1.0 (v1.1 F). No "drop"; "fix" is reserved for 2.0 (needs transaction volumes). */
 export type RecKind = "add" | "change";
@@ -111,6 +119,9 @@ export function computeFlags(lines: LineIn[], ctx: FlagCtx): FlagOut[] {
       ? kept.filter((a) => a.categories.some((c) => rule.app_categories.includes(c))).map((a) => ({ app: a.id, ...pick(ctx.inUse.get(a.id)!) }))
       : [];
     const tb = l.xeroAccountId ? (ctx.tb.get(l.xeroAccountId) ?? null) : null;
+    const mj = l.code && l.kind !== "trend" ? (ctx.manualJournals?.byCode.get(l.code) ?? null) : null;
+    const mjGrounds = Boolean(mj && (mj.count >= (ctx.manualJournals?.minCount ?? Infinity) || mj.recurring));
+    const automated = mj?.automatedBy && mj.automatedBy.share >= AUTOMATED_SHARE ? mj.automatedBy : null;
     const w: Work = {
       kind: l.kind,
       lineKey: l.lineKey,
@@ -137,6 +148,7 @@ export function computeFlags(lines: LineIn[], ctx: FlagCtx): FlagOut[] {
         detected_in_area: detectedInArea,
         rule_id: rule?.id ?? null,
         rule_version: rule?.version ?? null,
+        ...(mj && mj.count ? { manual_journals: { count_12m: mj.count, recurring: mj.recurring, grounds: mjGrounds } } : {}),
       },
       recommendations: [],
       rule,
@@ -147,7 +159,7 @@ export function computeFlags(lines: LineIn[], ctx: FlagCtx): FlagOut[] {
     if (l.xeroAccountId && (!l.category || l.category === "unmapped")) w.state = "queued";
     else if (l.kind === "cf" && !ctx.cfReconciled) w.state = "queued";
     else if (!rule || rule.app_categories.length === 0) w.state = "fine";
-    else if (Math.abs(l.value) < rule.min_value_gbp) w.state = "fine";
+    else if (Math.abs(l.value) < rule.min_value_gbp && !mjGrounds) w.state = "fine";
     else if (overrideOf(l.lineKey, rule.id)?.state === "marked_fine") w.state = "marked_fine";
     else if (overrideOf(l.lineKey, rule.id)?.state === "queued") w.state = "queued";
     else if (overrideOf(l.lineKey, rule.id)?.state === "snoozed") w.state = "snoozed";
@@ -157,6 +169,12 @@ export function computeFlags(lines: LineIn[], ctx: FlagCtx): FlagOut[] {
       w.coverageGap = 0;
       w.evidence.covered_by = overrideOf(l.lineKey, rule.id)!.appId;
       w.evidence.declared = true;
+    } else if (automated) {
+      // Value engine §3: History shows an app posts most of this account's journals. Don't recommend a competitor.
+      w.state = "covered";
+      w.coverageGap = 0;
+      w.evidence.covered_by = automated.appId;
+      w.evidence.automated_by = automated;
     } else {
       w.state = "flagged";
       const eligible = ctx.apps.filter(
@@ -181,7 +199,7 @@ export function computeFlags(lines: LineIn[], ctx: FlagCtx): FlagOut[] {
 
   const maxStrength = Math.max(0, ...work.filter((w) => w.state === "flagged").map((w) => w.strength));
   for (const w of work) {
-    if ((w.state !== "flagged" && w.state !== "covered") || w.evidence.declared) continue;
+    if ((w.state !== "flagged" && w.state !== "covered") || w.evidence.declared || w.evidence.automated_by) continue;
     const strengthNorm = maxStrength > 0 ? r4(w.strength / maxStrength) : 0;
     const handles = w.rule!.covered_by ?? w.rule!.app_categories;
     const fixes = new Set(w.candidates.filter((a) => a.categories.some((c) => handles.includes(c))).map((a) => a.id));

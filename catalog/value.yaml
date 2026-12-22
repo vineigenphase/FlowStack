@@ -1,0 +1,48 @@
+# Value engine (owner brief, Dec 2026). PRIVATE: read on the server only (lib/value/config.ts).
+# Never import this file from client code, never send these numbers in an API response.
+# Owner action: confirm salary and realisation before launch.
+cost:
+  salary_gbp: 55000            # midpoint of a £50–60k finance role
+  employer_ni_rate: 0.15       # of (salary − threshold)
+  employer_ni_threshold_gbp: 5000
+  pension_rate: 0.05           # of salary
+  overhead_rate: 0.10          # equipment, software, space; of salary
+  weeks_per_year: 52
+  holiday_weeks: 5.6
+  sickness_training_weeks: 1
+  hours_per_week: 37.5
+realisation: 0.75              # not every freed hour turns into money
+seats: 3                       # finance users assumed when pricing is per user or per employee
+
+hours:
+  # Minutes per item (Phase 1). Averaged per month over the last 12 months.
+  minutes:
+    manual_journal: 20
+    bill: 4
+    sales_invoice: 3
+    bank_line: 2
+    recurring_schedule_month: 90   # per recurring month-end pattern, per month (its journals aren't also counted at 20 min)
+    overdue_contact_month: 10      # per overdue debtor contact, per month
+  cap_per_account_month: 40
+  saved_floor: 0.35            # hours_saved = manual × (floor + (1 − floor) × job_fit)
+  round_to: 0.5
+  # Trend (KPI) lines have no account: which signals count towards them.
+  trends:
+    debtor_days: [sales_invoice, overdue_contact]
+    creditor_days: [bill]
+
+manual_journals:
+  flag_min_count_12m: 6        # flag on manual-journal grounds at this many in 12 months
+  recurring_min_months: 6      # the same narration pattern in this many months = recurring
+  history_sample_per_account: 20
+  history_cap_per_sync: 200
+  refresh_days: 7              # recount activity at most this often per business
+
+headcount:
+  min_fte: 0.8                 # avoided hire shown only at or above this and when the business plans to hire
+
+collection:
+  dso_excess_days: 15          # DSO must exceed terms by more than this
+  cost_of_capital: 0.08
+  target_dso_days: 30          # used when no payment terms are known
+

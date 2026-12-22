@@ -55,8 +55,9 @@ All read-only. `lib/env.ts` `xeroScopes()` refuses to start an authorisation wit
 | `accounting.reports.profitandloss.read` | profit and loss, monthly: the statements and the flags |
 | `accounting.reports.balancesheet.read` | balance sheet: statements, derived cash flow, trends (debtor and creditor days) |
 | `accounting.reports.trialbalance.read` | trial balance: reconciles our statements to the ledger |
-| `accounting.invoices.read` | bills (ACCPAY), totalled per supplier per month: detects the apps the business pays for |
-| `accounting.banktransactions.read` | spend money transactions, totalled per supplier per month: detects apps paid by card or direct debit |
+| `accounting.invoices.read` | bills (ACCPAY), totalled per supplier per month: detects the apps the business pays for. Value engine: bills and sales invoices counted per account for the last 12 months, and overdue sales invoices counted per customer (counts only, at most every 7 days) |
+| `accounting.banktransactions.read` | spend money transactions, totalled per supplier per month: detects apps paid by card or direct debit. Value engine: unreconciled bank lines counted per account |
+| `accounting.manualjournals.read` | `/ManualJournals` (value engine, from Dec 2026): how many manual journals hit each account in 12 months and whether they repeat monthly. Narrations are hashed in memory and never stored; only counts, dates, account codes and a 16-character hash of the normalised pattern are kept. `/ManualJournals/{id}/History` (who created it) only when `MJ_HISTORY=on`. We do **not** use `/Journals` (`accounting.journals.read` is restricted) |
 | `accounting.contacts.read` | **not called today.** Requested per BACKEND.md for supplier details; supplier names already come with bills. Proposed: drop until a feature needs it (owner decision, Vercel `XERO_SCOPES`) |
 | `accounting.reports.aged.read` | **not called today.** Requested per BACKEND.md for aged payables/receivables (2.0 KPIs). Proposed: drop until 2.0 (owner decision) |
 

@@ -1,0 +1,594 @@
+{
+ "_sample": "SAMPLE DATA: synthetic manual journals for the value engine tests",
+ "ManualJournals": [
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000001",
+   "Date": "/Date(1764288000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal November 2025",
+   "UpdatedDateUTC": "/Date(1764288000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000002",
+   "Date": "/Date(1764460800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 11/2025",
+   "UpdatedDateUTC": "/Date(1764288000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000003",
+   "Date": "/Date(1766880000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal December 2025",
+   "UpdatedDateUTC": "/Date(1766880000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000005",
+   "Date": "/Date(1767052800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 12/2025",
+   "UpdatedDateUTC": "/Date(1766880000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000006",
+   "Date": "/Date(1769558400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal January 2026",
+   "UpdatedDateUTC": "/Date(1769558400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000007",
+   "Date": "/Date(1769731200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 01/2026",
+   "UpdatedDateUTC": "/Date(1769558400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000008",
+   "Date": "/Date(1772236800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal February 2026",
+   "UpdatedDateUTC": "/Date(1772236800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000000a",
+   "Date": "/Date(1772236800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 02/2026",
+   "UpdatedDateUTC": "/Date(1772236800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000000b",
+   "Date": "/Date(1774656000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal March 2026",
+   "UpdatedDateUTC": "/Date(1774656000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000000c",
+   "Date": "/Date(1774828800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 03/2026",
+   "UpdatedDateUTC": "/Date(1774656000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000000d",
+   "Date": "/Date(1777334400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal April 2026",
+   "UpdatedDateUTC": "/Date(1777334400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000000f",
+   "Date": "/Date(1777507200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 04/2026",
+   "UpdatedDateUTC": "/Date(1777334400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000010",
+   "Date": "/Date(1779926400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal May 2026",
+   "UpdatedDateUTC": "/Date(1779926400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000011",
+   "Date": "/Date(1780099200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 05/2026",
+   "UpdatedDateUTC": "/Date(1779926400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000012",
+   "Date": "/Date(1782604800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal June 2026",
+   "UpdatedDateUTC": "/Date(1782604800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000014",
+   "Date": "/Date(1782777600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 06/2026",
+   "UpdatedDateUTC": "/Date(1782604800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000015",
+   "Date": "/Date(1785196800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal July 2026",
+   "UpdatedDateUTC": "/Date(1785196800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000016",
+   "Date": "/Date(1785369600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 07/2026",
+   "UpdatedDateUTC": "/Date(1785196800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000017",
+   "Date": "/Date(1787875200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal August 2026",
+   "UpdatedDateUTC": "/Date(1787875200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000019",
+   "Date": "/Date(1788048000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 08/2026",
+   "UpdatedDateUTC": "/Date(1787875200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000001a",
+   "Date": "/Date(1790553600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal September 2026",
+   "UpdatedDateUTC": "/Date(1790553600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000001b",
+   "Date": "/Date(1790726400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 09/2026",
+   "UpdatedDateUTC": "/Date(1790553600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000001c",
+   "Date": "/Date(1793145600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal October 2026",
+   "UpdatedDateUTC": "/Date(1793145600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 28000.0
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 3100.0
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1400.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -32500.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000001e",
+   "Date": "/Date(1793318400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock count adjustment 10/2026",
+   "UpdatedDateUTC": "/Date(1793145600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -900.0
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 900.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-00000000001f",
+   "Date": "/Date(1788393600000+0000)/",
+   "Status": "VOIDED",
+   "Narration": "Mistake",
+   "UpdatedDateUTC": "/Date(1788480000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "429",
+     "LineAmount": 50.0
+    },
+    {
+     "AccountCode": "090",
+     "LineAmount": -50.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000101",
+   "Date": "/Date(1763164800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Correction to hours 11/2025",
+   "UpdatedDateUTC": "/Date(1763164800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 420.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -420.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000102",
+   "Date": "/Date(1771113600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Correction to hours 2/2026",
+   "UpdatedDateUTC": "/Date(1771113600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 420.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -420.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000103",
+   "Date": "/Date(1778803200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Correction to hours 5/2026",
+   "UpdatedDateUTC": "/Date(1778803200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 420.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -420.0
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0001-0000-000000000104",
+   "Date": "/Date(1789430400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Correction to hours 9/2026",
+   "UpdatedDateUTC": "/Date(1789430400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 420.0
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -420.0
+    }
+   ]
+  }
+ ]
+}

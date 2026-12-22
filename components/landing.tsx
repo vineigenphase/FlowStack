@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SalaryCalculator } from "./salary-calculator";
 import { WaitlistForm } from "./waitlist-form";
 import { LegalLinks } from "@/components/legal";
+import { gbpValue } from "@/lib/ui/format";
 
 /**
  * Only stats with a source the visitor can open (NEXT-STEPS P1.11). Add a row only with a first-party link and the
@@ -20,7 +21,9 @@ export const STATS = [
  * Public landing (UI-SPEC §5.1, NEXT-STEPS P1.11): content and structure only, in the existing plain styles,
  * until the designer's version (no visual redesign before their feedback).
  */
-export function Landing({ demo, signIn }: { demo: boolean; signIn: { href: string; dev: boolean } }) {
+export type SampleWorth = { name: string; net: number; hours: number; fte: number };
+
+export function Landing({ demo, signIn, worth = null }: { demo: boolean; signIn: { href: string; dev: boolean }; worth?: SampleWorth | null }) {
   return (
     <>
       <h1 className="display">The right Xero apps for your business, from your own books</h1>
@@ -49,6 +52,49 @@ export function Landing({ demo, signIn }: { demo: boolean; signIn: { href: strin
           <li>Train AI on your data.</li>
           <li>Sell your data.</li>
         </ul>
+      </section>
+
+      {worth ? (
+        <section aria-labelledby="worth">
+          <h2 id="worth">What it&apos;s worth</h2>
+          <p className="muted small">
+            <span className="tag">sample data</span> {worth.name}, a made-up business.
+          </p>
+          <dl className="totals">
+            <div>
+              <dt>A year, after the apps&apos; costs</dt>
+              <dd className="num">{gbpValue(worth.net)}</dd>
+            </div>
+            <div>
+              <dt>Hours back a month</dt>
+              <dd className="num">{worth.hours}</dd>
+            </div>
+            <div>
+              <dt>Of a full-time finance role</dt>
+              <dd className="num">{worth.fte.toFixed(2)}</dd>
+            </div>
+          </dl>
+          <p className="muted small">Estimates are conservative and based on typical UK finance salaries.</p>
+        </section>
+      ) : null}
+
+      <section aria-labelledby="match">
+        <h2 id="match">How we match apps to your books</h2>
+        <ul className="plain">
+          <li>
+            <b>Size of the line</b>: how much runs through it compared with your other lines.
+          </li>
+          <li>
+            <b>Fit</b>: how well the app works with the apps you keep, and whether it does this job for a business like yours.
+          </li>
+          <li>
+            <b>Quality</b>: its Xero rating, how many people reviewed it, and awards.
+          </li>
+          <li>
+            <b>Price</b>: what it costs against the size of your business.
+          </li>
+        </ul>
+        <p className="muted small">Weighted by our matching model, tuned by a finance director. No app pays to rank higher.</p>
       </section>
 
       <section aria-labelledby="calc">

@@ -413,3 +413,10 @@ details.card > summary { cursor: pointer; }
 /* Xero's official button artwork, shown as supplied (components/xero-button.tsx) */
 .xero-btn { display: inline-block; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; }
 .xero-btn img { height: 43px; width: auto; }
+
+/* Value engine: factor levels on an app card, locked statements on the free trial. */
+.factors { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 4px 16px; margin: 8px 0; }
+.factors div { display: flex; justify-content: space-between; gap: 8px; }
+.factors dt { color: var(--muted); }
+.factors dd { margin: 0; font-weight: 600; }
+.locked { padding: 24px; }

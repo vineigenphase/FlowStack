@@ -42,7 +42,7 @@ export const server = {
     await requireOrgMember(org);
     return need(await C.summary(org), "Org not found");
   },
-  async statement(org: string, kind: T.StatementKind, months?: 12, scenario?: string): Promise<T.Statement> {
+  async statement(org: string, kind: T.StatementKind, months?: 12, scenario?: string): Promise<T.Statement | T.LockedStatement> {
     if (MOCK()) return mock(`/orgs/${org}/statements/${kind}${months ? "?months=12" : ""}`, scenario);
     await requireOrgMember(org);
     return need(await C.statement(org, kind, { months }), "No statements yet. Run a refresh first.");

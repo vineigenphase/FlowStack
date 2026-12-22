@@ -8,6 +8,7 @@ import { JobTitleForm } from "@/components/job-title-form";
 import { gbp } from "@/lib/ui/format";
 import { Landing } from "@/components/landing";
 import { demoEnabled } from "@/lib/demo";
+import { sampleWorthView } from "@/lib/read/views";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "FlowStack: the right Xero apps for your business, from your own books" };
@@ -65,7 +66,7 @@ export default async function Home() {
         </>
       ) : (
         // NEXT-STEPS P1.11: signed-out visitors get the public landing page and waitlist.
-        <Landing demo={demoEnabled()} signIn={si} />
+        <Landing demo={demoEnabled()} signIn={si} worth={await sampleWorthView().catch(() => null)} />
       )}
     </main>
     </>

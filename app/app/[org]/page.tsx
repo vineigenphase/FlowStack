@@ -5,7 +5,7 @@ import { RefreshButton } from "@/components/refresh-button";
 import { AppQuestions } from "@/components/app-questions";
 import { appQuestions } from "@/lib/detect/status";
 import { apps as catalogApps } from "@/lib/catalog/load";
-import { gbp, KIND_LABEL, lineHref, pct, when } from "@/lib/ui/format";
+import { gbp, gbpValue, KIND_LABEL, lineHref, pct, when } from "@/lib/ui/format";
 
 export const dynamic = "force-dynamic";
 
@@ -60,6 +60,49 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
               <span className="stat-sub">by our team</span>
             </div>
           </section>
+
+          {(() => {
+            // Value engine §2/§5: what the top pick on each line could save, after the apps' costs.
+            const t = s.plan === "trial" ? s.totalsTrial : s.totals;
+            if (!t || !t.lines) return null;
+            return (
+              <section className="kpis" aria-label="What it could save">
+                <h2>What it&apos;s worth</h2>
+                <dl className="totals">
+                  <div>
+                    <dt>Lines worth a look</dt>
+                    <dd className="num">{t.lines}</dd>
+                  </div>
+                  <div>
+                    <dt>Done by hand today</dt>
+                    <dd className="num">{t.manual} h/mo</dd>
+                  </div>
+                  <div>
+                    <dt>Time the apps could save</dt>
+                    <dd className="num">{t.hours} h/mo</dd>
+                  </div>
+                  <div>
+                    <dt>Worth</dt>
+                    <dd className="num">{gbpValue(t.net)} a year</dd>
+                  </div>
+                </dl>
+                <p className="muted small">
+                  After the app&apos;s cost. About {t.fte.toFixed(2)} of a full-time finance role. Estimates are conservative and based on typical UK finance salaries.
+                </p>
+                {s.plan !== "trial" && s.avoidedHireValue ? (
+                  <p className="small">
+                    You said you&apos;re planning to hire in finance: this could stand in for that hire, worth about {gbpValue(s.avoidedHireValue)} a year.
+                  </p>
+                ) : null}
+                {s.plan === "trial" && s.netMoreYear ? (
+                  <p>
+                    Your free trial shows the KPIs. The full statements show about {gbpValue(s.netMoreYear)} a year more than the KPIs show.{" "}
+                    <Link href={`/app/${org}/billing`}>See plans</Link>
+                  </p>
+                ) : null}
+              </section>
+            );
+          })()}
 
           {k ? (
             <section className="kpis" aria-label="Headline ratios">

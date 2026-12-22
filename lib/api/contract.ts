@@ -32,6 +32,10 @@ import { atStake as atStakeOf } from "@/lib/signals/compute";
 import { trendMonths, trendsOf } from "@/lib/signals/run";
 import { plans as planCatalog } from "@/lib/billing";
 import type * as T from "./types";
+import { canSee, planOf, TRIAL_KINDS } from "@/lib/plan";
+import { servedRecs, servedTotals, topPick, type ServedRec } from "@/lib/value/serve";
+import { avoidedHire } from "@/lib/value/value";
+import { valueConfig } from "@/lib/value/config";
 
 // ---------- small helpers ----------
 
@@ -170,7 +174,7 @@ async function loadRun(tx: Db, facts: Facts) {
   if (!runId) return null;
   const stmts = await tx.select().from(statements).where(eq(statements.runId, runId));
   const fl = await tx.select().from(flags).where(eq(flags.runId, runId));
-  const recs = fl.length ? await tx.select().from(recommendations).where(inArray(recommendations.flagId, fl.map((f) => f.id))) : [];
+  const recs = await servedRecs(tx, fl.map((f) => f.id));
   const overrides = await tx.select().from(lineOverrides);
   const fb = fl.length ? await tx.select().from(flagFeedback).where(inArray(flagFeedback.flagId, fl.map((f) => f.id))).orderBy(desc(flagFeedback.createdAt)) : [];
   const latestFb = new Map<string, (typeof fb)[number]>();
@@ -195,6 +199,8 @@ function lineOf(run: NonNullable<Run>, kind: T.StatementKind | "trend", l: { lin
   const base = baseOf(run, kind);
   const recs = f ? run.recs.filter((r) => r.flagId === f.id).sort((a, b) => a.rank - b.rank) : [];
   const top = recs.find((r) => !r.inUse) ?? recs[0];
+  const pick = f?.state === "flagged" ? topPick(recs) : null;
+  const handled = (f?.evidence as { automated_by?: { name: string } } | undefined)?.automated_by?.name ?? null;
   const coveredId = f?.state === "covered" ? ((f.evidence as { covered_by?: string }).covered_by ?? null) : null;
   const ov = f?.ruleId ? run.overrides.find((o) => o.lineKey === l.lineKey && o.ruleId === f.ruleId) : undefined;
   const fb = f ? run.latestFb.get(f.id) : undefined;
@@ -209,6 +215,9 @@ function lineOf(run: NonNullable<Run>, kind: T.StatementKind | "trend", l: { lin
     flagId: f?.id ?? null,
     topApp: top ? { id: top.appId, name: appName(top.appId), match: Math.round(top.match) } : null,
     coveredBy: coveredId ? { id: coveredId, name: appName(coveredId) } : null,
+    savesMonth: pick?.value.hoursSavedMonth ?? null,
+    netValueYear: pick?.value.netValueYear ?? null,
+    handledBy: handled,
     oneOffNote:
       fb?.answer === "numbers_wrong" && fb.subReason === "one_off"
         ? "You said this is a one-off cost"
@@ -221,14 +230,21 @@ function lineOf(run: NonNullable<Run>, kind: T.StatementKind | "trend", l: { lin
 
 const LABELS: Record<T.StatementKind, string> = { pl: "Profit and loss", bs: "Balance sheet", cf: "Cash flow" };
 
-export async function statement(orgId: string, kind: T.StatementKind, opts: { months?: number } = {}): Promise<T.Statement | null> {
+export async function statement(orgId: string, kind: T.StatementKind, opts: { months?: number } = {}): Promise<T.Statement | T.LockedStatement | null> {
   const facts = await factsBy();
+  const plan = await planOf(orgId);
   return withOrg(orgId, async (tx) => {
     const run = await loadRun(tx, facts);
     if (!run) return null;
     const s = kind === "pl" ? run.pl : kind === "bs" ? run.bs : run.cf;
     if (!s) return null;
     const [org] = await tx.select({ sample: orgs.sample }).from(orgs).where(eq(orgs.id, orgId));
+    // Value engine §4: a trial gets counts only for this statement. No line names, amounts or recommendations.
+    if (!canSee(plan, kind)) {
+      const flagged = run.flags.filter((f) => f.statementKind === kind && f.state === "flagged");
+      const net = flagged.length ? servedTotals(flagged.map((f) => ({ flagId: f.id, manualHoursMonth: f.manualHoursMonth })), run.recs).net : null;
+      return { kind, label: LABELS[kind], locked: true as const, lines: flagged.length, netMoreYear: net, sample: Boolean(org?.sample) };
+    }
 
     // Monthly columns, oldest first; an account missing from a month's report had a zero balance that month.
     let months: string[] | undefined;
@@ -276,15 +292,14 @@ export async function statement(orgId: string, kind: T.StatementKind, opts: { mo
 
 // ---------- line detail ----------
 
-function recommendationOf(r: typeof recommendations.$inferSelect, facts: Map<string, Map<string, FactRowLite>>): T.Recommendation {
-  const c = r.components as { strength_norm: number; fit_with_in_use: number; peer_results: number; price_fit: number };
-  const w = rulesFile().scoring.weights;
+/** Value engine §0b: match %, factor levels and value only. Never weights or sub-scores. */
+function recommendationOf(r: ServedRec, facts: Map<string, Map<string, FactRowLite>>): T.Recommendation {
   return {
     rank: r.rank,
     app: appCardOf(r.appId, facts),
-    match: Math.round(r.match),
-    components: { strength: c.strength_norm, fit: c.fit_with_in_use, peers: c.peer_results, price: c.price_fit },
-    weights: { strength: w.strength, fit: w.fit_with_in_use, peers: w.peer_results, price: w.price_fit },
+    match: r.match,
+    factors: r.factors,
+    ...r.value,
     reason: r.reason,
     inUse: r.inUse,
     kind: r.kind,
@@ -309,12 +324,15 @@ function detectedOf(d: typeof detectedApps.$inferSelect): T.DetectedApp {
 
 export async function lineDetail(orgId: string, lineKey: string): Promise<T.LineDetail | null> {
   const facts = await factsBy();
+  const plan = await planOf(orgId);
   const out = await withOrg(orgId, async (tx) => {
     const run = await loadRun(tx, facts);
     if (!run) return null;
     // A line key can sit on the balance sheet and the cash flow: the P&L or balance sheet flag leads.
     const f = ["pl", "bs", "cf", "trend"].map((k) => run.flags.find((x) => x.statementKind === k && x.lineKey === lineKey)).find(Boolean);
     if (!f) return null;
+    // Value engine §4: a trial sees KPI lines only.
+    if (!canSee(plan, f.statementKind)) return null;
     const kind = f.statementKind as T.StatementKind | "trend";
     const sl = run.lines.find((l) => l.lineKey === lineKey);
     const ev = f.evidence as {
@@ -355,6 +373,11 @@ export async function lineDetail(orgId: string, lineKey: string): Promise<T.Line
         runId: run.runId,
         refreshedAt: (r?.finishedAt ?? r?.startedAt ?? new Date()).toISOString(),
         ...(series ? { series } : {}),
+        manualJournals: (() => {
+          const mj = (f.evidence as { manual_journals?: { count_12m: number; recurring: boolean } }).manual_journals;
+          return mj ? { count12m: mj.count_12m, recurring: mj.recurring } : null;
+        })(),
+        manualHoursMonth: f.manualHoursMonth,
       },
       cause: rule?.cause ?? null,
       detectedInArea: inArea.map(detectedOf),
@@ -418,6 +441,7 @@ function questionsOf(rows: (typeof detectedApps.$inferSelect)[]): T.LifecycleQue
 export async function summary(orgId: string): Promise<T.Summary | null> {
   const sub = await subscriptionOf(orgId);
   const facts = await factsBy();
+  const plan = await planOf(orgId);
   return withOrg(orgId, async (tx) => {
     const [org] = await tx.select().from(orgs).where(eq(orgs.id, orgId));
     if (!org) return null;
@@ -433,9 +457,10 @@ export async function summary(orgId: string): Promise<T.Summary | null> {
       sample: org.sample,
       banners,
       questions,
+      plan,
     };
     if (!run || !run.pl) {
-      return { period: { label: "Waiting for the first refresh", from: null, to: new Date().toISOString().slice(0, 10) }, atStake: 0, atStakeLabel: AT_STAKE_LABEL, flaggedLines: 0, totalLines: 0, appsInUse: 0, appsMatched: 0, shortlistMonthly: null, shortlistUnknownPrices: 0, biggestLines: [], trends: [], ...base };
+      return { period: { label: "Waiting for the first refresh", from: null, to: new Date().toISOString().slice(0, 10) }, atStake: 0, atStakeLabel: AT_STAKE_LABEL, flaggedLines: 0, totalLines: 0, appsInUse: 0, appsMatched: 0, shortlistMonthly: null, shortlistUnknownPrices: 0, biggestLines: [], trends: [], totals: null, totalsTrial: null, avoidedHireValue: null, ...base };
     }
     const catOf = new Map(run.lines.map((l) => [l.lineKey, l.category]));
     const revenueCats = new Set(accountCategories().filter((c) => c.revenue).map((c) => c.key));
@@ -453,9 +478,21 @@ export async function summary(orgId: string): Promise<T.Summary | null> {
     const prices = sl.map((s) => priceOf(facts.get(s.appId)));
     const monthly = prices.filter((p) => p.value?.fromGbp != null && p.value.model === "per_month").map((p) => p.value!.fromGbp!);
     const trends = await trendsView(tx, run);
+    // Value engine §2: what the top pick on each flagged line saves; the trial figure counts KPI lines only.
+    const allFlagged = run.flags.filter((f) => f.state === "flagged");
+    const asLines = (fs: typeof allFlagged) => fs.map((f) => ({ flagId: f.id, manualHoursMonth: f.manualHoursMonth }));
+    const totals = servedTotals(asLines(allFlagged), run.recs);
+    const totalsTrial = servedTotals(asLines(allFlagged.filter((f) => TRIAL_KINDS.has(f.statementKind))), run.recs);
+    const avoided = avoidedHire(totals.fte, org.planningHire, valueConfig());
+    const trial = plan === "trial";
     return {
+      totals: trial ? null : totals,
+      totalsTrial,
+      // Shown to a trial only as "about £x a year more than the KPIs show" (totals.net − totalsTrial.net).
+      ...(trial ? { netMoreYear: Math.max(0, totals.net - totalsTrial.net) } : {}),
+      avoidedHireValue: trial ? null : avoided,
       period: periodOf(run.pl.periodFrom, run.pl.periodTo),
-      atStake: stake,
+      atStake: trial ? r2(trends.filter((t) => t.flagged).reduce((a, t) => a + Math.abs(t.atStake ?? 0), 0)) : stake,
       atStakeLabel: AT_STAKE_LABEL,
       flaggedLines: new Set(flagged.map((f) => flagKey(f.statementKind, f.lineKey))).size,
       totalLines: run.flags.filter((f) => f.statementKind !== "trend").length,
@@ -463,7 +500,7 @@ export async function summary(orgId: string): Promise<T.Summary | null> {
       appsMatched: new Set(run.recs.filter((r) => !r.inUse).map((r) => r.appId)).size,
       shortlistMonthly: monthly.length ? r2(monthly.reduce((a, b) => a + b, 0)) : null,
       shortlistUnknownPrices: prices.length - monthly.length,
-      biggestLines: biggest,
+      biggestLines: trial ? [] : biggest,
       trends,
       ...base,
     };
@@ -532,6 +569,7 @@ function bannersOf(x: {
 
 const STEP_LABELS: Record<string, string> = {
   organisation: "Business details",
+  activity: "Manual work in the books",
   accounts: "Chart of accounts",
   reports: "Profit and loss, balance sheet (12 months) and trial balance",
   mapping: "Matching your accounts",

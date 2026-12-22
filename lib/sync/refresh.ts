@@ -19,6 +19,7 @@ import {
 } from "@/db/schema";
 import { adminDb, withOrg, type Db } from "@/lib/db/client";
 import { env } from "@/lib/env";
+import { syncActivity } from "@/lib/activity/run";
 import { log } from "@/lib/log";
 import { errorText } from "./error-text";
 import { accountCategories, mappingCatalog } from "@/lib/catalog/load";
@@ -52,7 +53,7 @@ import { computeFlags } from "@/lib/signals/run";
 import { detectInstalls, evaluateDue } from "@/lib/checkins";
 import { peerBand, recordObservations } from "@/lib/prices";
 
-export const STEPS = ["organisation", "accounts", "reports", "mapping", "statements", "apps", "cashflow", "flags"] as const;
+export const STEPS = ["organisation", "accounts", "reports", "mapping", "statements", "apps", "activity", "cashflow", "flags"] as const;
 type StepKey = (typeof STEPS)[number];
 /** Below this many calls left today (X-DayLimit-Remaining), the apps step is skipped. Starter: 1,000/day per business. */
 export const APPS_DAY_RESERVE = 100;
@@ -287,6 +288,18 @@ export async function executeRefresh(orgId: string, run: RunRow, opts: RefreshOp
       log.warn({ orgId, runId, dayLeft }, "apps step skipped: daily limit low");
       await save();
     } else await step("apps", () => syncAppsInUse(orgId, client, { asAt: p.to }));
+
+    // Value engine §1/§3: manual-work counts (at most weekly). A failure leaves the run "partial" with last week's counts.
+    if (dayLeft !== null && dayLeft < APPS_DAY_RESERVE) {
+      Object.assign(steps.find((x) => x.key === "activity")!, { status: "error", calls: 0, bytes: 0, error: "Skipped: Xero calls nearly used up today. Manual-work counts are from the last refresh." });
+      await save();
+    } else {
+      try {
+        await step("activity", () => syncActivity(orgId, client, { asAt: p.to, now }));
+      } catch {
+        // step() has recorded the error on the run; carry on to cash flow and flags.
+      }
+    }
 
     await recompute(orgId, runId, { stepper: step });
 

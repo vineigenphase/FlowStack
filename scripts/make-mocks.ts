@@ -16,6 +16,7 @@ import { runRefresh } from "@/lib/sync/refresh";
 import { FixtureXeroClient } from "@/lib/xero/client";
 import { seedFacts } from "@/lib/catalog/facts";
 import * as C from "@/lib/api/contract";
+import type * as T from "@/lib/api/types";
 
 const OUT = path.resolve(process.cwd(), "mocks");
 const MOCK_USER = "00000000-0000-4000-8000-0000000000a1";
@@ -61,7 +62,7 @@ async function main() {
   write("refresh-run.json", await C.refreshRun(DEFAULT, runs.get(DEFAULT)!));
   const keys = new Set<string>();
   for (const kind of ["pl", "bs", "cf"] as const) {
-    const s = (await C.statement(DEFAULT, kind))!;
+    const s = (await C.statement(DEFAULT, kind)) as T.Statement; // sample business: never locked
     write(`statements/${kind}.json`, s);
     for (const sec of s.sections) for (const l of sec.lines) if (l.flagId) keys.add(l.key);
     if (kind !== "cf") write(`statements/${kind}-12.json`, await C.statement(DEFAULT, kind, { months: 12 }));

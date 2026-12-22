@@ -2,17 +2,33 @@
 import { computeTrends, type Month, type TrendKey } from "./trends";
 import { oneOffs } from "./one-off";
 import { and, eq, inArray } from "drizzle-orm";
-import { appFacts, cashflowAcceptances, detectedApps, flags, lineOverrides, orgs, recommendations, recommendationsV2, statementLines, statements, trialBalance } from "@/db/schema";
+import { appFacts, cashflowAcceptances, detectedApps, flags, lineOverrides, orgs, recommendations, recommendationsV2, statementLines, statements, syncRuns, trialBalance } from "@/db/schema";
 import { rankFlagsV2, type V2Line } from "@/lib/rank/v2/run";
 import { shortlistV2 } from "@/lib/rank/v2/score";
 import { enqueueAll, type QueueItem } from "@/lib/queue/enqueue";
 import { log } from "@/lib/log";
-import { withOrg, type Db } from "@/lib/db/client";
+import { adminDb, withOrg, type Db } from "@/lib/db/client";
+import { activeModels, seedModel } from "@/lib/match-model/store";
 import { env } from "@/lib/env";
 import { apps as catalogApps, rulesFile } from "@/lib/catalog/load";
 import { accountInfo } from "@/lib/statements/accounts";
 import { computeFlags as compute, type LineIn, type TbRow } from "./compute";
 import { peerResults } from "@/lib/reviews";
+import { v2Apps } from "@/lib/rank/v2/apps";
+import { accountActivity, orgActivity } from "@/db/schema";
+import { valueConfig } from "@/lib/value/config";
+import { hoursSaved, manualHours, type AccountActivity, type ManualHours, type OrgActivity } from "@/lib/value/hours";
+import { appCostYear, recValue } from "@/lib/value/value";
+
+/** Value engine §1: the activity step's counts for this business (empty when it hasn't run). */
+export async function loadActivity(tx: Db, orgId: string): Promise<OrgActivity> {
+  const rows = await tx.select().from(accountActivity).where(eq(accountActivity.orgId, orgId));
+  const [meta] = await tx.select().from(orgActivity).where(eq(orgActivity.orgId, orgId));
+  return {
+    overdueContacts: meta?.overdueContacts ?? 0,
+    byCode: new Map(rows.map((r) => [r.code, { code: r.code, ...(r.data as Omit<AccountActivity, "code">) }])),
+  };
+}
 
 const CREDIT_CLASSES = new Set(["REVENUE", "LIABILITY", "EQUITY"]);
 const PRICE_FIELDS = ["price_from_gbp", "price_model"];
@@ -57,16 +73,28 @@ export async function trendMonths(tx: Db, stmts: Stmt[], info: Awaited<ReturnTyp
 /** All four trends (fired or not) when there are enough complete months; otherwise none. */
 export const trendsOf = (months: Month[]) => (months.length >= 6 && plsComplete(months) ? computeTrends(months, rulesFile().trends) : []);
 
+/** The active match models and the seed. A failure here must not fail the refresh: v2 then ranks with rules.yaml. */
+async function loadModels() {
+  try {
+    return { active: await activeModels(), seed: seedModel() };
+  } catch (e) {
+    log.error({ err: e }, "match models could not be loaded; engine v2 uses the rules.yaml seed");
+    return null;
+  }
+}
+
 export async function computeFlags(orgId: string, runId: string) {
   // Verified-review results are global (owner connection), so read them before the tenant transaction opens.
   const peer = await peerResults(catalogApps().map((a) => a.id));
+  // Value engine §0b: the private match models are global too (owner connection only).
+  const models = await loadModels();
   const res = await withOrg(orgId, async (tx) => {
     const [org] = await tx.select().from(orgs).where(eq(orgs.id, orgId));
     const stmts = await tx.select().from(statements).where(eq(statements.runId, runId));
     const pl = stmts.find((s) => s.kind === "pl");
     const bs = stmts.filter((s) => s.kind === "bs").sort((a, b) => b.periodTo.localeCompare(a.periodTo))[0];
     const cf = stmts.find((s) => s.kind === "cf");
-    if (!org || !pl || !bs) return { flags: 0, flagged: 0, queue: [] as QueueItem[], v2: null as null | { lines: number; error?: string } };
+    if (!org || !pl || !bs) return { flags: 0, flagged: 0, queue: [] as QueueItem[], v2: null as null | { lines: number; models?: string | null; error?: string } };
 
     const ids = [pl.id, bs.id, ...(cf ? [cf.id] : [])];
     const kindOf = new Map(ids.map((id) => [id, stmts.find((s) => s.id === id)!.kind]));
@@ -141,6 +169,9 @@ export async function computeFlags(orgId: string, runId: string) {
     const [accepted] = cf ? await tx.select().from(cashflowAcceptances).where(eq(cashflowAcceptances.periodTo, cf.periodTo)) : [];
     const cfOk = Boolean(cf?.reconciled) || Boolean(cf && accepted && Math.abs(accepted.diff - (cf.reconDiff ?? 0)) < 1);
 
+    // Value engine §1/§3: the activity counts (from the activity step) behind manual hours and manual-journal flags.
+    const vcfg = valueConfig();
+    const act = await loadActivity(tx, orgId);
     const rf = rulesFile();
     const out = compute(lines, {
       revenue: pl.totals.revenue ?? 0,
@@ -158,7 +189,19 @@ export async function computeFlags(orgId: string, runId: string) {
       bands: { high: env().HIGH_BAND, medium: env().MED_BAND },
       scoring: rf.scoring,
       oneOff,
+      manualJournals: {
+        minCount: vcfg.manual_journals.flag_min_count_12m,
+        byCode: new Map([...act.byCode].map(([code, a]) => [code, { count: a.mjCount12m, recurring: a.mjRecurringPatterns > 0, automatedBy: a.automatedBy }])),
+      },
     });
+    const lineRef = new Map(lines.map((l) => [l.lineKey, l]));
+    const hoursOf = new Map<string, ManualHours>();
+    for (const f of out) {
+      if (f.state !== "flagged" && f.state !== "covered") continue;
+      const l = lineRef.get(f.lineKey);
+      const h = l ? manualHours({ kind: l.kind, lineKey: l.lineKey, code: l.code, category: l.category }, act, vcfg) : null;
+      if (h) hoursOf.set(f.lineKey, h);
+    }
 
     // Upsert by (run, line) so flag ids — and the feedback that references them — survive a recompute.
     const keep = new Set(out.map((f) => f.lineKey));
@@ -183,6 +226,8 @@ export async function computeFlags(orgId: string, runId: string) {
         strength: f.strength,
         state: f.state,
         evidence: { ...f.evidence, cause: f.cause },
+        manualHoursMonth: hoursOf.get(f.lineKey)?.hours ?? null,
+        hoursDetail: hoursOf.get(f.lineKey) ?? null,
       };
       const { orgId: _o, runId: _r, lineKey: _l, ...set } = values;
       void _o;
@@ -214,11 +259,15 @@ export async function computeFlags(orgId: string, runId: string) {
     // ENGINE-V2 §1.3 shadow mode: rank the same flags with v2 and keep the result apart (recommendations_v2).
     // Customers still see v1. A v2 failure is logged and reported in the run result; it never fails the refresh.
     const queue: QueueItem[] = [];
-    let v2: { lines: number; error?: string } = { lines: 0 };
+    let v2: { lines: number; models?: string | null; error?: string } = { lines: 0 };
     try {
       const months = pl.periodFrom ? monthsBetween(pl.periodFrom, pl.periodTo) : 12;
       const revenue = pl.totals.revenue ?? 0;
+      const pool = v2Apps();
+      const tiersById = new Map(pool.map((a) => [a.id, a.listing?.pricing_tiers ?? []]));
+      const tiersOf = (id: string) => tiersById.get(id) ?? [];
       const ranked: V2Line[] = rankFlagsV2({
+        pool,
         flags: out,
         lines,
         inUse: detected.map((d) => d.appId),
@@ -227,14 +276,29 @@ export async function computeFlags(orgId: string, runId: string) {
         annualRevenue: months > 0 ? (revenue * 12) / months : revenue,
         headcount: null,
         today: new Date().toISOString().slice(0, 10),
+        ...(models ? { models } : {}),
       });
       for (const { line, result } of ranked) {
         const flagId = flagIds.get(line.lineKey)!;
         await tx.delete(recommendationsV2).where(eq(recommendationsV2.flagId, flagId));
         const rows = shortlistV2(result.candidates);
+        const manual = hoursOf.get(line.lineKey)?.hours ?? null;
         if (rows.length)
           await tx.insert(recommendationsV2).values(
-            rows.map((r) => ({ flagId, orgId, appId: r.appId, rank: r.rank, match: r.match, components: { parts: r.parts, warnings: result.warnings }, inUse: r.inUse, kind: r.kind, reason: r.reason })),
+            rows.map((r) => {
+              // Value engine §1–2: hours and £ for this app on this line (null without a manual-hours estimate).
+              const v = manual !== null && manual > 0 ? recValue(hoursSaved(manual, r.jobFit, vcfg), appCostYear(tiersOf(r.appId), vcfg), vcfg) : null;
+              return {
+                flagId, orgId, appId: r.appId, rank: r.rank, match: r.match, components: { parts: r.parts, warnings: result.warnings }, inUse: r.inUse, kind: r.kind, reason: r.reason,
+                factors: r.factors,
+                hoursSavedMonth: v?.hoursSavedMonth ?? null,
+                grossValueYear: v?.grossValueYear ?? null,
+                appCostYear: v?.appCostYear ?? null,
+                netValueYear: v?.netValueYear ?? null,
+                paybackMonths: v?.paybackMonths ?? null,
+                priceKnown: v ? v.priceKnown : null,
+              };
+            }),
           );
         if (result.gap && line.state === "flagged")
           queue.push({
@@ -244,7 +308,7 @@ export async function computeFlags(orgId: string, runId: string) {
             reason: `Engine v2 has only ${result.gap.candidates} app${result.gap.candidates === 1 ? "" : "s"} for ${result.gap.categories.join("/")} in ${result.gap.markets.join("/")} (line ${line.name}). Add apps to the catalogue.`,
           });
       }
-      v2 = { lines: ranked.length };
+      v2 = { lines: ranked.length, models: [...new Set(ranked.map((r) => r.model))].sort().join(";") || null };
     } catch (e) {
       log.error({ err: e, orgId, runId }, "engine v2 shadow ranking failed");
       v2 = { lines: 0, error: e instanceof Error ? e.message : String(e) };
@@ -253,5 +317,7 @@ export async function computeFlags(orgId: string, runId: string) {
   });
   // The queue is on the owner connection: write it after the tenant transaction commits.
   if (res.queue.length) await enqueueAll(res.queue);
+  // Value engine §0b: which model version(s) scored this run, so results can be reproduced.
+  if (res.v2?.models) await (await adminDb()).update(syncRuns).set({ modelVersion: res.v2.models }).where(eq(syncRuns.id, runId));
   return { flags: res.flags, flagged: res.flagged, v2: res.v2 };
 }

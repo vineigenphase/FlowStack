@@ -50,6 +50,12 @@ export type RankedV2 = {
   parts: Part[];
   formula: string;
   reason: string;
+  /**
+   * Value engine: the four factor values (0–1) and the job sub-score, for the server only (factor levels and hours).
+   * price_fit is null when the price is unknown. Never sent to the browser as numbers.
+   */
+  factors: { line_size: number; job_fit: number; quality: number; price_fit: number | null };
+  jobFit: number;
 };
 
 export type LineV2 = {
@@ -62,6 +68,8 @@ export type LineV2 = {
   ruleVersion: number;
   state: "flagged" | "covered";
   strengthNorm: number;
+  /** Which statement the flag sits on (for the match model's statement segment). */
+  kind?: "pl" | "bs" | "cf" | "trend";
 };
 
 export type LineResult = {
@@ -167,6 +175,8 @@ export function rankLine(line: LineV2, rule: Rule, ctx: Ctx): LineResult {
       `100 × (${f2(w.strength)}×${f2(v.strength)} + ${f2(w.fit)}×(${f2(s.fit.integration_fit)}×${f2(v.integration_fit)} + ${f2(s.fit.job_fit)}×(${f2(s.job_fit.category_match)}×${f2(v.category_match)} + ${f2(s.job_fit.function_match)}×${f2(v.function_match)} + ${f2(s.job_fit.keyword_match)}×${f2(v.keyword_match)} + ${f2(s.job_fit.industry_fit)}×${f2(v.industry_fit)}))` +
       ` + ${f2(w.quality)}×min(1, ${f2(s.quality.rating_score)}×${f2(v.rating_score)} + ${f2(s.quality.volume_score)}×${f2(v.volume_score)} + ${f2(v.award_boost)}) + ${f2(w.price)}×${f2(v.price)}) = ${match.toFixed(2)}` +
       `  [job fit ${f2(jobFit)}]`;
+    const fitValue = s.fit.integration_fit * v.integration_fit + s.fit.job_fit * jobFit;
+    const factors = { line_size: v.strength, job_fit: r4(fitValue), quality: r4(Math.min(1, Math.max(0, qualityRaw))), price_fit: inputs.price.missing ? null : r4(v.price) };
     const used = ctx.inUse.has(app.id);
     const reasonBits = [
       used ? "You already pay for it" : null,
@@ -175,7 +185,7 @@ export function rankLine(line: LineV2, rule: Rule, ctx: Ctx): LineResult {
       inputs.rating_score.missing ? null : `Rated ${inputs.rating_score.note} on the Xero App Store`,
       inputs.price.missing ? "Price not published" : null,
     ].filter(Boolean);
-    return { appId: app.id, name: app.name, rank: 0, match, inUse: used, kind: used ? null : line.state === "covered" ? ("change" as const) : ("add" as const), handles, parts, formula, reason: reasonBits.join(". ") };
+    return { appId: app.id, name: app.name, rank: 0, match, inUse: used, kind: used ? null : line.state === "covered" ? ("change" as const) : ("add" as const), handles, parts, formula, reason: reasonBits.join(". "), factors, jobFit: r4(jobFit) };
   });
 
   // Ties (ENGINE-V2 §1.2): as v1, an app that handles the line first, then the app in use, then the name.

@@ -19,6 +19,7 @@ import {
 import { getAccessToken } from "@/lib/xero/tokens";
 import { AccessDeniedError, checkAccess, type Access } from "@/lib/access";
 import { audit } from "@/lib/audit";
+import { trialEnd } from "@/lib/plan";
 
 /** The Xero identity doesn't match the account it claims (owner decision 10 Dec 2026). Refused and audit-logged. */
 export class IdentityConflictError extends Error {
@@ -131,7 +132,7 @@ export async function completeConnect(code: string, verifier: string, deps: Conn
         continue;
       } else {
         used++;
-        const [o] = await tx.insert(orgs).values({ name: t.tenantName ?? "Xero organisation", designPartner: access.tester }).returning();
+        const [o] = await tx.insert(orgs).values({ name: t.tenantName ?? "Xero organisation", designPartner: access.tester, plan: "trial", trialEndsAt: trialEnd(new Date()) }).returning();
         orgId = o!.id;
         created.push(orgId);
         await tx.insert(xeroConnections).values({ orgId, tenantId: t.tenantId, connectionId: t.id, grantKey, encAccess, encRefresh, keyVersion, expiresAt, scopes });

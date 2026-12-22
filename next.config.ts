@@ -25,6 +25,9 @@ const config: NextConfig = {
     "/api/orgs/**": ["./fixtures/xero/**/*.json"],
     // /demo builds the sample business from fixtures on first use (NEXT-STEPS P0.2).
     "/demo": ["./fixtures/xero/**/*.json", "./catalog/**/*.yaml", ...APPDB],
+    // Value engine: the landing page's sample "What it's worth" and the directory's "£ / year for you".
+    "/": ["./catalog/**/*.yaml", ...APPDB],
+    "/apps": ["./catalog/**/*.yaml", ...APPDB],
     // Front-end mock mode (NEXT_PUBLIC_API_MODE=mock, UI-SPEC §3).
     "/api/mock/**": ["./mocks/**/*.json"],
   },
