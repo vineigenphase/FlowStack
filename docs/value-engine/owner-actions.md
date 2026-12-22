@@ -6,7 +6,7 @@ Branch `value-engine`, cut from `dev` at 48ed14d. Not merged. Nothing has been a
 
 1. ~~Run the test suites.~~ Done 22 Dec: 687/687 in two batches, eslint and tsc clean, eval gate passes.
 2. ~~Regenerate the API examples.~~ Done (`pnpm mocks`, in-memory database).
-3. **Build and run `pnpm privacy:bundle`.** CI now runs `pnpm build` then the scan. Check the first CI run passes the build step without secrets.
+3. ~~Build and run `pnpm privacy:bundle`.~~ Done 22 Dec locally: `next build` ok, 47 bundle files scanned, 0 findings; `security:check` ok. CI now runs the same; check its first run builds without secrets.
 
 ## Xero
 
