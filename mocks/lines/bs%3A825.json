@@ -7,13 +7,16 @@
   "share": 0.0167,
   "band": "low",
   "state": "flagged",
-  "flagId": "5c914b3f-f1f6-4caa-8ffd-fa7c19e72777",
+  "flagId": "22ca5e14-586a-4ebe-b0a3-23bce52a5543",
   "topApp": {
    "id": "brightpay",
    "name": "BrightPay",
    "match": 20
   },
   "coveredBy": null,
+  "savesMonth": null,
+  "netValueYear": null,
+  "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
  },
@@ -34,8 +37,8 @@
   "band": "low",
   "ruleId": "payroll_liabilities",
   "ruleVersion": 2,
-  "runId": "5463d6b5-0196-4cdc-b6e6-bf21737af319",
-  "refreshedAt": "2026-11-16T02:40:15.965Z",
+  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
+  "refreshedAt": "2026-12-22T14:52:08.077Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -85,7 +88,9 @@
     "month": "2026-10-31",
     "value": 9800
    }
-  ]
+  ],
+  "manualJournals": null,
+  "manualHoursMonth": null
  },
  "cause": "PAYE, NI and pension balances usually come from a payroll app's journal. Check how these reach Xero.",
  "detectedInArea": [],
@@ -107,19 +112,19 @@
     },
     "sample": true
    },
-   "match": 20,
-   "components": {
-    "strength": 0.0297,
-    "fit": 0.3,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 19.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 3,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "No integration with the apps you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "add"
@@ -144,19 +149,19 @@
     },
     "sample": true
    },
-   "match": 20,
-   "components": {
-    "strength": 0.0297,
-    "fit": 0.3,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 19.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "No integration with the apps you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "add"
@@ -180,19 +185,19 @@
     },
     "sample": true
    },
-   "match": 20,
-   "components": {
-    "strength": 0.0297,
-    "fit": 0.3,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 19.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "No integration with the apps you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "add"

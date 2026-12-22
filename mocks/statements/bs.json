@@ -27,9 +27,12 @@
      "share": 0.2871,
      "band": null,
      "state": "fine",
-     "flagId": "921928e3-9121-4269-84eb-808faa494cfd",
+     "flagId": "b13b2b71-0f16-4255-9bbb-55c00672e9d1",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -41,9 +44,12 @@
      "share": 0.0681,
      "band": null,
      "state": "fine",
-     "flagId": "384203d1-bfe1-413e-a189-17b8d4a019ac",
+     "flagId": "988133fe-38dd-4e6c-ba1c-8ef7a577eedd",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     }
@@ -62,7 +68,7 @@
      "share": 0.0417,
      "band": "medium",
      "state": "covered",
-     "flagId": "498cb1e5-ca44-4805-a6aa-fc8b7a8c84c1",
+     "flagId": "399a157f-01a2-4d71-9357-c89579338f74",
      "topApp": {
       "id": "adfin",
       "name": "Adfin",
@@ -72,6 +78,9 @@
       "id": "paypal",
       "name": "PayPal"
      },
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -83,13 +92,16 @@
      "share": 0.5622,
      "band": "high",
      "state": "flagged",
-     "flagId": "4c66f501-a077-415d-adf7-9b4967883f37",
+     "flagId": "55e126b2-4740-4bc6-8218-cc12f9b0c175",
      "topApp": {
       "id": "brightpearl",
       "name": "Brightpearl",
       "match": 93
      },
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     }
@@ -108,9 +120,12 @@
      "share": 0.0716,
      "band": null,
      "state": "fine",
-     "flagId": "0d6080ea-2afc-403c-b640-7363e576204f",
+     "flagId": "48088fa9-143d-45d3-93af-7070858ccf94",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -122,9 +137,12 @@
      "share": 0.0307,
      "band": null,
      "state": "fine",
-     "flagId": "58b3aecd-5ab7-4dfe-b0f3-3ca10a04471b",
+     "flagId": "4a35b4f6-9cd0-42a9-8d7b-8717bd09a7a9",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     }
@@ -143,13 +161,16 @@
      "share": 0.1635,
      "band": "high",
      "state": "flagged",
-     "flagId": "9135abb8-8cb8-4811-8df2-8f3744f3205f",
+     "flagId": "7e058881-ea97-4760-8767-5a442ab61f3f",
      "topApp": {
       "id": "airwallex",
       "name": "Airwallex",
-      "match": 33
+      "match": 57
      },
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -161,9 +182,12 @@
      "share": 0.0656,
      "band": null,
      "state": "fine",
-     "flagId": "0856171f-a546-46c8-ad8d-043cee402b03",
+     "flagId": "3e099451-b17b-4b9b-b2ee-40b7a1be3af0",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -175,13 +199,16 @@
      "share": 0.0167,
      "band": "low",
      "state": "flagged",
-     "flagId": "5c914b3f-f1f6-4caa-8ffd-fa7c19e72777",
+     "flagId": "22ca5e14-586a-4ebe-b0a3-23bce52a5543",
      "topApp": {
       "id": "brightpay",
       "name": "BrightPay",
       "match": 20
      },
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -193,9 +220,12 @@
      "share": 0.0511,
      "band": null,
      "state": "fine",
-     "flagId": "937cf3e3-99a5-461c-b5f0-4942d9d30613",
+     "flagId": "1524fa60-461a-42c1-89be-83de0cc99970",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -207,9 +237,12 @@
      "share": 0.0767,
      "band": null,
      "state": "fine",
-     "flagId": "e9214aad-9c91-4cc1-a74d-96e583ebeb8e",
+     "flagId": "a91314e5-1061-4017-bb21-00a50f67e5d6",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     }
@@ -228,9 +261,12 @@
      "share": 0.0002,
      "band": null,
      "state": "fine",
-     "flagId": "592b401b-7470-4eed-91f4-1db0287a7d64",
+     "flagId": "6274ce21-8e61-4f4d-8e9d-168b00876764",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -242,9 +278,12 @@
      "share": 0.23,
      "band": null,
      "state": "fine",
-     "flagId": "4c5083b1-8e47-470f-a756-9bc43a114d44",
+     "flagId": "8d672061-1c0c-46d5-8b29-3d6ca33c08f9",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -256,9 +295,12 @@
      "share": 0.0341,
      "band": null,
      "state": "fine",
-     "flagId": "51c35c36-b221-474a-9472-f637f2c4f555",
+     "flagId": "5f56c7f1-1ae0-46e1-8ea7-afc5678369d9",
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     },
@@ -273,6 +315,9 @@
      "flagId": null,
      "topApp": null,
      "coveredBy": null,
+     "savesMonth": null,
+     "netValueYear": null,
+     "handledBy": null,
      "oneOffNote": null,
      "snoozedUntil": null
     }

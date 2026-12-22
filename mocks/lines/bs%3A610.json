@@ -7,7 +7,7 @@
   "share": 0.0417,
   "band": "medium",
   "state": "covered",
-  "flagId": "498cb1e5-ca44-4805-a6aa-fc8b7a8c84c1",
+  "flagId": "399a157f-01a2-4d71-9357-c89579338f74",
   "topApp": {
    "id": "adfin",
    "name": "Adfin",
@@ -17,6 +17,9 @@
    "id": "paypal",
    "name": "PayPal"
   },
+  "savesMonth": null,
+  "netValueYear": null,
+  "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
  },
@@ -37,8 +40,8 @@
   "band": "medium",
   "ruleId": "receivables",
   "ruleVersion": 2,
-  "runId": "5463d6b5-0196-4cdc-b6e6-bf21737af319",
-  "refreshedAt": "2026-11-16T02:40:15.965Z",
+  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
+  "refreshedAt": "2026-12-22T14:52:08.077Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -88,7 +91,9 @@
     "month": "2026-10-31",
     "value": 24500
    }
-  ]
+  ],
+  "manualJournals": null,
+  "manualHoursMonth": null
  },
  "cause": "Money owed by customers at this level is usually chased by a collections app.",
  "detectedInArea": [
@@ -125,19 +130,19 @@
     },
     "sample": true
    },
-   "match": 43,
-   "components": {
-    "strength": 0,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 42.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "You already pay for it (£1,020 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",
    "inUse": true,
    "kind": null
@@ -160,18 +165,18 @@
     "sample": true
    },
    "match": 18,
-   "components": {
-    "strength": 0,
-    "fit": 0.3,
-    "peers": 0.5,
-    "price": 0.5
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "No integration with the apps you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "change"
@@ -197,18 +202,18 @@
     "sample": true
    },
    "match": 18,
-   "components": {
-    "strength": 0,
-    "fit": 0.3,
-    "peers": 0.5,
-    "price": 0.5
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "No integration with the apps you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "change"

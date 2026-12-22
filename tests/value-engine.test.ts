@@ -4,7 +4,7 @@
  * free-trial gating on the server.
  */
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { eq } from "drizzle-orm";
+import { and, eq } from "drizzle-orm";
 import { freshDb } from "./helpers/db";
 import { adminDb, withOrg } from "@/lib/db/client";
 import { accountActivity, flags, matchModels, orgActivity, orgs, recommendationsV2, syncRuns } from "@/db/schema";
@@ -29,7 +29,12 @@ beforeAll(async () => {
 }, 120_000);
 afterAll(() => close());
 
-const flagOf = async (org: string, lineKey: string) => (await withOrg(org, (tx) => tx.select().from(flags).where(eq(flags.lineKey, lineKey))))[0]!;
+/** The line's flag in the business's latest refresh (each refresh writes its own flags). */
+async function flagOf(org: string, lineKey: string) {
+  const runs = await (await adminDb()).select().from(syncRuns).where(eq(syncRuns.orgId, org));
+  const latest = runs.sort((a, b) => b.startedAt.getTime() - a.startedAt.getTime())[0]!;
+  return (await withOrg(org, (tx) => tx.select().from(flags).where(and(eq(flags.lineKey, lineKey), eq(flags.runId, latest.id)))))[0]!;
+}
 
 describe("activity → manual hours (phases 1 and 3)", () => {
   it("counts manual journals per account, spots the recurring payroll journal, never stores a narration", async () => {

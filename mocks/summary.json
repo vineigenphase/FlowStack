@@ -1,4 +1,25 @@
 {
+ "totals": {
+  "lines": 14,
+  "manual": 0,
+  "hours": 0,
+  "gross": 0,
+  "cost": 0,
+  "net": 0,
+  "apps": 0,
+  "fte": 0
+ },
+ "totalsTrial": {
+  "lines": 1,
+  "manual": 0,
+  "hours": 0,
+  "gross": 0,
+  "cost": 0,
+  "net": 0,
+  "apps": 0,
+  "fte": 0
+ },
+ "avoidedHireValue": null,
  "period": {
   "label": "Year to date (1 Apr – 31 Oct 2026)",
   "from": "2026-04-01",
@@ -21,13 +42,16 @@
    "share": 0.5047,
    "band": "high",
    "state": "flagged",
-   "flagId": "047656eb-2360-4f77-ad9e-e3fb68344c5c",
+   "flagId": "1c75ac2d-c8e2-4a98-9ac9-b9bcb1e057de",
    "topApp": {
     "id": "brightpearl",
     "name": "Brightpearl",
     "match": 87
    },
    "coveredBy": null,
+   "savesMonth": null,
+   "netValueYear": null,
+   "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
   },
@@ -39,13 +63,16 @@
    "share": 0.5622,
    "band": "high",
    "state": "flagged",
-   "flagId": "4c66f501-a077-415d-adf7-9b4967883f37",
+   "flagId": "55e126b2-4740-4bc6-8218-cc12f9b0c175",
    "topApp": {
     "id": "brightpearl",
     "name": "Brightpearl",
     "match": 93
    },
    "coveredBy": null,
+   "savesMonth": null,
+   "netValueYear": null,
+   "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
   },
@@ -57,13 +84,16 @@
    "share": 0.0937,
    "band": "medium",
    "state": "flagged",
-   "flagId": "a2b89378-6c34-496e-94c8-3aaef3d0a2d4",
+   "flagId": "3e5aff42-390b-4248-bf56-54fb0bc5d7ef",
    "topApp": {
     "id": "brightpay",
     "name": "BrightPay",
     "match": 26
    },
    "coveredBy": null,
+   "savesMonth": null,
+   "netValueYear": null,
+   "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
   },
@@ -75,13 +105,16 @@
    "share": 0.0792,
    "band": "medium",
    "state": "flagged",
-   "flagId": "b4fc10be-497d-442a-8c82-53ec01ef9105",
+   "flagId": "f2a295fa-d407-43a4-bdcc-d2ace04d4a42",
    "topApp": {
     "id": "airwallex",
     "name": "Airwallex",
-    "match": 25
+    "match": 50
    },
    "coveredBy": null,
+   "savesMonth": null,
+   "netValueYear": null,
+   "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
   },
@@ -93,13 +126,16 @@
    "share": 0.0669,
    "band": "medium",
    "state": "flagged",
-   "flagId": "87113133-e6c5-489f-a5d8-8eaa89263f8e",
+   "flagId": "507943a4-8a6f-4e3a-b66e-05e59391133d",
    "topApp": {
     "id": "brightpearl",
     "name": "Brightpearl",
     "match": 48
    },
    "coveredBy": null,
+   "savesMonth": null,
+   "netValueYear": null,
+   "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
   }
@@ -267,11 +303,11 @@
    "flagged": true,
    "atStake": 51146.77,
    "band": "medium",
-   "flagId": "6f91d69c-b116-41af-a6d5-e0353e7cf5ef",
+   "flagId": "8a3b6964-7cd9-404d-85e2-bf3f7fd1d1c6",
    "lineKey": "trend:stock_days"
   }
  ],
- "lastRefreshAt": "2026-11-16T02:40:15.965Z",
+ "lastRefreshAt": "2026-12-22T14:52:08.077Z",
  "refreshing": false,
  "sample": true,
  "banners": [
@@ -280,5 +316,6 @@
    "message": "Sample data: not a real business."
   }
  ],
- "questions": []
+ "questions": [],
+ "plan": "business"
 }

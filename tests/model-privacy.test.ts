@@ -23,7 +23,8 @@ describe("the model stays on the server", () => {
   it("finds the client files (sanity)", () => expect(clientFiles.length).toBeGreaterThan(5));
 
   it("no client file imports the match model, the value engine, ranking or signals", () => {
-    const bad = clientFiles.filter((f) => PRIVATE.test(fs.readFileSync(f, "utf8")));
+    // `import type` is erased at build, so it ships nothing to the browser.
+    const bad = clientFiles.filter((f) => fs.readFileSync(f, "utf8").split("\n").some((l) => !/^\s*import\s+type\b/.test(l) && PRIVATE.test(l)));
     expect(bad).toEqual([]);
   });
 

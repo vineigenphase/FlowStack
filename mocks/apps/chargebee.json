@@ -114,6 +114,12 @@
  },
  "integrations": [
   {
+   "toAppId": "gocardless",
+   "toName": "GoCardless",
+   "kind": "native",
+   "usedByOrg": false
+  },
+  {
    "toAppId": "stripe",
    "toName": "Stripe",
    "kind": "native",

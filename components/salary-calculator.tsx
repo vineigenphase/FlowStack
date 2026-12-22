@@ -13,7 +13,7 @@ export function decisionCost(salary: number, hours: number) {
 
 /** "Time is salary" (UI-SPEC §5.1, NEXT-STEPS P1.11). Both inputs are examples the visitor changes. */
 export function SalaryCalculator() {
-  const [salary, setSalary] = useState("55000");
+  const [salary, setSalary] = useState("50000");
   const [hours, setHours] = useState("10");
   const s = Number(salary.replace(/[£,\s]/g, "")) || 0;
   const h = Number(hours) || 0;

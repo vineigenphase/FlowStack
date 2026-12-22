@@ -46,15 +46,15 @@ const r2 = (n: number) => Math.round(n * 100) / 100;
 
 function fromAccount(a: AccountActivity, cfg: ValueConfig, only?: SignalKey[]): Partial<Record<SignalKey, number>> {
   const m = cfg.hours.minutes;
-  const use = (k: SignalKey) => !only || only.includes(k);
+  const counts = (k: SignalKey) => !only || only.includes(k);
   const perMonth = (n: number, min: number) => (n * min) / 12 / 60;
   const automated = a.automatedBy ? Math.min(1, Math.max(0, a.automatedBy.share)) : 0;
   const parts: Partial<Record<SignalKey, number>> = {};
-  if (use("manual_journal")) parts.manual_journal = perMonth(Math.max(0, a.mjCount12m - a.mjInRecurring), m.manual_journal) * (1 - automated);
-  if (use("recurring_schedule")) parts.recurring_schedule = ((a.mjRecurringPatterns * m.recurring_schedule_month) / 60) * (1 - automated);
-  if (use("bill")) parts.bill = perMonth(a.bills12m, m.bill);
-  if (use("sales_invoice")) parts.sales_invoice = perMonth(a.salesInvoices12m, m.sales_invoice);
-  if (use("bank_line")) parts.bank_line = perMonth(a.bankLines12m, m.bank_line);
+  if (counts("manual_journal")) parts.manual_journal = perMonth(Math.max(0, a.mjCount12m - a.mjInRecurring), m.manual_journal) * (1 - automated);
+  if (counts("recurring_schedule")) parts.recurring_schedule = ((a.mjRecurringPatterns * m.recurring_schedule_month) / 60) * (1 - automated);
+  if (counts("bill")) parts.bill = perMonth(a.bills12m, m.bill);
+  if (counts("sales_invoice")) parts.sales_invoice = perMonth(a.salesInvoices12m, m.sales_invoice);
+  if (counts("bank_line")) parts.bank_line = perMonth(a.bankLines12m, m.bank_line);
   return parts;
 }
 
