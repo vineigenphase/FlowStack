@@ -79,5 +79,11 @@
   "type": "module",
   "engines": {
     "node": ">=20"
+  },
+  "pnpm": {
+    "overrides": {
+      "linkedom>htmlparser2": "^12.0.0",
+      "domutils": "^4.1.2"
+    }
   }
 }
