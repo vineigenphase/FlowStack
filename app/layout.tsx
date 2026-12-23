@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 import { headers } from "next/headers";
-import { IBM_Plex_Mono, Inter } from "next/font/google";
+import { IBM_Plex_Mono, Schibsted_Grotesk } from "next/font/google";
 import "./tokens.css";
 import "./globals.css";
+import "./ui.css";
 
-// Owner restyle 22 Nov 2026 (ENGINE-V2 Phase 3): Inter for headings and body; IBM Plex Mono only for codes and IDs.
-const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-mono", display: "swap" });
+// App UI (brief 23 Dec 2026): Schibsted Grotesk for the UI, IBM Plex Mono for every figure.
+const sans = Schibsted_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-sans", display: "swap" });
+const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono", display: "swap" });
 
 export const metadata = { title: "FlowStack", description: "Which apps your Xero ledger says you need." };
 

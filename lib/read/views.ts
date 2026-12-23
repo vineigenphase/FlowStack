@@ -114,6 +114,39 @@ export async function kpiView(orgId: string) {
   });
 }
 
+/** App UI (brief 23 Dec 2026): the KPI tab. Every 12-month trend line with its state, top app and value; trial-visible. */
+export async function trendLinesView(orgId: string) {
+  return withOrg(orgId, async (tx) => {
+    const runId = await latestRun(tx);
+    if (!runId) return null;
+    const fl = await tx.select().from(flags).where(and(eq(flags.runId, runId), eq(flags.statementKind, "trend")));
+    const recs = await servedRecs(tx, fl.map((f) => f.id));
+    return fl
+      .sort((a, b) => a.lineKey.localeCompare(b.lineKey))
+      .map((f) => {
+        const mine = recs.filter((r) => r.flagId === f.id);
+        const top = [...mine].sort((a, b) => a.rank - b.rank)[0];
+        const pick = f.state === "flagged" ? topPick(mine) : null;
+        const trend = (f.evidence as { trend?: { latest: number | null } } | null)?.trend ?? null;
+        return {
+          key: f.lineKey,
+          code: null as string | null,
+          name: TREND_NAMES[f.lineKey] ?? f.lineKey,
+          value: f.value,
+          latest: trend?.latest ?? null,
+          share: null as number | null,
+          band: f.band,
+          state: f.state,
+          flagId: f.id,
+          topApp: top ? { id: top.appId, name: appName(top.appId), match: Math.round(top.match), inUse: top.inUse } : null,
+          savesMonth: pick?.value.hoursSavedMonth ?? null,
+          netValueYear: pick?.value.netValueYear ?? null,
+          handledBy: null as string | null,
+        };
+      });
+  });
+}
+
 export async function summaryView(orgId: string) {
   const plan = await planOf(orgId);
   return withOrg(orgId, async (tx) => {
