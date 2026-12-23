@@ -23,6 +23,7 @@ const PUBLIC: Record<string, string> = {
   "app/apps/page.tsx": "public app directory (catalogue data, no customer data)",
   "app/apps/[id]/page.tsx": "public app dossier",
   "app/connect/page.tsx": "before-you-connect page",
+  "app/pricing/page.tsx": "plans and what each includes (catalog/plans.yaml, no customer data)",
   "app/privacy/page.tsx": "privacy notice and sub-processors (static text)",
   "app/terms/page.tsx": "terms of service (static text)",
   "app/connect/limit/page.tsx": "plan cap explainer",

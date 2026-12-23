@@ -1,10 +1,12 @@
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { requireOrgReader } from "@/lib/auth/session";
 import { stackMapView } from "@/lib/read/views";
 import type { FunctionStatus, Link as XeroLink, MapFunction } from "@/lib/map/build";
 import { gbp, lineHref } from "@/lib/ui/format";
+import { AppLogo } from "@/components/ui/atoms";
+import { AppPanelSlot } from "@/components/ui/app-panel";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 const STATUS: Record<FunctionStatus, string> = {
@@ -21,33 +23,30 @@ const LINK: Record<XeroLink, string> = {
   unknown: "Link to Xero not in our catalogue yet",
 };
 
-function FnCard({ org, f, side, row }: { org: string; f: MapFunction; side: "l" | "r"; row: number }) {
+const CLS: Record<FunctionStatus, string> = { gap: "gap", part_manual: "part", connected: "conn", checking: "", quiet: "" };
+
+/** App UI (brief 23 Dec 2026): a finance job card wired to the Xero node (solid connected, dashed part by hand, thick amber gap). */
+function JobCard({ org, f }: { org: string; f: MapFunction }) {
   const flagged = f.lines.filter((l) => l.state === "flagged");
   return (
-    <section className={`fn fn-${f.status} side-${side}`} style={{ "--row": row } as CSSProperties} aria-label={f.label}>
-      <header className="fn-head">
-        <h3>{f.label}</h3>
-        <span className={`badge s-${f.status}`}>{STATUS[f.status]}</span>
-      </header>
+    <section className={`job ${CLS[f.status]}`} aria-label={f.label}>
+      <h3>
+        {f.label}
+        <span className={`gt ${CLS[f.status]}`}>{STATUS[f.status]}</span>
+      </h3>
       {f.apps.length ? (
-        <ul className="fn-apps">
-          {f.apps.map((a) => (
-            <li key={a.id}>
-              <b>{a.name}</b>
-              <span className={`link-note l-${a.link}`}>
-                {LINK[a.link]}
-                {a.via ? ` ${a.via}` : ""}
-              </span>
-            </li>
-          ))}
-        </ul>
+        f.apps.map((a) => (
+          <p key={a.id}>
+            <b>{a.name}</b> · {LINK[a.link]}
+            {a.via ? ` ${a.via}` : ""}
+          </p>
+        ))
       ) : (
-        <p className="fn-none">No app in use</p>
+        <p>No app in use</p>
       )}
       {flagged.length ? (
-        <p className="small">
-          {f.atStake ? <><span className="num">{gbp(f.atStake)}</span> of costs at stake · </> : null}
-          {flagged.length} line{flagged.length === 1 ? "" : "s"} worth a look:{" "}
+        <p>
+          {f.atStake ? <><span className="fig">{gbp(f.atStake)}</span> at stake · </> : null}
           {flagged.slice(0, 3).map((l, i) => (
             <span key={l.key}>
               {i ? ", " : ""}
@@ -57,101 +56,112 @@ function FnCard({ org, f, side, row }: { org: string; f: MapFunction; side: "l" 
           {flagged.length > 3 ? ` and ${flagged.length - 3} more` : ""}
         </p>
       ) : null}
-      {f.status === "checking" ? <p className="small muted">We&apos;re checking which accounts belong here.</p> : null}
+      {f.status === "checking" ? <p className="mut">We&apos;re checking which accounts belong here.</p> : null}
       {f.suggestion && f.status === "gap" ? (
-        <p className="small">
-          Best match: <b>{f.suggestion.name}</b> ({f.suggestion.match}%){f.suggestion.worksWith.length ? `, works with ${f.suggestion.worksWith.join(" and ")}` : ""}
-        </p>
+        <div className="bm">
+          <AppLogo name={f.suggestion.name} id={f.suggestion.id} size="s" />
+          <span>
+            Best match <b>{f.suggestion.name}</b> <span className="fig mut">{f.suggestion.match}%</span>
+          </span>
+          <Link className="btn sm" href={`/app/${org}/map?app=${encodeURIComponent(f.suggestion.id)}`} scroll={false}>
+            See more
+          </Link>
+        </div>
       ) : null}
     </section>
   );
 }
 
-export default async function MapPage({ params }: { params: Promise<{ org: string }> }) {
+export default async function MapPage({ params, searchParams }: { params: Promise<{ org: string }>; searchParams: Promise<{ app?: string }> }) {
   const { org } = await params;
+  const { app } = await searchParams;
   try {
     await requireOrgReader(org);
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const m = await stackMapView(org);
+  const head = (
+    <div className="ph">
+      <div>
+        <h1>Stack map</h1>
+        <p className="sub">Xero in the middle, each finance job around it, from your latest figures and the apps we found in your bills.</p>
+      </div>
+    </div>
+  );
   if (!m) {
     return (
-      <>
-        <h1>Stack map</h1>
-        <p className="muted">No figures yet. Refresh from Xero on the Summary tab.</p>
-      </>
+      <div className="w view">
+        <div className="sheet">
+          {head}
+          <p className="empty">No figures yet. Refresh from Xero on the Summary.</p>
+        </div>
+      </div>
     );
   }
-
   const active = m.functions.filter((f) => f.status !== "quiet");
-  // Gaps and part-manual first so they sit nearest the top, then split between the two sides of Xero.
   const order: FunctionStatus[] = ["gap", "part_manual", "checking", "connected"];
   active.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || b.atStake - a.atStake);
   const quiet = m.functions.filter((f) => f.status === "quiet");
-  const rows = Math.max(1, Math.ceil(active.length / 2));
+  const left = active.filter((_, i) => i % 2 === 0);
+  const right = active.filter((_, i) => i % 2 === 1);
 
   return (
-    <>
-      <h1>Stack map</h1>
-      <p className="meta">Xero in the middle, each finance job around it, from your latest figures and the apps we found in your bills.</p>
-
-      <ul className="legend" aria-label="Key">
-        <li><span className="key k-connected" /> Connected</li>
-        <li><span className="key k-part_manual" /> Part by hand</li>
-        <li><span className="key k-gap" /> Gap: worth a look</li>
-        <li><span className="key k-checking" /> Being checked</li>
-      </ul>
-
-      <div className="hub" style={{ "--rows": rows } as CSSProperties}>
-        <div className="hub-core">
-          <span className="core-name">Xero</span>
-          <span className="small">Your ledger</span>
-          <span className="small muted">Read-only: we never change it</span>
+    <div className="w view">
+      <div className="sheet">
+        {head}
+        <div className="legend" aria-label="Key">
+          <span><i /> Connected</span>
+          <span><i className="part" /> Part by hand</span>
+          <span><i className="gap" /> Gap: worth a look</span>
+          <span><i className="chk" /> Being checked</span>
         </div>
-        {active.map((f, i) => (
-          <FnCard key={f.key} org={org} f={f} side={i % 2 ? "r" : "l"} row={Math.floor(i / 2) + 1} />
-        ))}
-      </div>
+        <div className="smap">
+          <div className="col l">{left.map((f) => <JobCard key={f.key} org={org} f={f} />)}</div>
+          <div className="xnode">
+            <b>Xero</b>
+            <span>Your ledger</span>
+            <em>Read-only: we never change it</em>
+          </div>
+          <div className="col rt">{right.map((f) => <JobCard key={f.key} org={org} f={f} />)}</div>
+        </div>
+        {quiet.length ? <p className="note2">Not showing up in your figures: {quiet.map((f) => f.label).join(", ")}.</p> : null}
 
-      {quiet.length ? (
-        <p className="small muted">
-          Not showing up in your figures: {quiet.map((f) => f.label).join(", ")}.
-        </p>
-      ) : null}
-
-      <h2>Fixes, in order</h2>
-      {m.fixes.length ? (
-        <ol className="fixes">
-          {m.fixes.map((x) => (
-            <li key={x.fn}>
-              <span className="fix-n num">{x.n}</span>
-              <div>
-                <b>{x.title}</b>
-                {x.atStake ? <span className="num small"> · {gbp(x.atStake)}</span> : null}
-                <span className="block small">{x.why}</span>
-                {x.lineKeys.length ? (
-                  <span className="block small">
-                    Evidence:{" "}
-                    {x.lineKeys.slice(0, 4).map((k, i) => (
-                      <span key={k}>
-                        {i ? ", " : ""}
-                        <Link href={lineHref(org, k)}>{m.functions.find((f) => f.key === x.fn)?.lines.find((l) => l.key === k)?.name ?? k}</Link>
-                      </span>
-                    ))}
-                  </span>
-                ) : null}
+        <h2 className="kick" style={{ marginTop: 48 }}>Fixes, in order</h2>
+        {m.fixes.length ? (
+          <div>
+            {m.fixes.map((x) => (
+              <div className="fxr" key={x.fn}>
+                <span className="no">{x.n}</span>
+                <div>
+                  <b>{x.title}</b>
+                  <small>{x.why}</small>
+                  {x.lineKeys.length ? (
+                    <small>
+                      Evidence:{" "}
+                      {x.lineKeys.slice(0, 4).map((k, i) => (
+                        <span key={k}>
+                          {i ? ", " : ""}
+                          <Link href={lineHref(org, k)}>{m.functions.find((f) => f.key === x.fn)?.lines.find((l) => l.key === k)?.name ?? k}</Link>
+                        </span>
+                      ))}
+                    </small>
+                  ) : null}
+                </div>
+                <div className="v">{x.atStake ? <b>{gbp(x.atStake)}</b> : null}</div>
               </div>
-            </li>
-          ))}
-        </ol>
-      ) : (
-        <p className="muted">Nothing to add or change on your latest figures.</p>
-      )}
-      <p className="muted small">
-        Apps you already pay for come first: getting them working properly usually beats adding another. Links to Xero come from our
-        catalogue, which a person hasn&apos;t checked yet.
-      </p>
-    </>
+            ))}
+          </div>
+        ) : (
+          <p className="mut">Nothing to add or change on your latest figures.</p>
+        )}
+        <p className="note2">
+          Apps you already pay for come first: getting them working properly usually beats adding another. Links to Xero come from our catalogue,
+          which a person hasn&apos;t checked yet.
+        </p>
+      </div>
+      <AppPanelSlot org={org} appId={app} closeHref={`/app/${org}/map`} />
+    </div>
   );
 }

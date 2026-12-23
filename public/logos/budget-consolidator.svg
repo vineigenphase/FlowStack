@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2000 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.866148,0,0,0.86367,21.97,29.3416)">
+        <path d="M264.5,5.2C279.4,-1.7 296.6,-1.7 311.5,5.2L530.1,106.2C538.6,110.1 544,118.6 544,128C544,137.4 538.6,145.9 530.1,149.8L311.5,250.8C296.6,257.7 279.4,257.7 264.5,250.8L45.9,149.8C37.4,145.8 32,137.3 32,128C32,118.7 37.4,110.1 45.9,106.2L264.5,5.2ZM476.9,209.6L530.1,234.2C538.6,238.1 544,246.6 544,256C544,265.4 538.6,273.9 530.1,277.8L311.5,378.8C296.6,385.7 279.4,385.7 264.5,378.8L45.9,277.8C37.4,273.8 32,265.3 32,256C32,246.7 37.4,238.1 45.9,234.2L99.1,209.6L251.1,279.8C274.5,290.6 301.5,290.6 324.9,279.8L476.9,209.6ZM324.9,407.8L476.9,337.6L530.1,362.2C538.6,366.1 544,374.6 544,384C544,393.4 538.6,401.9 530.1,405.8L311.5,506.8C296.6,513.7 279.4,513.7 264.5,506.8L45.9,405.8C37.4,401.8 32,393.3 32,384C32,374.7 37.4,366.1 45.9,362.2L99.1,337.6L251.1,407.8C274.5,418.6 301.5,418.6 324.9,407.8Z" style="fill:white;fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,221.334,12.4965)">
+        <g transform="matrix(1.42879,0,0,1.42879,366.188,194.294)">
+            <text x="0px" y="0px" style="font-family:'HelveticaNeue-Bold', 'Helvetica Neue';font-weight:700;font-size:150px;fill:white;">Budget</text>
+        </g>
+        <g transform="matrix(1.42879,0,0,1.42879,358.774,427.492)">
+            <text x="0px" y="0px" style="font-family:'HelveticaNeue-Bold', 'Helvetica Neue';font-weight:700;font-size:150px;fill:white;">Consolidator</text>
+        </g>
+    </g>
+</svg>

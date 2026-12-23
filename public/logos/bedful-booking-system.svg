@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 375 135" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:1.41421;">
+    <g id="Layer-1" serif:id="Layer 1">
+        <g>
+            <text x="112.637px" y="95px" style="font-family:'Raleway-Light', 'Raleway', sans-serif;font-weight:300;font-size:84.205px;fill:white;">b</text>
+            <text x="160.77px" y="95px" style="font-family:'Raleway-Light', 'Raleway', sans-serif;font-weight:300;font-size:84.205px;fill:white;">e</text>
+            <text x="207.361px" y="95px" style="font-family:'Raleway-Light', 'Raleway', sans-serif;font-weight:300;font-size:84.205px;fill:white;">d</text>
+            <text x="255.747px" y="95px" style="font-family:'Raleway-Light', 'Raleway', sans-serif;font-weight:300;font-size:84.205px;fill:white;">f</text>
+            <text x="282.524px" y="95px" style="font-family:'Raleway-Light', 'Raleway', sans-serif;font-weight:300;font-size:84.205px;fill:white;">u</text>
+            <text x="328.552px" y="95px" style="font-family:'Raleway-Light', 'Raleway', sans-serif;font-weight:300;font-size:84.205px;fill:white;">l</text>
+        </g>
+        <g transform="matrix(1,0,0,1,50.7051,34.2723)">
+            <path d="M0,54.728L32.049,54.728L42.066,22.219L15.993,1.608L-10.03,21.624L0,54.728ZM36.479,60.728L-4.451,60.728L-16.974,19.395L16.044,-6L49.01,20.06L36.479,60.728Z" style="fill:white;fill-rule:nonzero;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,55.5049,45.3743)">
+            <path d="M0,35.626L-6.933,13.554L11.219,0L29.369,13.737L22.437,35.626L0,35.626Z" style="fill:white;fill-rule:nonzero;"/>
+        </g>
+    </g>
+</svg>

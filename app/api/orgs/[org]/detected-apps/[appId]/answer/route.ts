@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { body, handle, HttpError, type Params } from "@/lib/api";
 import { requireOrgMember } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { answerAppStatus, type StatusInput } from "@/lib/detect/status";
 import { detectedAppsView } from "@/lib/api/contract";
 import { enqueue } from "@/lib/queue/enqueue";
@@ -22,6 +23,7 @@ const Answer = z.object({
 export const POST = handle(async (req: Request, { params }: Params<{ org: string; appId: string }>) => {
   const { org, appId } = await params;
   const u = await requireOrgMember(org);
+  await requireTrialOpen(org);
   const b = await body(req, Answer);
   let input: StatusInput;
   if (b.answer === "still_using") input = { answer: "still_use" };

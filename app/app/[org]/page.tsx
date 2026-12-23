@@ -5,11 +5,18 @@ import { RefreshButton } from "@/components/refresh-button";
 import { AppQuestions } from "@/components/app-questions";
 import { appQuestions } from "@/lib/detect/status";
 import { apps as catalogApps } from "@/lib/catalog/load";
-import { gbp, gbpValue, KIND_LABEL, lineHref, pct, when } from "@/lib/ui/format";
+import { gbp, gbpValue, hoursMonth, lineHref, pct, when } from "@/lib/ui/format";
+import { ParticleField } from "@/components/ui/particle-field";
+import { AppLogo } from "@/components/ui/atoms";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
-/** Where the Xero callback lands: the diagnosis summary and the lines worth a look. */
+/**
+ * App UI (brief 23 Dec 2026): the Summary. Hero over the particle field with a live card of the top lines, the lines
+ * worth a look, what it's worth, the year to date, the apps found in your bills, and the way into the statements.
+ * Every £ here is served by the value engine; no constants reach the page.
+ */
 export default async function OrgPage({ params }: { params: Promise<{ org: string }> }) {
   const { org } = await params;
   try {
@@ -17,166 +24,248 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
   } catch {
     return null; // the layout shows sign-in / not found
   }
+  await redirectIfTrialEnded(org);
   const s = await summaryView(org);
   if (!s) return null;
   const run = s.lastRun;
   const top = s.ready ? await flaggedLines(org) : [];
   const k = s.ready ? await kpiView(org) : null;
   const questions = s.ready ? await appQuestions(org) : [];
+  const trial = s.plan === "trial";
+  const t = trial ? s.totalsTrial : s.totals;
+  const words = ["Your", "books,", "read", "line", "by", "line."];
 
   return (
     <>
-      <RefreshButton org={org} busy={run?.status === "running"} />
-      {run?.finishedAt ? (
-        <p className="meta">
-          Last refreshed {when(run.finishedAt)}
-          {run.status !== "ok" ? <> · finished with status <b>{run.status}</b></> : null}
-        </p>
-      ) : null}
-
-      {!s.ready ? (
-        <p>First refresh {run ? <>is <b>{run.status}</b></> : "hasn't started"}. Reload in a few seconds.</p>
-      ) : (
-        <>
-          <section className="stats" aria-label="Summary">
-            <div className="stat">
-              <span className="stat-label">At stake</span>
-              <span className="stat-num mark">{gbp(s.atStake?.value ?? 0)}</span>
-              <span className="stat-sub">on lines worth a look</span>
+      <ParticleField />
+      <section className="hz" aria-label="Summary">
+        <div className="w hero2">
+          <div>
+            <span className="eb">
+              <i aria-hidden="true" />
+              {run?.finishedAt ? <>Read from Xero {when(run.finishedAt)}</> : <>Reading your Xero</>}
+              {s.sample ? " · sample data" : ""}
+            </span>
+            <h1 className="ht">
+              {words.map((w, i) => (
+                <span key={i} style={{ "--i": i } as React.CSSProperties}>
+                  {w}&nbsp;
+                </span>
+              ))}
+            </h1>
+            <p className="hp">
+              {s.ready ? (
+                <>
+                  {s.lines?.flagged ?? 0} of your {s.lines?.total ?? 0} lines are worth a look
+                  {t && t.net > 0 ? <>, worth about {gbpValue(t.net)} a year after the apps&apos; costs</> : null}. {s.lines?.covered ?? 0} are covered by apps you already pay for.
+                </>
+              ) : (
+                <>First refresh {run ? <>is {run.status}</> : "hasn't started"}. This page fills in as soon as it finishes.</>
+              )}
+            </p>
+            <div className="ctas">
+              <Link className="btn x" href={`/app/${org}/statements/${trial ? "kpi" : "pl"}`}>
+                Open the statements
+              </Link>
+              <RefreshButton org={org} busy={run?.status === "running"} />
             </div>
-            <div className="stat">
-              <span className="stat-label">Lines to look at</span>
-              <span className="stat-num">{s.lines?.flagged ?? 0}</span>
-              <span className="stat-sub">of {s.lines?.total ?? 0} lines</span>
+            <div className="tr3">
+              <span>Read-only Xero access</span>
+              <span>Nobody pays to rank</span>
+              <span>Ledger-verified reviews</span>
             </div>
-            <div className="stat">
-              <span className="stat-label">Covered</span>
-              <span className="stat-num">{s.lines?.covered ?? 0}</span>
-              <span className="stat-sub">by apps you already use</span>
-            </div>
-            <div className="stat">
-              <span className="stat-label">Being checked</span>
-              <span className="stat-num">{s.lines?.queued ?? 0}</span>
-              <span className="stat-sub">by our team</span>
-            </div>
-          </section>
-
-          {(() => {
-            // Value engine §2/§5: what the top pick on each line could save, after the apps' costs.
-            const t = s.plan === "trial" ? s.totalsTrial : s.totals;
-            if (!t || !t.lines) return null;
-            return (
-              <section className="kpis" aria-label="What it could save">
-                <h2>What it&apos;s worth</h2>
-                <dl className="totals">
-                  <div>
-                    <dt>Lines worth a look</dt>
-                    <dd className="num">{t.lines}</dd>
+          </div>
+          {top.length ? (
+            <div className="hcw" aria-hidden="true">
+              <div className="hc">
+                <div className="hc-h">
+                  <span className="lv">
+                    <i />
+                    Live
+                  </span>
+                  <b>Lines worth a look</b>
+                  <span className="mut">{s.sample ? "sample" : "from your Xero"}</span>
+                </div>
+                {top.slice(0, 4).map((l, i) => (
+                  <div className="hr" key={l.key} style={{ "--i": i } as React.CSSProperties}>
+                    <span className="hl1">
+                      <span className="fig">{gbp(l.value)}</span>
+                      <b>{l.name}</b>
+                      <span className="hm">{pct(l.materiality)} of {l.statement === "bs" ? "assets" : "revenue"}</span>
+                    </span>
+                    <span className="cn">
+                      <i />
+                    </span>
+                    <span className="hl2">
+                      {l.topApp ? <AppLogo name={l.topApp.name} id={l.topApp.id} size="s" /> : null}
+                      <span>
+                        <b>{l.topApp?.name ?? "Being checked"}</b>
+                        <small>{l.netValueYear ? <em>{gbpValue(l.netValueYear)}/yr</em> : l.topApp ? `${l.topApp.match}% match` : ""}</small>
+                      </span>
+                    </span>
                   </div>
-                  <div>
-                    <dt>Done by hand today</dt>
-                    <dd className="num">{t.manual} h/mo</dd>
+                ))}
+                {t && t.net > 0 ? (
+                  <div className="hf">
+                    <div>
+                      <span className="mut">Worth a year, after the apps&apos; costs</span>
+                      <span className="cnt">{gbpValue(t.net)}</span>
+                      <small>{t.hours} h a month back</small>
+                    </div>
                   </div>
-                  <div>
-                    <dt>Time the apps could save</dt>
-                    <dd className="num">{t.hours} h/mo</dd>
-                  </div>
-                  <div>
-                    <dt>Worth</dt>
-                    <dd className="num">{gbpValue(t.net)} a year</dd>
-                  </div>
-                </dl>
-                <p className="muted small">
-                  After the app&apos;s cost. About {t.fte.toFixed(2)} of a full-time finance role. Estimates are conservative and based on typical UK finance salaries.
-                </p>
-                {s.plan !== "trial" && s.avoidedHireValue ? (
-                  <p className="small">
-                    You said you&apos;re planning to hire in finance: this could stand in for that hire, worth about {gbpValue(s.avoidedHireValue)} a year.
-                  </p>
                 ) : null}
-                {s.plan === "trial" && s.netMoreYear ? (
-                  <p>
-                    Your free trial shows the KPIs. The full statements show about {gbpValue(s.netMoreYear)} a year more than the KPIs show.{" "}
+              </div>
+              <span className="fb fb1">
+                <i />
+                {s.lines?.flagged ?? 0} lines to look at
+              </span>
+              {s.appsInUse?.length ? <span className="fb fb2">✓ {s.appsInUse.length} apps found in your bills</span> : null}
+            </div>
+          ) : null}
+        </div>
+        <span className="cue" aria-hidden="true">
+          <span />
+        </span>
+      </section>
+
+      {s.ready ? (
+        <>
+          <div className="w">
+            <section className="glass ann" aria-labelledby="lwal">
+              <div className="cap">
+                <h2 id="lwal" className="kick">
+                  Lines worth a look
+                </h2>
+                <span>Biggest first · open one to see why and the apps that fit</span>
+              </div>
+              {top.length === 0 ? (
+                <p className="mut">Nothing stands out on your latest figures.</p>
+              ) : (
+                top.map((l, i) => (
+                  <Link key={l.key} className="ar" href={lineHref(org, l.key)} style={{ "--i": i } as React.CSSProperties}>
+                    <span className="c fig">{{ pl: "P&L", bs: "BS", cf: "CF", trend: "KPI" }[l.statement]}</span>
+                    <span className="nm">{l.name}</span>
+                    <span className="fig r">{gbp(l.value)}</span>
+                    <span className="ldr" aria-hidden="true" />
+                    <span className="note">
+                      {l.topApp ? (
+                        <>
+                          <AppLogo name={l.topApp.name} id={l.topApp.id} size="s" />
+                          <b>{l.topApp.name}</b>
+                          <span className="fig">
+                            {l.savesMonth ? <>{hoursMonth(l.savesMonth)} · </> : null}
+                            {l.netValueYear ? <b>{gbpValue(l.netValueYear)}/yr</b> : `${l.topApp.match}% match`}
+                          </span>
+                        </>
+                      ) : (
+                        <span className="mut">{l.cause ?? "Worth a look"}</span>
+                      )}
+                    </span>
+                  </Link>
+                ))
+              )}
+            </section>
+          </div>
+
+          {t && t.lines && t.net > 0 ? (
+            <section className="worthb" aria-labelledby="worth">
+              <div className="w">
+                <h2 id="worth" className="kick">
+                  What it&apos;s worth
+                </h2>
+                <p className="big">
+                  The top app on each line could give back <b>{t.hours} hours a month</b> of work done by hand today.
+                </p>
+                <div className="worth">
+                  <div>
+                    <b className="fig">{gbpValue(t.net)}</b>
+                    <span>a year, after the apps&apos; costs</span>
+                  </div>
+                  <div>
+                    <b className="fig">{t.manual}h</b>
+                    <span>a month done by hand today</span>
+                  </div>
+                  <div>
+                    <b className="fig">{t.fte.toFixed(2)}</b>
+                    <span>of a full-time finance role</span>
+                  </div>
+                </div>
+                <p className="wfn">Estimates are conservative and based on typical UK finance salaries.</p>
+                {!trial && s.avoidedHireValue ? (
+                  <p className="wfn">You said you&apos;re planning to hire in finance: this could stand in for that hire, worth about {gbpValue(s.avoidedHireValue)} a year.</p>
+                ) : null}
+                {trial && s.netMoreYear ? (
+                  <p className="wfn">
+                    Your free trial shows the KPIs. The full statements show about {gbpValue(s.netMoreYear)} a year more.{" "}
                     <Link href={`/app/${org}/billing`}>See plans</Link>
                   </p>
                 ) : null}
-              </section>
-            );
-          })()}
-
-          {k ? (
-            <section className="kpis" aria-label="Headline ratios">
-              <h2>Year to date</h2>
-              <dl className="totals">
-                <div>
-                  <dt>Gross margin</dt>
-                  <dd className="num">{k.grossMargin === null ? "n/a" : pct(k.grossMargin)}</dd>
-                </div>
-                <div>
-                  <dt>Staff costs</dt>
-                  <dd className="num">{k.labourShare === null ? "n/a" : pct(k.labourShare)}</dd>
-                </div>
-                <div>
-                  <dt>Net profit</dt>
-                  <dd className="num">{k.netShare === null ? "n/a" : pct(k.netShare)}</dd>
-                </div>
-              </dl>
-              <p className="muted small">
-                Shares of revenue ({gbp(k.revenue)}). Staff costs are wages, employer&apos;s NI, pensions and other staff costs; contractors aren&apos;t
-                included. &quot;n/a&quot; means those accounts aren&apos;t in your figures.
-              </p>
+              </div>
             </section>
           ) : null}
 
-          <AppQuestions org={org} questions={questions} apps={catalogApps().map((a) => ({ id: a.id, name: a.name })).sort((x, y) => x.name.localeCompare(y.name))} />
+          {k ? (
+            <section className="sx" aria-labelledby="ytd">
+              <div className="w">
+                <h2 id="ytd" className="kick">
+                  Year to date
+                </h2>
+                <div className="nums">
+                  <div>
+                    <b className="fig">{gbpValue(k.revenue)}</b>
+                    <span>Revenue</span>
+                  </div>
+                  <div>
+                    <b className="fig">{k.grossMargin === null ? "n/a" : pct(k.grossMargin)}</b>
+                    <span>Gross margin</span>
+                  </div>
+                  <div>
+                    <b className="fig">{k.labourShare === null ? "n/a" : pct(k.labourShare)}</b>
+                    <span>Staff costs, of revenue</span>
+                  </div>
+                  <div>
+                    <b className="fig">{k.netShare === null ? "n/a" : pct(k.netShare)}</b>
+                    <span>Net profit, of revenue</span>
+                  </div>
+                </div>
+                <p className="note2">Staff costs are wages, employer&apos;s NI, pensions and other staff costs; contractors aren&apos;t included. &quot;n/a&quot; means those accounts aren&apos;t in your figures.</p>
+              </div>
+            </section>
+          ) : null}
 
-          <h2>Lines worth a look</h2>
-          {top.length === 0 ? (
-            <p className="muted">Nothing stands out on your latest figures.</p>
-          ) : (
-            <ul className="cards">
-              {top.map((l) => (
-                <li key={l.key} className="card">
-                  <Link href={lineHref(org, l.key)} className="card-link">
-                    <span className="card-head">
-                      <b>{l.name}</b>
-                      <span className="num">{gbp(l.value)}</span>
+          <section className="sx" aria-labelledby="found">
+            <div className="w">
+              <h2 id="found" className="kick">
+                Apps we found in your bills
+              </h2>
+              <div className="found">
+                {(s.appsInUse ?? []).map((a) => (
+                  <Link key={a.id} className="fnd" href={`/app/${org}/apps?app=${encodeURIComponent(a.id)}`}>
+                    <AppLogo name={a.name} id={a.id} />
+                    <span>
+                      <b>{a.name}</b>
+                      <small>
+                        {gbp(a.spend12m)} in 12 months · seen in {a.monthsSeen} months
+                      </small>
                     </span>
-                    <span className="muted small">
-                      {KIND_LABEL[l.statement]} · {pct(l.materiality)} of {l.statement === "bs" ? "total assets" : "revenue"}
-                    </span>
-                    {l.cause ? <span className="small">{l.cause}</span> : null}
-                    {l.topApp ? (
-                      <span className="small">
-                        Best match: <b>{l.topApp.name}</b> ({l.topApp.match}% match)
-                      </span>
-                    ) : null}
                   </Link>
-                </li>
-              ))}
-            </ul>
-          )}
+                ))}
+                {!s.appsInUse?.length ? <p className="fnd ghost">None detected from your supplier bills yet.</p> : null}
+              </div>
+              <AppQuestions org={org} questions={questions} apps={catalogApps().map((a) => ({ id: a.id, name: a.name })).sort((x, y) => x.name.localeCompare(y.name))} />
+            </div>
+          </section>
 
-          <h2>Apps we found in your ledger</h2>
-          {s.appsInUse?.length ? (
-            <ul className="plain">
-              {s.appsInUse.map((a) => (
-                <li key={a.id}>
-                  <b>{a.name}</b>{" "}
-                  <span className="muted small">
-                    · {gbp(a.spend12m)} in the last 12 months · seen in {a.monthsSeen} months
-                  </span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="muted">None detected from your supplier bills yet.</p>
-          )}
-          <p className="muted small">
-            App details are draft catalogue entries that a person hasn&apos;t checked yet. Any price shown comes from the vendor&apos;s own site, with the page it came from. <Link href="/apps">All apps</Link>
-          </p>
+          <section className="endb" aria-label="Next step">
+            <div className="w end2">
+              <h2>Every line, and what fits it.</h2>
+              <Link className="btn x" href={`/app/${org}/statements/${trial ? "kpi" : "pl"}`}>
+                Open the statements →
+              </Link>
+            </div>
+          </section>
         </>
-      )}
+      ) : null}
     </>
   );
 }

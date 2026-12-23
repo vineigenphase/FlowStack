@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { body, handle, HttpError, type Params } from "@/lib/api";
 import { requireOrgMember } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { removeInstall, setRenewal } from "@/lib/checkins";
 
 export const dynamic = "force-dynamic";
@@ -15,6 +16,7 @@ export const PATCH = handle(async (req: Request, { params }: Params<{ org: strin
   const { org, id } = await params;
   checkId(id);
   await requireOrgMember(org);
+  await requireTrialOpen(org);
   const b = await body(req, Patch);
   return setRenewal(org, id, b.renewalOn);
 });
@@ -24,5 +26,6 @@ export const DELETE = handle(async (_req: Request, { params }: Params<{ org: str
   const { org, id } = await params;
   checkId(id);
   await requireOrgMember(org);
+  await requireTrialOpen(org);
   return removeInstall(org, id);
 });

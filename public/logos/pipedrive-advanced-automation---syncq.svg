@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="356" viewBox="0 0 1800 356" role="img" aria-label="SyncQ logo (white)">
+  <title>SyncQ Logo - White (Vector)</title>
+  <desc>Vector-only white SyncQ logo with two overlapping circles emblem.</desc>
+  <g fill="#FFFFFF">
+    <!-- Left emblem: two overlapping circles -->
+    <rect x="0" y="0" width="520" height="356" fill="none"/>
+    <circle cx="200" cy="178" r="100"/>
+    <circle cx="320" cy="178" r="100"/>
+    <!-- Wordmark -->
+    <text x="600" y="260"
+          font-family="Montserrat, Poppins, Helvetica, Arial, sans-serif"
+          font-weight="700"
+          font-size="220"
+          letter-spacing="14"
+          fill="#FFFFFF">SYNCQ</text>
+  </g>
+</svg>

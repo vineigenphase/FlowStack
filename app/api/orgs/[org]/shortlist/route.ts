@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { body, handle, type Params } from "@/lib/api";
 import { guestOn, requireOrgMember, requireOrgReader } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { addToShortlist, removeFromShortlist, shortlistOf, shortlistItems } from "@/lib/api/contract";
 import { guestShortlist, guestShortlistAdd, guestShortlistRemove } from "@/lib/demo";
 
@@ -12,6 +13,7 @@ const Item = z.object({ appId: z.string().min(1).max(80), lineKey: z.string().ma
 export const GET = handle(async (_req: Request, { params }: Params<{ org: string }>) => {
   const { org } = await params;
   await requireOrgReader(org);
+  await requireTrialOpen(org);
   const g = await guestOn(org);
   return g ? shortlistItems(org, await guestShortlist(g)) : shortlistOf(org);
 });
@@ -22,6 +24,7 @@ export const POST = handle(async (req: Request, { params }: Params<{ org: string
   const g = await guestOn(org);
   if (g) return shortlistItems(org, await guestShortlistAdd(g, org, b.appId, b.lineKey));
   const u = await requireOrgMember(org);
+  await requireTrialOpen(org);
   return addToShortlist(org, u.userId, b.appId, b.lineKey);
 });
 
@@ -32,5 +35,6 @@ export const DELETE = handle(async (req: Request, { params }: Params<{ org: stri
   const g = await guestOn(org);
   if (g) return shortlistItems(org, await guestShortlistRemove(g, b.appId));
   await requireOrgMember(org);
+  await requireTrialOpen(org);
   return removeFromShortlist(org, b.appId, b.lineKey);
 });

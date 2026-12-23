@@ -4,6 +4,9 @@ import { MIN_MONTHS, myReviews, PRICE_BANDS, reviewable, ROLES, SCORE_LABELS } f
 import { FollowupForm, ReviewForm } from "@/components/review-form";
 import { PostButton } from "@/components/post-button";
 
+import { PageSheet } from "@/components/ui/page-sheet";
+
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 const STATUS: Record<string, string> = { pending: "Waiting for a check", published: "Public", rejected: "Not published", withdrawn: "Withdrawn" };
@@ -15,11 +18,11 @@ export default async function ReviewsPage({ params }: { params: Promise<{ org: s
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const [can, mine] = await Promise.all([reviewable(org), myReviews(org)]);
 
   return (
-    <>
-      <h1>Reviews</h1>
+    <PageSheet title="Reviews">
       <p className="meta">
         You can review an app once its bills have been in your Xero for {MIN_MONTHS} months or more, so every review comes from a business that
         really pays for it. Reviews show your role and how long you&apos;ve paid, never your business name. A person checks each one before it
@@ -83,6 +86,6 @@ export default async function ReviewsPage({ params }: { params: Promise<{ org: s
           <p className="muted">No app has been in your bills for {MIN_MONTHS} months yet.</p>
         )}
       </section>
-    </>
+    </PageSheet>
   );
 }
