@@ -254,9 +254,9 @@ export default async function StatementPage({ params, searchParams }: { params: 
                 </Link>
               ))
             ) : (
-              <p className="fn">No apps to suggest on this statement.</p>
+              <p className="rfn">No apps to suggest on this statement.</p>
             )}
-            <p className="fn">Estimates are conservative and based on typical UK finance salaries. Nobody can pay to rank higher.</p>
+            <p className="rfn">Estimates are conservative and based on typical UK finance salaries. Nobody can pay to rank higher.</p>
           </aside>
         </div>
       </div>

@@ -103,7 +103,7 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
                     </span>
                   </div>
                 ))}
-                {t ? (
+                {t && t.net > 0 ? (
                   <div className="hf">
                     <div>
                       <span className="mut">Worth a year, after the apps&apos; costs</span>
@@ -165,7 +165,7 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
             </section>
           </div>
 
-          {t && t.lines ? (
+          {t && t.lines && t.net > 0 ? (
             <section className="worthb" aria-labelledby="worth">
               <div className="w">
                 <h2 id="worth" className="kick">

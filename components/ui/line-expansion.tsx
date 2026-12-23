@@ -16,6 +16,7 @@ import { orgQuotes, situationFor } from "@/lib/quotes";
 import { apps as catalogApps } from "@/lib/catalog/load";
 import { gbp, gbpValue, hoursMonth, pct } from "@/lib/ui/format";
 import { AppLogo } from "@/components/ui/atoms";
+import { PanelShell } from "@/components/ui/panel-shell";
 
 type Evidence = {
   base_label?: string;
@@ -151,11 +152,27 @@ export async function LineExpansion(props: { org: string; lineKey: string; here:
       ) : null}
 
       {props.quote && quoteApps.length && !guestId && situation ? (
-        <div className="wa">
-          <h3>Ask up to 3 vendors for a quote</h3>
-          <p>We send your situation (size, sites, apps you keep). Never your ledger.</p>
-          <QuoteForm org={org} lineKey={l.key} apps={quoteApps} situation={situation} />
-        </div>
+        <PanelShell label="Ask up to 3 vendors for a quote" closeHref={q({})}>
+          <div className="pn-h">
+            <div className="pn-t">
+              <h2>Ask up to 3 vendors for a quote</h2>
+              <div className="pn-tags">
+                <span className="mut">For {l.name}</span>
+              </div>
+            </div>
+            <Link className="pn-x" href={q({})} scroll={false} aria-label="Close">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" />
+              </svg>
+            </Link>
+          </div>
+          <div className="pn-b">
+            <section>
+              <p>We send your situation (size, sites, apps you keep), never your ledger. Replies land here, side by side.</p>
+              <QuoteForm org={org} lineKey={l.key} apps={quoteApps} situation={situation} />
+            </section>
+          </div>
+        </PanelShell>
       ) : null}
       {quotes.length ? (
         <div className="wa">
