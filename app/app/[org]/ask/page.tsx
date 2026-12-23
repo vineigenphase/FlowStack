@@ -4,6 +4,8 @@ import { getSettings } from "@/lib/orgs/settings";
 import { env } from "@/lib/env";
 import { AskBox } from "@/components/ask-box";
 
+import { PageSheet } from "@/components/ui/page-sheet";
+
 export const dynamic = "force-dynamic";
 
 export default async function AskPage({ params }: { params: Promise<{ org: string }> }) {
@@ -24,8 +26,7 @@ export default async function AskPage({ params }: { params: Promise<{ org: strin
   const s = await getSettings(org);
   const written = env().LLM_ENABLED && Boolean(env().ANTHROPIC_API_KEY);
   return (
-    <>
-      <h1>Ask</h1>
+    <PageSheet title="Ask">
       <p className="meta">
         Ask about apps for your business, e.g. &quot;inventory app for a restaurant group&quot; or &quot;does anything do tronc with Deputy?&quot;.
         Answers come from your own figures and the apps you already use, not a generic list. Nobody can pay to appear.
@@ -36,6 +37,6 @@ export default async function AskPage({ params }: { params: Promise<{ org: strin
           For a written answer as well as the list, turn on &quot;Written answers in Ask&quot; in <Link href={`/app/${org}/settings`}>Settings</Link>.
         </p>
       ) : null}
-    </>
+    </PageSheet>
   );
 }

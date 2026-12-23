@@ -12,6 +12,8 @@ import { orgs } from "@/db/schema";
 import { adminDb } from "@/lib/db/client";
 import { eq } from "drizzle-orm";
 
+import { PageSheet } from "@/components/ui/page-sheet";
+
 export const dynamic = "force-dynamic";
 
 export default async function SettingsPage({ params, searchParams }: { params: Promise<{ org: string }>; searchParams: Promise<{ delete?: string }> }) {
@@ -40,24 +42,34 @@ export default async function SettingsPage({ params, searchParams }: { params: P
   const orgName = o?.name ?? "this business";
   const tester = (await subscriptionOf(org)).status === "design_partner";
   return (
-    <>
-      <h1>Settings</h1>
+    <PageSheet title="Settings">
       <p className="meta">Your industry and markets decide which apps we suggest.</p>
-      <SettingsForm org={org} industries={[...INDUSTRIES]} initial={s} peerPrices={peerPricesEnabled()} />
-      <h2>Appearance</h2>
-      <ThemeToggle />
-
-      <ActiveSessions />
-
-      <h2>Billing</h2>
-      {tester ? <p>You&apos;re a design partner: free, with full access, until launch. Thank you.</p> : null}
-      <p>
-        <Link href={`/app/${org}/billing`}>Plans and billing</Link>
-      </p>
-
-      <XeroConnection org={org} orgName={orgName} canDisconnect={canDisconnect} />
-
-      <YourData org={org} canExport={via === "org"} mismatch={mismatch} />
-    </>
+      <div className="sets">
+        <section>
+          <h2>Your business</h2>
+          <SettingsForm org={org} industries={[...INDUSTRIES]} initial={s} peerPrices={peerPricesEnabled()} />
+        </section>
+        <section>
+          <h2>Appearance</h2>
+          <ThemeToggle />
+        </section>
+        <section>
+          <ActiveSessions />
+        </section>
+        <section>
+          <h2>Plan and billing</h2>
+          {tester ? <p>You&apos;re a design partner: free, with full access, until launch. Thank you.</p> : null}
+          <p>
+            <Link className="btn" href={`/app/${org}/billing`}>Plans and billing</Link>
+          </p>
+        </section>
+        <section>
+          <XeroConnection org={org} orgName={orgName} canDisconnect={canDisconnect} />
+        </section>
+        <section>
+          <YourData org={org} canExport={via === "org"} mismatch={mismatch} />
+        </section>
+      </div>
+    </PageSheet>
   );
 }

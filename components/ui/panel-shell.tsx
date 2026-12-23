@@ -43,7 +43,7 @@ export function PanelShell({ label, closeHref, children }: { label: string; clos
   return (
     <>
       <Link className="scrim" href={closeHref} scroll={false} aria-label="Close panel" tabIndex={-1} />
-      <div className="panel" role="dialog" aria-modal="true" aria-label={label} ref={ref} tabIndex={-1}>
+      <div className="pnl" role="dialog" aria-modal="true" aria-label={label} ref={ref} tabIndex={-1}>
         {children}
       </div>
     </>

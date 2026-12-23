@@ -16,6 +16,8 @@ export function ParticleField() {
 
   useEffect(() => {
     const cv = flow.current!;
+    const shell = cv.closest(".ui");
+    shell?.classList.add("sum");
     const gl = glow.current!;
     const cx = cv.getContext("2d")!;
     const gx = gl.getContext("2d")!;
@@ -172,6 +174,7 @@ export function ParticleField() {
     document.addEventListener("visibilitychange", run);
     addEventListener("resize", onResize);
     return () => {
+      shell?.classList.remove("sum");
       cancelAnimationFrame(raf);
       removeEventListener("scroll", onScroll);
       removeEventListener("pointermove", onMove);

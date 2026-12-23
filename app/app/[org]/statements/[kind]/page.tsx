@@ -157,7 +157,7 @@ export default async function StatementPage({ params, searchParams }: { params: 
         </p>
         {lede}
         <div className="lay">
-          <div className="tbl" role="region" aria-label="Statement lines" tabIndex={0}>
+          <div className="ldg" role="region" aria-label="Statement lines" tabIndex={0}>
             <div>
               <div className="rg h" aria-hidden="true">
                 <span>Code</span>

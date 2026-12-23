@@ -4,6 +4,8 @@ import { BillingBox } from "@/components/billing-box";
 import { billingStatus } from "@/lib/billing";
 import { plansView, subscriptionOf } from "@/lib/api/contract";
 
+import { PageSheet } from "@/components/ui/page-sheet";
+
 export const dynamic = "force-dynamic";
 
 /**
@@ -31,8 +33,7 @@ export default async function BillingPage({ params, searchParams }: { params: Pr
   const priced = plans.some((p) => p.priceGbp !== null);
   const bill = billingStatus();
   return (
-    <>
-      <h1>Billing</h1>
+    <PageSheet title="Billing">
       {billing === "done" ? <p className="banner" role="status">You&apos;re all set. Thank you.</p> : null}
       {billing === "cancelled" ? <p className="banner" role="status">No charge made.</p> : null}
       {sub.status === "design_partner" ? (
@@ -52,6 +53,6 @@ export default async function BillingPage({ params, searchParams }: { params: Pr
       <p className="muted small">
         <Link href={`/app/${org}/settings`}>Back to settings</Link>
       </p>
-    </>
+    </PageSheet>
   );
 }

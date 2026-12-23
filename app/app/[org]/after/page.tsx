@@ -5,6 +5,9 @@ import { DateForm } from "@/components/date-form";
 import { PostButton } from "@/components/post-button";
 import { day, gbp, lineHref } from "@/lib/ui/format";
 
+import { AppLogo } from "@/components/ui/atoms";
+import { PageSheet } from "@/components/ui/page-sheet";
+
 export const dynamic = "force-dynamic";
 
 const CHECK_LABEL: Record<string, string> = { d7: "Day 7", d30: "Day 30", d90: "Day 90", renewal: "Before renewal" };
@@ -56,8 +59,7 @@ export default async function AfterPage({ params }: { params: Promise<{ org: str
   const rows = await afterInstallView(org);
 
   return (
-    <>
-      <h1>After install</h1>
+    <PageSheet title="After install">
       <p className="meta">
         Apps you&apos;ve started using, checked against your own figures at day 7, 30 and 90, and before renewal. We can see bills and how each
         line looks after a refresh, not inside the app itself, so each check says exactly what it looked at.
@@ -71,11 +73,12 @@ export default async function AfterPage({ params }: { params: Promise<{ org: str
       )}
 
       {rows.map((r) => (
-        <section key={r.id} className="install">
-          <h2>
-            {r.name}
-            {r.source === "detected" ? <span className="tag">seen in your bills</span> : null}
-          </h2>
+        <section key={r.id} className="ai">
+          <div className="hd">
+            <AppLogo name={r.name} />
+            <h2>{r.name}</h2>
+            {r.source === "detected" ? <span className="stt cov">seen in your bills</span> : null}
+          </div>
           <p className="meta">
             Started {day(r.installedOn)}
             {r.lineKey ? (
@@ -86,25 +89,23 @@ export default async function AfterPage({ params }: { params: Promise<{ org: str
             ) : null}
           </p>
           <Bills monthly={r.monthly} installedOn={r.installedOn} />
-          <ol className="checks">
+          <div className="tl5">
             {r.checkins.map((c) => (
-              <li key={c.kind} className={`check s-${c.status}`}>
-                <span className="check-head">
-                  <b>{CHECK_LABEL[c.kind]}</b>
-                  <span className={`badge c-${c.status}`}>{STATUS_LABEL[c.status]}</span>
-                </span>
-                <span className="small">{c.result?.headline ?? CHECK_ASKS[c.kind]}</span>
-                {c.result?.detail ? <span className="muted small block">{c.result.detail}</span> : null}
-                <span className="muted small block">{c.status === "pending" ? `Due ${day(c.dueOn)}` : c.checkedAt ? `Checked ${day(new Date(c.checkedAt).toISOString().slice(0, 10))}` : null}</span>
-              </li>
+              <div key={c.kind} className={c.status === "ok" ? "ok" : c.status === "pending" ? "" : "due"}>
+                <b>{CHECK_LABEL[c.kind]}</b>
+                <span>{STATUS_LABEL[c.status]}</span>
+                <p>{c.result?.headline ?? CHECK_ASKS[c.kind]}</p>
+                {c.result?.detail ? <span>{c.result.detail}</span> : null}
+                <span>{c.status === "pending" ? `Due ${day(c.dueOn)}` : c.checkedAt ? `Checked ${day(new Date(c.checkedAt).toISOString().slice(0, 10))}` : null}</span>
+              </div>
             ))}
-          </ol>
+          </div>
           <div className="install-actions">
             <DateForm url={`/api/orgs/${org}/installs/${r.id}`} field="renewalOn" label="Renewal date" value={r.renewalOn} />
             <PostButton url={`/api/orgs/${org}/installs/${r.id}`} method="DELETE" label="We stopped using it" />
           </div>
         </section>
       ))}
-    </>
+    </PageSheet>
   );
 }
