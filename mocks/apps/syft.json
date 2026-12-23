@@ -115,6 +115,18 @@
  },
  "integrations": [
   {
+   "toAppId": "shopify",
+   "toName": "Shopify",
+   "kind": "native",
+   "usedByOrg": true
+  },
+  {
+   "toAppId": "stripe",
+   "toName": "Stripe",
+   "kind": "native",
+   "usedByOrg": false
+  },
+  {
    "toAppId": "xero",
    "toName": "Xero",
    "kind": "native",

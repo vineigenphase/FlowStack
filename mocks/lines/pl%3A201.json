@@ -7,7 +7,7 @@
   "share": 0.3569,
   "band": "high",
   "state": "covered",
-  "flagId": "740bfc79-dc94-4841-95e1-2ac742720b59",
+  "flagId": "0777ef39-cc5e-4dd0-b824-9cebd5a7383a",
   "topApp": {
    "id": "a2x",
    "name": "A2X",
@@ -17,6 +17,9 @@
    "id": "a2x",
    "name": "A2X"
   },
+  "savesMonth": null,
+  "netValueYear": null,
+  "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
  },
@@ -37,8 +40,8 @@
   "band": "high",
   "ruleId": "sales_capture",
   "ruleVersion": 2,
-  "runId": "5463d6b5-0196-4cdc-b6e6-bf21737af319",
-  "refreshedAt": "2026-11-16T02:40:15.965Z",
+  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
+  "refreshedAt": "2026-12-22T14:52:08.077Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -88,7 +91,9 @@
     "month": "2026-10-31",
     "value": 91428.57
    }
-  ]
+  ],
+  "manualJournals": null,
+  "manualHoursMonth": null
  },
  "cause": "Sales this size usually flow into Xero from an EPOS, ecommerce or invoicing app.",
  "detectedInArea": [
@@ -154,19 +159,19 @@
     },
     "sample": true
    },
-   "match": 43,
-   "components": {
-    "strength": 0,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 42.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 3,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "You already pay for it (£588 over 12 months). Works directly with Shopify, which you keep. Price not published · we're checking",
    "inUse": true,
    "kind": null
@@ -191,19 +196,19 @@
     },
     "sample": true
    },
-   "match": 43,
-   "components": {
-    "strength": 0,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 42.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "You already pay for it (£14,400 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",
    "inUse": true,
    "kind": null
@@ -229,19 +234,19 @@
     },
     "sample": true
    },
-   "match": 43,
-   "components": {
-    "strength": 0,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 42.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "You already pay for it (£1,020 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",
    "inUse": true,
    "kind": null
@@ -266,19 +271,19 @@
     },
     "sample": true
    },
-   "match": 43,
-   "components": {
-    "strength": 0,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 42.5,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 3,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "You already pay for it (£3,588 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",
    "inUse": true,
    "kind": null

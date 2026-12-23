@@ -35,6 +35,7 @@
     "sbom": "tsx scripts/sbom.ts",
     "subprocessors:doc": "tsx scripts/subprocessors-doc.ts",
     "audit:verify": "tsx scripts/audit-verify.ts",
+    "privacy:bundle": "tsx scripts/privacy-bundle.ts",
     "incident:revoke-all": "tsx scripts/incident-revoke-all.ts",
     "incident:rotate": "tsx scripts/incident-rotate.ts"
   },

@@ -15,6 +15,10 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm test
+      # Value engine §0b: the browser bundle must not let anyone rebuild the match model or the value formula.
+      - run: pnpm build
+        env: { NODE_OPTIONS: "--max-old-space-size=4096" }
+      - run: pnpm privacy:bundle
       # Release gate (BACKEND.md §10): fails when the FP rate on the labelled set is above FP_GATE.
       - run: pnpm eval --verbose
         env: { FP_GATE: "0.15" }

@@ -8,7 +8,7 @@ import { isPriority, PRIORITIES, rankByPriority } from "@/lib/rank/priority";
 import { priorityInputs } from "@/lib/rank/priority-data";
 import { orgQuotes, situationFor } from "@/lib/quotes";
 import { QuoteForm } from "@/components/quote-form";
-import { gbp, KIND_LABEL, pct, STATE_LABEL } from "@/lib/ui/format";
+import { FACTOR_LABEL, gbp, gbpValue, hoursMonth, KIND_LABEL, LEVEL_LABEL, matchPct, pct, STATE_LABEL } from "@/lib/ui/format";
 
 import { apps as catalogApps } from "@/lib/catalog/load";
 import { devToolsOn, needsPersonLines } from "@/lib/dev/tools";
@@ -45,6 +45,8 @@ export default async function LinePage({ params, searchParams }: { params: Promi
   const mine = guestId ? (await guestAnswers(guestId)).get(l.flagId) : undefined;
   if (mine?.state) l.state = mine.state as typeof l.state;
   const ev = l.evidence as Evidence;
+  const mj = (l.evidence as { manual_journals?: { count_12m: number; recurring: boolean } }).manual_journals ?? null;
+  const automated = (l.evidence as { automated_by?: { name: string } }).automated_by ?? null;
   // Priority presets re-rank the same shortlist; the default order is the standard match.
   const ranked = priority ? rankByPriority(await priorityInputs(l.recommendations.map((r) => ({ appId: r.app.id, name: r.app.name, match: r.match }))), priority) : null;
   const recs = ranked ? ranked.map((x) => ({ ...l.recommendations.find((r) => r.app.id === x.appId)!, p: x })) : l.recommendations.map((r) => ({ ...r, p: null }));
@@ -149,6 +151,19 @@ export default async function LinePage({ params, searchParams }: { params: Promi
         </p>
       ) : null}
 
+      {mj || l.manualHoursMonth ? (
+        <section className="note">
+          {mj ? (
+            <p>
+              Xero: {mj.count_12m} manual journal{mj.count_12m === 1 ? "" : "s"} posted to this account in the last 12 months
+              {mj.recurring ? ", some of them the same entry every month" : ""}.
+            </p>
+          ) : null}
+          {l.manualHoursMonth ? <p className="small">About {hoursMonth(l.manualHoursMonth)} of work by hand on this line today.</p> : null}
+          {automated ? <p className="small">Already handled by {automated.name}: it posts most of these journals.</p> : null}
+        </section>
+      ) : null}
+
       {l.recommendations.length ? (
         <>
           <h2>Apps that fit</h2>
@@ -161,7 +176,7 @@ export default async function LinePage({ params, searchParams }: { params: Promi
             ))}
           </nav>
           <ol className="cards">
-            {recs.map((r) => (
+            {recs.slice(0, 3).map((r) => (
               <li key={r.app.id} className="card">
                 <span className="card-head">
                   <b>
@@ -169,9 +184,33 @@ export default async function LinePage({ params, searchParams }: { params: Promi
                     {r.inUse ? <span className="tag">you use this</span> : r.kind === "change" ? <span className="tag">change</span> : r.kind === "add" ? <span className="tag">add</span> : null}
                     {r.app.sample ? <span className="tag">draft entry</span> : null}
                   </b>
-                  <span className="num">{r.p ? `${r.p.score}% for ${PRIORITIES[priority!].label.toLowerCase()}` : `${r.match}% match`}</span>
+                  <span className="num">{r.p ? `${r.p.score}% for ${PRIORITIES[priority!].label.toLowerCase()}` : `${matchPct(r.match)} match`}</span>
                 </span>
+                <span className="small">
+                  {r.value.hoursSavedMonth !== null ? <>Saves {hoursMonth(r.value.hoursSavedMonth)} · </> : null}
+                  {r.value.netValueYear !== null ? <>{gbpValue(r.value.netValueYear)} a year · </> : null}
+                  {r.value.appCostYear === null ? "Price not published" : r.value.appCostYear === 0 ? "Free plan" : <>{gbpValue(r.value.appCostYear)} a year to run</>}
+                </span>
+                {r.value.netValueYear !== null ? (
+                  <span className="small">
+                    {r.value.priceKnown
+                      ? <>Worth about {gbpValue(r.value.netValueYear)} a year after the app&apos;s cost{r.value.paybackMonths !== null ? <>, paying for itself in about {r.value.paybackMonths < 1 ? "a month" : `${Math.round(r.value.paybackMonths)} months`}</> : null}.</>
+                      : <>Worth about {gbpValue(r.value.netValueYear)} a year before the app&apos;s cost (price not published).</>}
+                  </span>
+                ) : null}
                 <span className="small">{r.reason}</span>
+                <details className="small">
+                  <summary>Why this match</summary>
+                  <dl className="factors">
+                    {(Object.keys(FACTOR_LABEL) as (keyof typeof FACTOR_LABEL)[]).map((k) => (
+                      <div key={k}>
+                        <dt>{FACTOR_LABEL[k]}</dt>
+                        <dd>{r.factors[k] === null ? "Not published" : LEVEL_LABEL[r.factors[k]!]}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <span className="muted">Weighted by our matching model, tuned by a finance director.</span>
+                </details>
                 {r.p ? <span className="small muted">{r.p.why}</span> : null}
                 <span className="card-actions small">
                   <Link href={`/apps/${r.app.id}`}>Prices, contract and security</Link>
@@ -187,6 +226,62 @@ export default async function LinePage({ params, searchParams }: { params: Promi
               </li>
             ))}
           </ol>
+          {recs.length > 3 ? (
+            <details>
+              <summary className="btn">See more</summary>
+              <ol className="cards" start={4}>
+                {recs.slice(3).map((r) => (
+              <li key={r.app.id} className="card">
+                <span className="card-head">
+                  <b>
+                    {r.app.name}
+                    {r.inUse ? <span className="tag">you use this</span> : r.kind === "change" ? <span className="tag">change</span> : r.kind === "add" ? <span className="tag">add</span> : null}
+                    {r.app.sample ? <span className="tag">draft entry</span> : null}
+                  </b>
+                  <span className="num">{r.p ? `${r.p.score}% for ${PRIORITIES[priority!].label.toLowerCase()}` : `${matchPct(r.match)} match`}</span>
+                </span>
+                <span className="small">
+                  {r.value.hoursSavedMonth !== null ? <>Saves {hoursMonth(r.value.hoursSavedMonth)} · </> : null}
+                  {r.value.netValueYear !== null ? <>{gbpValue(r.value.netValueYear)} a year · </> : null}
+                  {r.value.appCostYear === null ? "Price not published" : r.value.appCostYear === 0 ? "Free plan" : <>{gbpValue(r.value.appCostYear)} a year to run</>}
+                </span>
+                {r.value.netValueYear !== null ? (
+                  <span className="small">
+                    {r.value.priceKnown
+                      ? <>Worth about {gbpValue(r.value.netValueYear)} a year after the app&apos;s cost{r.value.paybackMonths !== null ? <>, paying for itself in about {r.value.paybackMonths < 1 ? "a month" : `${Math.round(r.value.paybackMonths)} months`}</> : null}.</>
+                      : <>Worth about {gbpValue(r.value.netValueYear)} a year before the app&apos;s cost (price not published).</>}
+                  </span>
+                ) : null}
+                <span className="small">{r.reason}</span>
+                <details className="small">
+                  <summary>Why this match</summary>
+                  <dl className="factors">
+                    {(Object.keys(FACTOR_LABEL) as (keyof typeof FACTOR_LABEL)[]).map((k) => (
+                      <div key={k}>
+                        <dt>{FACTOR_LABEL[k]}</dt>
+                        <dd>{r.factors[k] === null ? "Not published" : LEVEL_LABEL[r.factors[k]!]}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <span className="muted">Weighted by our matching model, tuned by a finance director.</span>
+                </details>
+                {r.p ? <span className="small muted">{r.p.why}</span> : null}
+                <span className="card-actions small">
+                  <Link href={`/apps/${r.app.id}`}>Prices, contract and security</Link>
+                  {r.inUse ? null : (
+                    <PostButton
+                      url={`/api/orgs/${org}/installs`}
+                      payload={{ appId: r.app.id, lineKey: l.key }}
+                      label="We've started using it"
+                      done="Saved. We'll check it at day 7, 30 and 90."
+                    />
+                  )}
+                </span>
+              </li>
+                ))}
+              </ol>
+            </details>
+          ) : null}
           <p className="muted small">
             {priority
               ? "Re-ranked for what matters most to you, from each vendor's published price and time to go live and verified reviews' support scores. Anything not published counts as middling, never guessed."

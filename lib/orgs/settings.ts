@@ -30,11 +30,13 @@ export const SettingsInput = z.object({
   includeCurrentMonth: z.boolean().optional(),
   /** Round-2 3d: monthly digest a week before billing. */
   digestOptIn: z.boolean().optional(),
+  /** Value engine §2: "we're planning to hire in finance" turns on the avoided-hire headline. */
+  planningHire: z.boolean().optional(),
 });
 
 export async function getSettings(orgId: string) {
   const [o] = await withOrg(orgId, (tx) => tx.select().from(orgs).where(eq(orgs.id, orgId)));
-  return o ? { industry: o.industry, markets: o.markets, sharePrices: o.sharePrices, askAi: o.askAi, digestOptIn: o.digestOptIn, sample: o.sample } : null;
+  return o ? { industry: o.industry, markets: o.markets, sharePrices: o.sharePrices, askAi: o.askAi, digestOptIn: o.digestOptIn, planningHire: o.planningHire, sample: o.sample } : null;
 }
 
 /** Saves settings. Consent changes are audited and take effect on peer prices at once (rows written or deleted). */
@@ -47,6 +49,7 @@ export async function saveSettings(orgId: string, userId: string, input: z.infer
   if (input.askAi !== undefined) set.askAi = input.askAi;
   if (input.includeCurrentMonth !== undefined) set.includeCurrentMonth = input.includeCurrentMonth;
   if (input.digestOptIn !== undefined) set.digestOptIn = input.digestOptIn;
+  if (input.planningHire !== undefined) set.planningHire = input.planningHire;
   if (Object.keys(set).length) await withOrg(orgId, (tx) => tx.update(orgs).set(set).where(eq(orgs.id, orgId)));
   if (input.sharePrices !== undefined && input.sharePrices !== before?.sharePrices) {
     const db = await adminDb();
@@ -65,6 +68,7 @@ export async function saveSettings(orgId: string, userId: string, input: z.infer
     input.industry !== undefined && input.industry !== before?.industry ? "industry" : null,
     input.markets && before && input.markets.slice().sort().join() !== before.markets.slice().sort().join() ? "markets" : null,
     input.includeCurrentMonth !== undefined ? "include_current_month" : null,
+    input.planningHire !== undefined && input.planningHire !== before?.planningHire ? "planning_hire" : null,
   ].filter(Boolean);
   if (changed.length) await audit({ actor: userId, action: "org.settings_changed", outcome: "success", orgId, source: "settings", detail: { keys: changed } });
   if (input.sharePrices !== undefined || input.industry !== undefined) await recordObservations(orgId);

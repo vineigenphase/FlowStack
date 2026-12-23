@@ -44,7 +44,7 @@ describe("read models", () => {
   });
 
   it("statement: sections with totals, lines with the spec's states, share of base; cash flow carries reconciliation", async () => {
-    const pl = (await C.statement(orgId, "pl"))!;
+    const pl = (await C.statement(orgId, "pl")) as T.Statement;
     expect(pl.label).toBe("Profit and loss");
     expect(pl.base.label).toBe("Revenue");
     expect(pl.reconciled).toBeNull();
@@ -53,15 +53,15 @@ describe("read models", () => {
     for (const s of pl.sections) expect(s.total).toBeCloseTo(s.lines.reduce((t, l) => t + l.value, 0), 2);
     const covered = lines.find((l) => l.state === "covered");
     if (covered) expect(covered.coveredBy?.name).toBeTruthy();
-    const cf = (await C.statement(orgId, "cf"))!;
+    const cf = (await C.statement(orgId, "cf")) as T.Statement;
     expect(cf.derived).toBe(true);
     expect(typeof cf.reconciled).toBe("boolean");
-    const bs = (await C.statement(orgId, "bs"))!;
+    const bs = (await C.statement(orgId, "bs")) as T.Statement;
     expect(bs.period.from).toBeNull();
     expect(bs.period.label).toMatch(/^As at /);
   });
 
-  it("line detail: evidence, cause, recommendations with the 50/35/10/5 weights, in-use app has no kind", async () => {
+  it("line detail: evidence, cause, recommendations with factor levels only (never weights), in-use app has no kind", async () => {
     const d = (await C.lineDetail(orgId, "pl:310"))!;
     expect(d.statementKind).toBe("pl");
     expect(d.evidence.runId).toBe(runId);
@@ -69,7 +69,10 @@ describe("read models", () => {
     expect(d.cause).toBeTruthy();
     expect(d.recommendations.length).toBeGreaterThan(0);
     for (const r of d.recommendations) {
-      expect(r.weights).toEqual({ strength: 0.5, fit: 0.35, peers: 0.1, price: 0.05 });
+      expect(Object.keys(r.factors).sort()).toEqual(["job_fit", "line_size", "price_fit", "quality"]);
+      for (const v of Object.values(r.factors)) expect(v === null || [0, 1, 2, 3].includes(v)).toBe(true);
+      expect(r).not.toHaveProperty("weights");
+      expect(r).not.toHaveProperty("components");
       expect(r.match).toBeGreaterThanOrEqual(0);
       expect(r.kind === null).toBe(r.inUse);
       // Seeded facts are "missing": a missing price never shows a value.

@@ -1,8 +1,8 @@
 {
- "id": "5463d6b5-0196-4cdc-b6e6-bf21737af319",
+ "id": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
  "status": "ok",
- "startedAt": "2026-11-16T02:40:14.843Z",
- "finishedAt": "2026-11-16T02:40:15.965Z",
+ "startedAt": "2026-12-22T14:52:06.207Z",
+ "finishedAt": "2026-12-22T14:52:08.077Z",
  "steps": [
   {
    "key": "organisation",
@@ -32,6 +32,11 @@
   {
    "key": "apps",
    "label": "Supplier spend",
+   "status": "done"
+  },
+  {
+   "key": "activity",
+   "label": "Manual work in the books",
    "status": "done"
   },
   {

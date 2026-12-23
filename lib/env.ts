@@ -26,7 +26,7 @@ const EnvSchema = z.object({
   XERO_SCOPES: z
     .string()
     .default(
-      "openid profile email offline_access accounting.settings.read accounting.contacts.read accounting.reports.profitandloss.read accounting.reports.balancesheet.read accounting.reports.trialbalance.read accounting.reports.aged.read accounting.invoices.read accounting.banktransactions.read",
+      "openid profile email offline_access accounting.settings.read accounting.contacts.read accounting.reports.profitandloss.read accounting.reports.balancesheet.read accounting.reports.trialbalance.read accounting.reports.aged.read accounting.invoices.read accounting.banktransactions.read accounting.manualjournals.read",
     ),
   /** Old single token key; still read as v1 (SECURITY-BUILD §1.4). */
   TOKEN_ENC_KEY: z.string().optional().default(""),
@@ -72,6 +72,13 @@ const EnvSchema = z.object({
   DEV_TOOLS: bool,
   /** ENGINE-V2 §1.3: which engine customers see. v2 is always computed in shadow (recommendations_v2). Only v1 is wired for customers until Phase 5. */
   ENGINE_VERSION: z.enum(["v1", "v2"]).default("v1"),
+  /**
+   * Value engine §3: check manual-journal History for journals an app created. Off until the owner has checked in
+   * the Xero demo company what the History User field shows for API-created journals (owner-actions).
+   */
+  MJ_HISTORY: z.enum(["off", "on"]).default("off"),
+  /** Value engine §3: extra History `User` patterns (comma-separated regexes) that mean "an app made this". */
+  MJ_APP_PATTERNS: z.string().optional().default(""),
   /** Optional: the sample org /demo opens. Unset → the built-in ecommerce sample, created from fixtures on first use. */
   DEMO_ORG_ID: z.string().optional().default(""),
   /** v1.1 L: Companies House public data API. */

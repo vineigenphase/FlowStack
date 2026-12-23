@@ -7,9 +7,12 @@
   "share": 0.0004,
   "band": null,
   "state": "fine",
-  "flagId": "ca7d7ed0-0dfd-4680-b6b7-efb7875c1958",
+  "flagId": "54e424a4-b02d-43a9-8bce-92f1e5c3e824",
   "topApp": null,
   "coveredBy": null,
+  "savesMonth": null,
+  "netValueYear": null,
+  "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
  },
@@ -30,8 +33,10 @@
   "band": null,
   "ruleId": "payroll_liabilities",
   "ruleVersion": 2,
-  "runId": "5463d6b5-0196-4cdc-b6e6-bf21737af319",
-  "refreshedAt": "2026-11-16T02:40:15.965Z"
+  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
+  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "manualJournals": null,
+  "manualHoursMonth": null
  },
  "cause": "PAYE, NI and pension balances usually come from a payroll app's journal. Check how these reach Xero.",
  "detectedInArea": [],

@@ -82,6 +82,7 @@ accounting.reports.trialbalance.read
 accounting.reports.aged.read        # aged payables/receivables (2.0 KPIs, detection backup)
 accounting.invoices.read            # bills summary for apps-in-use (D3)
 accounting.banktransactions.read    # card/direct-debit spend for apps-in-use (D3)
+accounting.manualjournals.read      # value engine (Dec 2026): manual-journal counts per account (never /Journals)
 ```
 Nothing with write. Before creating the app, check the names against Xero's scopes page. Broad scopes (`accounting.transactions`, `accounting.reports.read`) are **not available** to new apps.
 
@@ -653,7 +654,7 @@ XERO_FIXTURE_SET=demo-uk
 XERO_CLIENT_ID=
 XERO_CLIENT_SECRET=
 XERO_REDIRECT_URI=http://localhost:3000/api/auth/xero/callback
-XERO_SCOPES="openid profile email offline_access accounting.settings.read accounting.contacts.read accounting.reports.profitandloss.read accounting.reports.balancesheet.read accounting.reports.trialbalance.read accounting.reports.aged.read accounting.invoices.read accounting.banktransactions.read"
+XERO_SCOPES="openid profile email offline_access accounting.settings.read accounting.contacts.read accounting.reports.profitandloss.read accounting.reports.balancesheet.read accounting.reports.trialbalance.read accounting.reports.aged.read accounting.invoices.read accounting.banktransactions.read accounting.manualjournals.read"
 XERO_WEBHOOK_KEY=                  # later
 TOKEN_ENC_KEY=                     # openssl rand -base64 32
 SESSION_SECRET=                    # openssl rand -base64 48

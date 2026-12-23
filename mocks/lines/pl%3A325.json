@@ -7,13 +7,16 @@
   "share": 0.0491,
   "band": "medium",
   "state": "flagged",
-  "flagId": "4b0dcb88-5de1-4b5e-95c3-1a194f331938",
+  "flagId": "71d4365b-d2f1-4899-8a48-cb96e815fd00",
   "topApp": {
    "id": "brightpearl",
    "name": "Brightpearl",
    "match": 47
   },
   "coveredBy": null,
+  "savesMonth": null,
+  "netValueYear": null,
+  "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
  },
@@ -34,8 +37,8 @@
   "band": "medium",
   "ruleId": "cost_of_sales_stock",
   "ruleVersion": 2,
-  "runId": "5463d6b5-0196-4cdc-b6e6-bf21737af319",
-  "refreshedAt": "2026-11-16T02:40:15.965Z",
+  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
+  "refreshedAt": "2026-12-22T14:52:08.077Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -85,7 +88,9 @@
     "month": "2026-10-31",
     "value": 12571.43
    }
-  ]
+  ],
+  "manualJournals": null,
+  "manualHoursMonth": null
  },
  "cause": "Purchases this size are usually captured and costed by an inventory or bill-capture app.",
  "detectedInArea": [],
@@ -109,19 +114,19 @@
     },
     "sample": true
    },
-   "match": 47,
-   "components": {
-    "strength": 0.0873,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 46.9,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 2,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "add"
@@ -146,19 +151,19 @@
     },
     "sample": true
    },
-   "match": 47,
-   "components": {
-    "strength": 0.0873,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 46.9,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 3,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "add"
@@ -183,19 +188,19 @@
     },
     "sample": true
    },
-   "match": 47,
-   "components": {
-    "strength": 0.0873,
-    "fit": 1,
-    "peers": 0.5,
-    "price": 0.5
+   "match": 46.9,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 3,
+    "quality": 3,
+    "price_fit": null
    },
-   "weights": {
-    "strength": 0.5,
-    "fit": 0.35,
-    "peers": 0.1,
-    "price": 0.05
-   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",
    "inUse": false,
    "kind": "add"

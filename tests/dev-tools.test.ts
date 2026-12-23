@@ -1,5 +1,5 @@
 /**
- * ENGINE-V2 Phase 2: dev tools. The panel's what-if re-ranking must match the server's formula; the queue summary
+ * ENGINE-V2 Phase 2: dev tools. No what-if in the browser (value engine §0b: tuning is server-side); the queue summary
  * and "needs a person" read the right rows; the gate is off unless DEV_TOOLS and admin; the pulse respects
  * reduced motion and never flashes faster than 3 times a second.
  */
@@ -9,26 +9,22 @@ import { rulesFile } from "@/lib/catalog/load";
 import { v2Apps } from "@/lib/rank/v2/apps";
 import { rankLine } from "@/lib/rank/v2/score";
 import { flatWeights } from "@/lib/rank/v2/trace";
-import { rematch } from "@/components/dev/dev-tools";
 
 const S = rulesFile().scoring_v2!;
 const rule = rulesFile().rules.find((r) => r.id === "receivables")!;
-const res = rankLine(
-  { lineKey: "bs:610", name: "Trade debtors", value: 1, materiality: 0.1, band: "high", ruleId: rule.id, ruleVersion: 1, state: "flagged", strengthNorm: 0.7 },
-  rule,
-  { pool: v2Apps(), kept: [], inUse: new Set(), markets: ["UK"], industry: "professional_services", annualRevenue: 1_200_000, headcount: null, year: 2026, scoring: S },
-);
+const line = { lineKey: "bs:610", name: "Trade debtors", value: 1, materiality: 0.1, band: "high", ruleId: rule.id, ruleVersion: 1, state: "flagged" as const, strengthNorm: 0.7 };
+const ctx = { pool: v2Apps(), kept: [], inUse: new Set<string>(), markets: ["UK"], industry: "professional_services", annualRevenue: 1_200_000, headcount: null, year: 2026, scoring: S };
+const res = rankLine(line, rule, ctx);
 
-describe("Engine panel what-if", () => {
-  it("re-ranking in the browser with the YAML weights gives exactly the server's match for every candidate", () => {
-    const w = flatWeights(S);
-    for (const c of res.candidates) expect(Math.abs(rematch(c.parts, w) - c.match), c.name).toBeLessThanOrEqual(0.01);
-  });
-
-  it("other weights change the order (price-heavy favours apps with a cheap published price)", () => {
+describe("Engine panel: no what-if in the browser (value engine §0b)", () => {
+  it("the client bundle source has no match formula or model numbers; the server what-if still re-ranks", () => {
+    const src = fs.readFileSync("components/dev/dev-tools.tsx", "utf8");
+    expect(src).not.toMatch(/\bweights?\b/i);
+    expect(src).not.toMatch(/rematch|toYaml|scoring_v2/);
     const w = { ...flatWeights(S), strength: 0.1, fit: 0.1, quality: 0.1, price: 0.7 };
-    const top = [...res.candidates].sort((a, b) => rematch(b.parts, w) - rematch(a.parts, w))[0]!;
-    expect(top.parts.find((p) => p.key === "price")!.missing).toBe(false);
+    const heavy = rankLine(line, rule, { ...ctx, scoring: { ...S, weights: { strength: w.strength!, fit: w.fit!, quality: w.quality!, price: w.price! } } });
+    expect(heavy.candidates[0]!.parts.find((p) => p.key === "price")!.missing).toBe(false);
+    expect(res.candidates.length).toBeGreaterThan(0);
   });
 });
 

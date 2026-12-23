@@ -106,6 +106,15 @@ export const orgs = pgTable("orgs", {
    */
   askAi: boolean("ask_ai").notNull().default(false),
   sample: boolean("sample").notNull().default(false),
+  /**
+   * Value engine §4: trial sees KPI (trend) lines only; business and group see everything. Enforced on the server
+   * (lib/plan). A design partner or an active subscription counts as business whatever this says.
+   */
+  plan: text("plan", { enum: ["trial", "business", "group"] }).notNull().default("trial"),
+  /** 14 days from the first connection (set by the Xero callback); null = no end set yet. */
+  trialEndsAt: ts("trial_ends_at"),
+  /** Value engine §2: "we're planning to hire in finance" (Settings). Turns on the avoided-hire headline at ≥ 0.8 FTE. */
+  planningHire: boolean("planning_hire").notNull().default(false),
   createdAt: ts("created_at").notNull().defaultNow(),
 });
 
@@ -156,6 +165,8 @@ export const syncRuns = pgTable("sync_runs", {
   egressBytes: integer("egress_bytes").notNull().default(0),
   steps: jsonb("steps").$type<RunStep[]>().notNull().default([]),
   error: text("error"),
+  /** Value engine §0b: which match model(s) scored this run's v2 ranking, e.g. "default@1" or "default@2;statement:trend@1". */
+  modelVersion: text("model_version"),
 }, (t) => [
   // One refresh at a time per org: a second concurrent run fails to insert (runRefresh → RefreshBusyError → 409).
   uniqueIndex("sync_runs_one_running").on(t.orgId).where(sql`status = 'running'`),
@@ -333,6 +344,9 @@ export const flags = pgTable(
     strength: real("strength").notNull(),
     state: text("state", { enum: ["flagged", "covered", "fine", "marked_fine", "snoozed", "queued"] }).notNull(),
     evidence: jsonb("evidence").notNull(),
+    /** Value engine §1: hours a month spent on this line by hand, and the signals behind it (debug: cap, parts). */
+    manualHoursMonth: real("manual_hours_month"),
+    hoursDetail: jsonb("hours_detail"),
     createdAt: ts("created_at").notNull().defaultNow(),
   },
   (t) => [
@@ -377,6 +391,15 @@ export const recommendationsV2 = pgTable(
     inUse: boolean("in_use").notNull(),
     kind: text("kind", { enum: ["add", "change"] }),
     reason: text("reason").notNull(),
+    /** Value engine §0b: factor values 0–1 (server only; the API sends levels). */
+    factors: jsonb("factors"),
+    /** Value engine §1–2 (null when the line has no manual-hours estimate). */
+    hoursSavedMonth: real("hours_saved_month"),
+    grossValueYear: real("gross_value_year"),
+    appCostYear: real("app_cost_year"),
+    netValueYear: real("net_value_year"),
+    paybackMonths: real("payback_months"),
+    priceKnown: boolean("price_known"),
   },
   (t) => [primaryKey({ columns: [t.flagId, t.appId] })],
 );
@@ -960,3 +983,93 @@ export const TENANT_TABLES = [
   "quote_replies",
   "app_state_history",
 ] as const;
+
+/**
+ * Value engine §0b: the private match model. Weights live here, never in the client bundle or an API response.
+ * Global, owner connection only (RLS on, no grant to the app role). One active model per segment.
+ * `weights`: { line_size, job_fit, quality, price_fit } summing to 1. `sub_weights`: { job_fit: {...}, quality: {...} },
+ * each summing to 1 (lib/match-model/validate.ts).
+ */
+export const matchModels = pgTable(
+  "match_models",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    version: integer("version").notNull(),
+    /** "default", "industry:<key>", "revenue:<band>" or "statement:<kind>" (lib/match-model/segments.ts). */
+    segment: text("segment").notNull().default("default"),
+    weights: jsonb("weights").notNull(),
+    subWeights: jsonb("sub_weights").notNull(),
+    status: text("status", { enum: ["draft", "active", "retired"] }).notNull().default("draft"),
+    createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
+    notes: text("notes"),
+    createdAt: ts("created_at").notNull().defaultNow(),
+    activatedAt: ts("activated_at"),
+  },
+  (t) => [
+    uniqueIndex("match_models_segment_version").on(t.segment, t.version),
+    uniqueIndex("match_models_one_active").on(t.segment).where(sql`status = 'active'`),
+  ],
+);
+
+/**
+ * Value engine §0b: the answer key for the match-model preview. An admin marks whether an app fits a line
+ * ("Fits" / "Doesn't"). Owner connection only.
+ */
+export const matchModelLabels = pgTable(
+  "match_model_labels",
+  {
+    orgId: uuid("org_id").notNull().references(() => orgs.id, { onDelete: "cascade" }),
+    lineKey: text("line_key").notNull(),
+    appId: text("app_id").notNull(),
+    fits: boolean("fits").notNull(),
+    createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
+    createdAt: ts("created_at").notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.orgId, t.lineKey, t.appId] })],
+);
+
+/**
+ * Value engine §1/§3: activity counts per account code over the last 12 months (lib/activity). Counts only: no
+ * narrations, no invoice or bank rows. `data` = AccountActivity minus code (lib/value/hours.ts).
+ */
+export const accountActivity = pgTable(
+  "account_activity",
+  {
+    orgId: uuid("org_id").notNull().references(() => orgs.id, { onDelete: "cascade" }),
+    code: text("code").notNull(),
+    data: jsonb("data").notNull(),
+    computedAt: ts("computed_at").notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.orgId, t.code] })],
+);
+
+/** Value engine §1: business-wide activity (overdue debtor contacts) and when the counts were last made. */
+export const orgActivity = pgTable("org_activity", {
+  orgId: uuid("org_id").primaryKey().references(() => orgs.id, { onDelete: "cascade" }),
+  computedAt: ts("computed_at").notNull().defaultNow(),
+  overdueContacts: integer("overdue_contacts").notNull().default(0),
+  /** Calls made, History calls, pages; never amounts. */
+  detail: jsonb("detail").notNull().default({}),
+});
+
+/**
+ * Value engine §3: one row per manual journal in the last 12 months, kept so re-syncs can use If-Modified-Since.
+ * The narration is never stored: only a hash of its normalised pattern. `lines` = [{ code, abs }].
+ * `creator_*` caches the History check by journal id + updated time.
+ */
+export const manualJournalsLite = pgTable(
+  "manual_journals_lite",
+  {
+    orgId: uuid("org_id").notNull().references(() => orgs.id, { onDelete: "cascade" }),
+    journalId: text("journal_id").notNull(),
+    date: date("date").notNull(),
+    status: text("status").notNull(),
+    patternHash: text("pattern_hash"),
+    lines: jsonb("lines").notNull(),
+    updatedUtc: ts("updated_utc"),
+    creatorKind: text("creator_kind", { enum: ["app", "person", "unknown"] }),
+    creatorApp: text("creator_app"),
+    creatorCheckedFor: ts("creator_checked_for"),
+  },
+  (t) => [primaryKey({ columns: [t.orgId, t.journalId] })],
+);

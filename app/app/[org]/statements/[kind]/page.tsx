@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { requireOrgReader } from "@/lib/auth/session";
 import { statementView } from "@/lib/read/views";
 import { devToolsOn, needsPersonLines } from "@/lib/dev/tools";
-import { day, gbp, isKind, KIND_LABEL, lineHref, pct, STATE_LABEL } from "@/lib/ui/format";
+import { day, gbp, gbpValue, hoursMonth, isKind, KIND_LABEL, lineHref, pct, STATE_LABEL } from "@/lib/ui/format";
 
 export const dynamic = "force-dynamic";
 
@@ -17,6 +17,9 @@ type Line = {
   state: string;
   flagId: string | null;
   topApp: { id: string; name: string; match: number; inUse: boolean } | null;
+  savesMonth: number | null;
+  netValueYear: number | null;
+  handledBy: string | null;
 };
 
 const TOTALS: Record<string, [string, string][]> = {
@@ -39,6 +42,26 @@ export default async function StatementPage({ params }: { params: Promise<{ org:
       <>
         <h1>{KIND_LABEL[kind]}</h1>
         <p className="muted">No figures yet. Refresh from Xero on the Summary tab.</p>
+      </>
+    );
+  }
+  // Value engine §4: on the free trial this statement is counts only (the server sends nothing else).
+  if (v.locked) {
+    return (
+      <>
+        <h1>{v.label}</h1>
+        <section className="card locked">
+          <p>
+            <b>{v.lines}</b> line{v.lines === 1 ? "" : "s"} worth a look on your {v.label.toLowerCase()}.
+          </p>
+          {v.netMoreYear ? <p>Worth about {gbpValue(v.netMoreYear)} a year after the apps&apos; costs.</p> : null}
+          <p className="muted">Your free trial shows the KPIs. Upgrade to see every line, the apps that fit it and what each would save.</p>
+          <p>
+            <Link className="btn" href={`/app/${org}/billing`}>
+              See plans
+            </Link>
+          </p>
+        </section>
       </>
     );
   }
@@ -80,6 +103,8 @@ export default async function StatementPage({ params }: { params: Promise<{ org:
                 <th scope="col" className="r">Amount</th>
                 <th scope="col" className="r hide-sm">Share</th>
                 <th scope="col">Status</th>
+                <th scope="col" className="r hide-sm">Saves / mo</th>
+                <th scope="col" className="r">£ / year</th>
               </tr>
             </thead>
             <tbody>
@@ -98,8 +123,11 @@ export default async function StatementPage({ params }: { params: Promise<{ org:
                     <td>
                       <span className={`badge b-${l.state}`}>{STATE_LABEL[l.state] ?? l.state}</span>
                       {l.state === "flagged" && l.topApp ? <span className="muted small block">Try {l.topApp.name}</span> : null}
-                      {l.state === "covered" && l.topApp ? <span className="muted small block">{l.topApp.name}</span> : null}
+                      {l.state === "covered" && l.handledBy ? <span className="muted small block">Already handled by {l.handledBy}</span> : null}
+                      {l.state === "covered" && !l.handledBy && l.topApp ? <span className="muted small block">{l.topApp.name}</span> : null}
                     </td>
+                    <td className="r num hide-sm">{l.savesMonth ? hoursMonth(l.savesMonth) : ""}</td>
+                    <td className="r num">{l.netValueYear ? gbpValue(l.netValueYear) : ""}</td>
                   </tr>
                 );
               })}

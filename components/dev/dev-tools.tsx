@@ -4,7 +4,7 @@
  * ENGINE-V2 Phase 2: dev rail (left), pulsing review box, and the frosted-glass Engine panel (right).
  * Rendered only when the server says dev tools are on (DEV_TOOLS=true + admin). Every request it makes goes to
  * routes that check the same thing again, so hiding this component is never the security boundary.
- * What-if weights live in this component's state only: they are never saved.
+ * Value engine §0b: no model numbers or match formula in this (client) bundle. Tuning is on /admin/match-model, server-rendered.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
@@ -12,12 +12,11 @@ import type { EngineTrace, TracePart } from "@/lib/rank/v2/trace";
 import type { QueueSummary } from "@/lib/dev/tools";
 import type { PanelLine } from "@/lib/dev/lines";
 
-type Tab = "ranking" | "breakdown" | "compare" | "whatif" | "data" | "queue";
+type Tab = "ranking" | "breakdown" | "compare" | "data" | "queue";
 const TABS: { key: Tab; label: string }[] = [
   { key: "ranking", label: "Ranking" },
   { key: "breakdown", label: "Breakdown" },
   { key: "compare", label: "v1 vs v2" },
-  { key: "whatif", label: "What-if" },
   { key: "data", label: "Data" },
   { key: "queue", label: "Queue" },
 ];
@@ -62,43 +61,6 @@ const fmtAge = (iso: string) => {
   return h < 1 ? "under 1 h" : h < 48 ? `${h} h` : `${Math.floor(h / 24)} days`;
 };
 const gbp = (n: number) => `£${Math.round(Math.abs(n)).toLocaleString("en-GB")}`;
-
-// ---------- what-if ----------
-type W = Record<string, number>;
-const WEIGHT_KEYS: { key: string; label: string; group: string }[] = [
-  { key: "strength", label: "Strength", group: "Top level" },
-  { key: "fit", label: "Fit", group: "Top level" },
-  { key: "quality", label: "Quality", group: "Top level" },
-  { key: "price", label: "Price", group: "Top level" },
-  { key: "fit.integration_fit", label: "Integration fit", group: "Inside fit" },
-  { key: "fit.job_fit", label: "Job fit", group: "Inside fit" },
-  { key: "job_fit.category_match", label: "Category", group: "Inside job fit" },
-  { key: "job_fit.function_match", label: "Xero functions", group: "Inside job fit" },
-  { key: "job_fit.keyword_match", label: "Keywords", group: "Inside job fit" },
-  { key: "job_fit.industry_fit", label: "Industry", group: "Inside job fit" },
-  { key: "quality.rating_score", label: "Rating", group: "Inside quality" },
-  { key: "quality.volume_score", label: "Review volume", group: "Inside quality" },
-];
-
-/** The match from a trace's normalised inputs under other weights (same formula as lib/rank/v2/score.ts). */
-export function rematch(parts: TracePart[], w: W): number {
-  const v = Object.fromEntries(parts.map((p) => [p.key, p.normalised])) as Record<string, number>;
-  const n = (k: string) => v[k] ?? 0.5;
-  const job = w["job_fit.category_match"]! * n("category_match") + w["job_fit.function_match"]! * n("function_match") + w["job_fit.keyword_match"]! * n("keyword_match") + (w["job_fit.industry_fit"] ?? 0) * n("industry_fit");
-  const fit = w["fit.integration_fit"]! * n("integration_fit") + w["fit.job_fit"]! * job;
-  const quality = Math.min(1, Math.max(0, w["quality.rating_score"]! * n("rating_score") + w["quality.volume_score"]! * n("volume_score") + (v.award_boost ?? 0)));
-  return Math.round(100 * (w.strength! * n("strength") + w.fit! * fit + w.quality! * quality + w.price! * n("price")) * 100) / 100;
-}
-
-function toYaml(w: W): string {
-  return [
-    "scoring_v2:",
-    `  weights: { strength: ${w.strength}, fit: ${w.fit}, quality: ${w.quality}, price: ${w.price} }`,
-    `  fit: { integration_fit: ${w["fit.integration_fit"]}, job_fit: ${w["fit.job_fit"]} }`,
-    `  job_fit: { category_match: ${w["job_fit.category_match"]}, function_match: ${w["job_fit.function_match"]}, keyword_match: ${w["job_fit.keyword_match"]}, industry_fit: ${w["job_fit.industry_fit"] ?? 0} }`,
-    `  quality: { rating_score: ${w["quality.rating_score"]}, volume_score: ${w["quality.volume_score"]} }`,
-  ].join("\n");
-}
 
 // ---------- component ----------
 export function DevTools(props: { org: string | null; lines: PanelLine[]; initialSummary: QueueSummary }) {
@@ -218,7 +180,7 @@ export function DevTools(props: { org: string | null; lines: PanelLine[]; initia
         <a className="dev-rail-item" href="/admin/audit">Audit log</a>
         {org ? <a className="dev-rail-item" href={`/admin/debug/${org}`}>Debug</a> : null}
         <span className="dev-rail-item disabled" title="Scenario checks arrive in Phase 4">Checks</span>
-        <a className="dev-rail-item" href="/admin/engine-v2">Weights</a>
+        <a className="dev-rail-item" href="/admin/match-model">Match model</a>
         <a className="dev-rail-item" href={org ? `/admin/links?org=${org}#business` : "/admin/links"}>Links</a>
       </nav>
 
@@ -265,9 +227,6 @@ function EnginePanel(props: {
   const { v2, v1, err } = cur;
   const [chosen, setAppId] = useState<string | null>(null);
   const appId = v2 && chosen && v2.candidates.some((c) => c.appId === chosen) ? chosen : (v2?.candidates[0]?.appId ?? null);
-  const [what, setWhat] = useState<{ key: string; w: W } | null>(null);
-  const w = what && what.key === lineKey ? what.w : (v2?.weights ?? null);
-  const setW = (nw: W) => setWhat({ key: lineKey ?? "", w: nw });
 
   useEffect(() => {
     if (!lineKey) return;
@@ -370,7 +329,6 @@ function EnginePanel(props: {
         {v2 && tab === "ranking" ? <RankingTab t={v2} selected={appId} onSelect={(id) => (setAppId(id), setTab("breakdown"))} /> : null}
         {v2 && tab === "breakdown" ? (selected ? <BreakdownTab c={selected} /> : <p className="muted">Pick an app on the Ranking tab.</p>) : null}
         {v2 && tab === "compare" ? <CompareTab v1={v1} v2={v2} /> : null}
-        {v2 && tab === "whatif" && w ? <WhatIfTab t={v2} w={w} setW={setW} /> : null}
         {tab === "data" ? appId ? <DataTab appId={appId} /> : <p className="muted">Pick an app on the Ranking tab.</p> : null}
         {tab === "queue" ? <QueueTab org={org} /> : null}
       </div>
@@ -452,7 +410,6 @@ function BreakdownTab({ c }: { c: EngineTrace["candidates"][number] }) {
             <tr>
               <th>Input</th>
               <th className="num">Score</th>
-              <th className="num">Weight</th>
               <th className="num">Adds</th>
             </tr>
           </thead>
@@ -478,7 +435,6 @@ function BreakdownTab({ c }: { c: EngineTrace["candidates"][number] }) {
                   ) : null}
                 </td>
                 <td className="num">{p.normalised.toFixed(2)}</td>
-                <td className="num">{(p.weight * 100).toFixed(1)}%</td>
                 <td className="num">{p.contribution.toFixed(2)}</td>
               </tr>
             ))}
@@ -543,61 +499,6 @@ function CompareTab({ v1, v2 }: { v1: EngineTrace | null; v2: EngineTrace }) {
         </ol>
       </div>
     </div>
-  );
-}
-
-function WhatIfTab({ t, w, setW }: { t: EngineTrace; w: W; setW: (w: W) => void }) {
-  const ranked = useMemo(
-    () =>
-      t.candidates
-        .map((c) => ({ c, m: rematch(c.parts, w) }))
-        .sort((a, b) => b.m - a.m || a.c.rank - b.c.rank)
-        .slice(0, 10),
-    [t, w],
-  );
-  const [copied, setCopied] = useState(false);
-  const top = w.strength! + w.fit! + w.quality! + w.price!;
-  const groups = [...new Set(WEIGHT_KEYS.map((k) => k.group))];
-  return (
-    <>
-      <p className="dev-experiment">Experiment: not saved. Changes here re-rank this line only, in your browser.</p>
-      {groups.map((g) => (
-        <fieldset key={g} className="dev-sliders">
-          <legend>{g}</legend>
-          {WEIGHT_KEYS.filter((k) => k.group === g).map((k) => (
-            <label key={k.key}>
-              <span>{k.label}</span>
-              <input type="range" min={0} max={1} step={0.01} value={w[k.key] ?? 0} onChange={(e) => setW({ ...w, [k.key]: Number(e.target.value) })} />
-              <span className="num">{(w[k.key] ?? 0).toFixed(2)}</span>
-            </label>
-          ))}
-        </fieldset>
-      ))}
-      {Math.abs(top - 1) > 0.001 ? <p className="small dev-error">Top-level weights add up to {top.toFixed(2)}, not 1.</p> : null}
-      <p>
-        <button type="button" className="link-btn" onClick={() => setW({ ...t.weights })}>
-          Reset to rules.yaml
-        </button>{" "}
-        ·{" "}
-        <button
-          type="button"
-          className="link-btn"
-          onClick={() => {
-            void navigator.clipboard?.writeText(toYaml(w)).then(() => setCopied(true));
-          }}
-        >
-          {copied ? "Copied" : "Copy as YAML"}
-        </button>
-      </p>
-      <ol className="small">
-        {ranked.map(({ c, m }, i) => (
-          <li key={c.appId}>
-            {c.name} <span className="num">{m.toFixed(1)}</span>
-            {c.rank !== i + 1 ? <b> (was #{c.rank})</b> : null}
-          </li>
-        ))}
-      </ol>
-    </>
   );
 }
 

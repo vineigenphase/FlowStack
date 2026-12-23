@@ -6,7 +6,7 @@ import { useState } from "react";
 type Props = {
   org: string;
   industries: { key: string; label: string }[];
-  initial: { industry: string | null; markets: string[]; sharePrices: boolean; askAi: boolean; digestOptIn: boolean; sample: boolean };
+  initial: { industry: string | null; markets: string[]; sharePrices: boolean; askAi: boolean; digestOptIn: boolean; planningHire: boolean; sample: boolean };
   /** v1.1 G: peer prices are out of 1.0, so the opt-in is hidden unless enabled. */
   peerPrices?: boolean;
 };
@@ -20,6 +20,7 @@ export function SettingsForm({ org, industries, initial, peerPrices = false }: P
   const [share, setShare] = useState(initial.sharePrices);
   const [ask, setAsk] = useState(initial.askAi);
   const [digest, setDigest] = useState(initial.digestOptIn);
+  const [hire, setHire] = useState(initial.planningHire);
   const [msg, setMsg] = useState<{ text: string; error?: boolean } | null>(null);
 
   async function save(e: React.FormEvent) {
@@ -28,7 +29,7 @@ export function SettingsForm({ org, industries, initial, peerPrices = false }: P
     const res = await fetch(`/api/orgs/${org}/settings`, {
       method: "PATCH",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ industry: industry || null, markets, sharePrices: share, askAi: ask, digestOptIn: digest }),
+      body: JSON.stringify({ industry: industry || null, markets, sharePrices: share, askAi: ask, digestOptIn: digest, planningHire: hire }),
     }).catch(() => null);
     const json = res ? ((await res.json().catch(() => ({}))) as { error?: string }) : {};
     if (!res || !res.ok) setMsg({ text: json.error ?? "Couldn't save.", error: true });
@@ -101,6 +102,15 @@ export function SettingsForm({ org, industries, initial, peerPrices = false }: P
           A summary of your flags and app questions, a week before billing
         </label>
         <p className="muted small">Not sent yet: we&apos;re still choosing an email provider. Your choice is saved for when we start.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Hiring</legend>
+        <label className="check-label">
+          <input type="checkbox" checked={hire} onChange={(e) => setHire(e.target.checked)} />
+          We&apos;re planning to hire in finance
+        </label>
+        <p className="muted small">When the time the apps could save adds up to most of a role, we show it as a hire you might not need.</p>
       </fieldset>
 
       <div className="inline-form">

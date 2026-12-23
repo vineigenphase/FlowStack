@@ -55,7 +55,16 @@ export interface Summary {
   questions: LifecycleQuestion[];
   banners: Banner[];
   lastRefreshAt: ISODateTime | null; refreshing: boolean; sample: boolean;
+  /** Value engine §2/§4. totals: every flagged line; totalsTrial: KPI lines only. */
+  plan: PlanKey; totals: ValueTotals | null; totalsTrial: ValueTotals | null;
+  /** Shown instead of totals.net only when fte ≥ 0.8 and the business plans to hire in finance. */
+  avoidedHireValue: Money | null;
+  /** Trial only: about how much more a year the full statements show (totals.net − totalsTrial.net). */
+  netMoreYear?: Money;
 }
+export type PlanKey = "trial" | "business" | "group";
+/** Value engine §4: what a trial gets for a statement it can't see. */
+export interface LockedStatement { kind: StatementKind; label: string; locked: true; lines: number; netMoreYear: Money | null; sample: boolean }
 export interface TrendSignal {
   key: "debtor_days" | "creditor_days" | "stock_days" | "cash_headroom_months";
   label: string; unit: "days" | "months";
@@ -82,6 +91,11 @@ export interface Line {
   band: Band | null; state: LineState; flagId: string | null;
   topApp: { id: string; name: string; match: number } | null;
   coveredBy: { id: string; name: string } | null;
+  /** Value engine §5: the top pick's hours saved a month and £ a year after its cost (null = not estimated). */
+  savesMonth: number | null;
+  netValueYear: Money | null;
+  /** An app already posts most of this account's journals (manual-journal History). */
+  handledBy: string | null;
   oneOffNote: string | null; snoozedUntil: ISODate | null;
 }
 
@@ -94,6 +108,9 @@ export interface LineDetail {
     materiality: number; band: Band | null;
     ruleId: string | null; ruleVersion: number | null; runId: string; refreshedAt: ISODateTime;
     series?: { month: ISODate; value: number }[];
+    /** Value engine §3: "Xero: 12 manual journals posted to this account in the last 12 months". */
+    manualJournals: { count12m: number; recurring: boolean } | null;
+    manualHoursMonth: number | null;
   };
   cause: string | null;
   detectedInArea: DetectedApp[];
@@ -102,11 +119,26 @@ export interface LineDetail {
 }
 export interface Recommendation {
   rank: number; app: AppCard; match: number;        // 0–100
-  components: { strength: number; fit: number; peers: number; price: number };  // each 0–1
-  weights: { strength: number; fit: number; peers: number; price: number };     // 0.50 / 0.35 / 0.10 / 0.05
+  /**
+   * Value engine §0b: coarse levels only (0 Low, 1 Fair, 2 Good, 3 Strong); price_fit null = "Not published".
+   * The model's weights and sub-scores are private and never sent (was `components` + `weights` until Dec 2026).
+   */
+  factors: FactorLevels;
+  /** Value engine §2 (null when not estimated, e.g. engine v1 apps outside v2's shortlist). */
+  hoursSavedMonth: number | null;
+  grossValueYear: Money | null;
+  appCostYear: Money | null;            // null = price not published
+  netValueYear: Money | null;           // = gross when the price isn't published
+  paybackMonths: number | null;
+  priceKnown: boolean;
   reason: string; inUse: boolean;
   kind: "add" | "change" | null;                   // null = the app already in use (inUse: true); UI-SPEC matches since 16 Nov
 }
+export type FactorLevel = 0 | 1 | 2 | 3;
+export interface FactorLevels { line_size: FactorLevel; job_fit: FactorLevel; quality: FactorLevel; price_fit: FactorLevel | null }
+/** Value engine §2: what the business could save (top pick per flagged line; each app's cost counted once). */
+export interface ValueTotals { lines: number; manual: number; hours: number; gross: Money; cost: Money; net: Money; apps: number; fte: number }
+
 export interface AppCard {
   id: string; name: string; categories: string[]; markets: Market[];
   price: FactValue<{ model: "per_month" | "per_user_month" | "per_year" | "quote" | "usage"; fromGbp: number | null; note?: string }>;
