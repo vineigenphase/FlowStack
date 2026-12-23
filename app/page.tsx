@@ -8,7 +8,12 @@ import { JobTitleForm } from "@/components/job-title-form";
 import { gbp } from "@/lib/ui/format";
 import { Landing } from "@/components/landing";
 import { demoEnabled } from "@/lib/demo";
-import { sampleWorthView } from "@/lib/read/views";
+import { landingSampleOrgId, sampleWorthView } from "@/lib/read/views";
+import { demoOrgId } from "@/lib/demo";
+import { redirect } from "next/navigation";
+import { PublicTopBar } from "@/components/ui/public-top-bar";
+import { SummaryView } from "@/components/ui/summary-view";
+import { LegalLinks } from "@/components/legal";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "FlowStack: the right Xero apps for your business, from your own books" };
@@ -22,6 +27,33 @@ export default async function Home() {
   const [me, mine] = s.userId ? await Promise.all([getMe(s.userId), myOrgs(s.userId)]) : [null, []];
   // Last used first, then by name.
   const ordered = [...mine].sort((a, b) => Number(b.id === s.activeOrgId) - Number(a.id === s.activeOrgId));
+
+  // Signed in with a business and nothing to ask: straight to its Summary (the org menu switches business).
+  const first = ordered[0];
+  if (s.userId && me?.jobTitle && first) redirect(`/app/${first.id}`);
+
+  // Signed out: the app UI's Summary screen, filled with the sample business and labelled sample throughout.
+  if (!s.userId) {
+    const sampleOrg = await landingSampleOrgId(demoOrgId()).catch(() => null);
+    if (sampleOrg) {
+      return (
+        <div className="ui">
+          <PublicTopBar />
+          <main className="m">
+            <SummaryView org={sampleOrg} landing={{ signIn: si.href, signInLabel: si.dev ? "Sign in (local sample data)" : "Connect Xero", demo: demoEnabled() }} />
+          </main>
+          <footer className="ft">
+            <div className="w">
+              <span>FlowStack · Xero access is read-only · figures on this page are sample data</span>
+              <span>
+                <LegalLinks />
+              </span>
+            </div>
+          </footer>
+        </div>
+      );
+    }
+  }
 
   return (
     <>
