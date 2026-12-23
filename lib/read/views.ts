@@ -385,3 +385,18 @@ export async function sampleWorthView(): Promise<{ name: string; net: number; ho
     return t.lines && t.net > 0 ? { name: o.name, net: t.net, hours: t.hours, fte: t.fte } : null;
   });
 }
+
+/**
+ * Public home page (landing in the app UI): which sample business to show. Only ever a sample org (orgs.sample), never a
+ * real business: the configured demo org first, then the oldest sample with a finished refresh. Read-only; null if none.
+ */
+export async function landingSampleOrgId(preferred?: string): Promise<string | null> {
+  const db = await adminDb();
+  const samples = await db.select({ id: orgs.id }).from(orgs).where(eq(orgs.sample, true)).orderBy(orgs.createdAt);
+  const ordered = [...samples].sort((a, b) => Number(b.id === preferred) - Number(a.id === preferred));
+  for (const o of ordered) {
+    const ok = await withOrg(o.id, async (tx) => Boolean(await latestRun(tx)));
+    if (ok) return o.id;
+  }
+  return null;
+}

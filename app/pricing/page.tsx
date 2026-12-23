@@ -2,6 +2,7 @@ import Link from "next/link";
 import { plansView } from "@/lib/api/contract";
 import { TRIAL_DAYS } from "@/lib/plan";
 import { PageSheet } from "@/components/ui/page-sheet";
+import { PublicTopBar } from "@/components/ui/public-top-bar";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Pricing · FlowStack" };
@@ -24,25 +25,7 @@ export default function PricingPage() {
   const price = (n: number | null, per: string) => (n === null ? "Price to be confirmed" : `£${n.toLocaleString("en-GB")} ${per}`);
   return (
     <div className="ui">
-      <header className="top">
-        <div className="in">
-          <Link className="brand" href="/">
-            FlowStack
-          </Link>
-          <nav className="nav" aria-label="Main">
-            <Link href="/apps">Apps</Link>
-            <Link href="/pricing" aria-current="page">
-              Pricing
-            </Link>
-          </nav>
-          <span className="sp" />
-          <div className="org">
-            <Link className="orgb" href="/connect">
-              Connect Xero
-            </Link>
-          </div>
-        </div>
-      </header>
+      <PublicTopBar current="pricing" />
       <main className="m">
         <PageSheet title="Pricing">
           <p className="meta">Start with a {TRIAL_DAYS}-day free trial on the KPIs. Nobody can pay to rank higher, on any plan.</p>
