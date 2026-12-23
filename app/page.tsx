@@ -39,11 +39,6 @@ export default async function Home() {
       return (
         <div className="ui">
           <PublicTopBar />
-          <div className="banner2" role="note">
-            <div className="w">
-              <strong>Sample data:</strong> this page shows a made-up business. Connect Xero to see your own.
-            </div>
-          </div>
           <main className="m">
             <SummaryView org={sampleOrg} landing={{ signIn: si.href, signInLabel: si.dev ? "Sign in (local sample data)" : "Connect Xero", demo: demoEnabled() }} />
           </main>
