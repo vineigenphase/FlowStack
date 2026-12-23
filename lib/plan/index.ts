@@ -37,3 +37,36 @@ export const canSee = (plan: PlanKey, kind: string) => plan !== "trial" || TRIAL
 export function trialEnd(from: Date): Date {
   return new Date(from.getTime() + TRIAL_DAYS * 86_400_000);
 }
+
+/**
+ * Owner, 23 Dec 2026: when the free trial ends the business goes straight to choosing a plan. Ended = still on the
+ * trial (no design partner, sample, group or active/trialing subscription) and `trial_ends_at` has passed. A trial
+ * with no end date (orgs from before the value engine) hasn't ended.
+ */
+export function trialHasEnded(o: { plan: PlanKey; designPartner: boolean; sample?: boolean; trialEndsAt: Date | null }, subStatus: string | null, now = new Date()): boolean {
+  return effectivePlan(o, subStatus) === "trial" && o.trialEndsAt !== null && o.trialEndsAt.getTime() <= now.getTime();
+}
+
+export async function trialEnded(orgId: string, now = new Date()): Promise<boolean> {
+  const db = await adminDb();
+  const [o] = await db.select({ plan: orgs.plan, designPartner: orgs.designPartner, sample: orgs.sample, trialEndsAt: orgs.trialEndsAt }).from(orgs).where(eq(orgs.id, orgId));
+  if (!o) return false;
+  const [s] = await db.select({ status: subscriptions.status }).from(subscriptions).where(eq(subscriptions.orgId, orgId)).orderBy(desc(subscriptions.updatedAt)).limit(1);
+  return trialHasEnded(o, s?.status ?? null, now);
+}
+
+/** Org data routes: refuse once the trial has ended (402 BILLING_REQUIRED). Billing, settings, export and disconnect stay open. */
+export async function requireTrialOpen(orgId: string): Promise<void> {
+  if (await trialEnded(orgId)) {
+    const { HttpError } = await import("@/lib/api");
+    throw new HttpError(402, "Your free trial has ended. Choose a plan to carry on.");
+  }
+}
+
+/** Org pages (not billing or settings): an ended trial goes straight to choosing a plan. */
+export async function redirectIfTrialEnded(orgId: string): Promise<void> {
+  if (await trialEnded(orgId)) {
+    const { redirect } = await import("next/navigation");
+    redirect(`/app/${orgId}/billing?trial=ended`);
+  }
+}

@@ -1,6 +1,7 @@
 import { after } from "next/server";
 import { handle, HttpError, type Params } from "@/lib/api";
 import { requireOrgMember } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { executeRefresh, RefreshBusyError, startRefresh } from "@/lib/sync/refresh";
 import { runOf } from "@/lib/api/contract";
 import { log } from "@/lib/log";
@@ -18,6 +19,7 @@ export const maxDuration = 300;
 export const POST = handle(async (req: Request, { params }: Params<{ org: string }>) => {
   const { org } = await params;
   await requireOrgMember(org);
+  await requireTrialOpen(org);
   // 6 an hour per business (SECURITY-BUILD §2.4), on top of Xero's own limits.
   await rateLimit("refresh", `org:${org}`, req);
   let run;

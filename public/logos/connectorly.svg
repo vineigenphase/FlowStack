@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Center_Lines" data-name="Center Lines" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024.73 687.34">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-3 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-5, .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-6 {
+        font-family: SpaceGrotesk-Bold, 'Space Grotesk';
+        font-size: 138.41px;
+        font-variation-settings: 'wght' 700;
+        font-weight: 700;
+      }
+
+      .cls-8 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-9 {
+        letter-spacing: -.04em;
+      }
+    </style>
+  </defs>
+  <g>
+    <text class="cls-6" transform="translate(51.43 649.41)"><tspan x="0" y="0">c</tspan><tspan class="cls-1" x="81.11" y="0">onn</tspan><tspan x="328.03" y="0">e</tspan><tspan class="cls-8" x="407.89" y="0">c</tspan><tspan class="cls-9" x="486.78" y="0">t</tspan><tspan class="cls-3" x="544.63" y="0">o</tspan><tspan class="cls-4" x="623.8" y="0">r</tspan><tspan class="cls-2" x="675.84" y="0">l</tspan><tspan class="cls-7" x="707.12" y="0">y</tspan></text>
+    <text class="cls-6" transform="translate(837.54 649.41)"><tspan class="cls-1" x="0" y="0">.</tspan><tspan class="cls-3" x="38.48" y="0">i</tspan><tspan x="69.75" y="0">o</tspan></text>
+  </g>
+  <rect class="cls-5" x="390.22" y="298.65" width="17.87" height="122.94" rx="3.66" ry="3.66" transform="translate(-137.74 387.73) rotate(-45)"/>
+  <rect class="cls-5" x="415" y="273.88" width="17.87" height="122.94" rx="3.66" ry="3.66" transform="translate(-112.96 397.99) rotate(-45)"/>
+  <rect class="cls-5" x="439.71" y="249.17" width="17.87" height="122.94" rx="3.66" ry="3.66" transform="translate(-88.26 408.22) rotate(-45)"/>
+  <rect class="cls-5" x="564.86" y="124.02" width="17.87" height="122.94" rx="3.66" ry="3.66" transform="translate(36.9 460.06) rotate(-45)"/>
+  <rect class="cls-5" x="589.55" y="99.33" width="17.87" height="122.94" rx="3.66" ry="3.66" transform="translate(61.59 470.29) rotate(-45)"/>
+  <rect class="cls-5" x="615.04" y="73.84" width="17.87" height="122.94" rx="3.66" ry="3.66" transform="translate(87.08 480.85) rotate(-45)"/>
+  <path class="cls-5" d="m1014.09,178.8c-30.63-92.61-95.78-159.51-209.16-176.41-113.38-16.9-194.99,61.2-199.26,65.91-4.28,4.7-.86,9.83-.86,9.83,0,0,72.31,72.46,77.03,76.9,4.71,4.44,6.78,1.84,6.78,1.84,106-84.53,182.48,9.39,182.48,9.39,63.06,71.45,15.77,168.05-29.85,189.19-100.63,51.99-165.04-28.85-165.04-28.85,0,0-192.21-192.54-255.94-255.27C356.54,8.6,284.09,2.56,284.09,2.56,154.27-12.87,69.07,59.59,27.81,131.37c-41.26,71.78-58.03,245.54,106.67,337.12,168.39,79.5,284.31-41.58,287.03-43.82,2.72-2.24-1.28-4.79-1.28-4.79l-82.12-81.65c-3.5-1.08-7.03,3.84-7.03,3.84-52.9,48.89-124.86,24.77-124.86,24.77-112.05-45.38-96.31-160.67-47.23-208.36,95.84-85.66,180.57,4.17,180.57,4.17l257.43,257.43c81.49,84.27,211.13,100.47,311.61,36.58,100.47-63.9,136.12-185.26,105.49-277.86Zm-479.23,133.11l-8.59,8.59c-1.12,1.12-2.93,1.12-4.05,0l-82.89-82.89c-1.12-1.12-1.12-2.93,0-4.05l8.59-8.59c1.12-1.12,2.93-1.12,4.05,0l82.89,82.89c1.12,1.12,1.12,2.93,0,4.05Zm24.67-24.67l-8.59,8.59c-1.12,1.12-2.93,1.12-4.05,0l-82.89-82.89c-1.12-1.12-1.12-2.93,0-4.05l8.59-8.59c1.12-1.12,2.93-1.12,4.05,0l82.89,82.89c1.12,1.12,1.12,2.93,0,4.05Zm24.75-25.85l-8.59,8.59c-1.12,1.12-2.93,1.12-4.05,0l-82.89-82.89c-1.12-1.12-1.12-2.93,0-4.05l8.59-8.59c1.12-1.12,2.93-1.12,4.05,0l82.89,82.89c1.12,1.12,1.12,2.93,0,4.05Z"/>
+</svg>

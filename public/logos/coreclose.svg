@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" width="780" height="220" fill="none">
+  <title>CoreClose logo (monochrome, white)</title>
+  <g transform="translate(20,30) scale(0.3125)">
+    <path d="M 350.3 107.8 A 175.2 175.2 0 1 0 350.3 404.2" stroke="#ffffff" stroke-width="67.4" stroke-linecap="round" fill="none"/>
+    <path d="M 296.4 188.6 A 80.8 80.8 0 1 0 296.4 323.4" stroke="#ffffff" stroke-width="53.9" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="215" y="143" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="108" font-weight="700" letter-spacing="-2" fill="#ffffff">CoreClose</text>
+</svg>

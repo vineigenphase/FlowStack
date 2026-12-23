@@ -95,7 +95,7 @@ export async function LineExpansion(props: { org: string; lineKey: string; here:
           </nav>
           {shown.map((r, i) => (
             <div className="op" key={r.app.id}>
-              <AppLogo name={r.app.name} />
+              <AppLogo name={r.app.name} id={r.app.id} />
               <span className="n">
                 <b>{r.app.name}</b>
                 {r.inUse ? <span className="stt cov">You use this</span> : r.kind === "change" ? <span className="stt">Change</span> : null}

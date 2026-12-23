@@ -31,7 +31,7 @@ export async function AppPanelSlot({ org, appId, closeHref, lineKey }: { org: st
   return (
     <PanelShell label={a.name} closeHref={closeHref}>
       <div className="pn-h">
-        <AppLogo name={a.name} size="xl" />
+        <AppLogo name={a.name} id={a.id} size="xl" />
         <div className="pn-t">
           <h2>{a.name}</h2>
           <div className="pn-tags">

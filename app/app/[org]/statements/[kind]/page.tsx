@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireOrgReader } from "@/lib/auth/session";
 import { kpiView, statementView, trendLinesView } from "@/lib/read/views";
-import { planOf, canSee } from "@/lib/plan";
+import { planOf, canSee, redirectIfTrialEnded } from "@/lib/plan";
 import { devToolsOn, needsPersonLines } from "@/lib/dev/tools";
 import { day, gbp, gbpValue, hoursMonth, pct } from "@/lib/ui/format";
 import { AppLogo, LockIcon, StatusChip } from "@/components/ui/atoms";
@@ -50,6 +50,7 @@ export default async function StatementPage({ params, searchParams }: { params: 
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const plan = await planOf(org);
   const here = `/app/${org}/statements/${kind}`;
   const tabs = (
@@ -188,7 +189,7 @@ export default async function StatementPage({ params, searchParams }: { params: 
                         <span className={l.topApp && l.state === "flagged" ? "ap" : "ap m"}>
                           {l.state === "flagged" && l.topApp ? (
                             <>
-                              <AppLogo name={l.topApp.name} size="s" />
+                              <AppLogo name={l.topApp.name} id={l.topApp.id} size="s" />
                               <span>{l.topApp.name}</span>
                             </>
                           ) : l.state === "covered" && (l.handledBy || l.topApp) ? (
@@ -245,7 +246,7 @@ export default async function StatementPage({ params, searchParams }: { params: 
             {rail.length ? (
               rail.map((l) => (
                 <Link key={l.key} className="ri" href={`${here}?open=${encodeURIComponent(l.key)}#line-${encodeURIComponent(l.key)}`} scroll={false}>
-                  <AppLogo name={l.topApp!.name} />
+                  <AppLogo name={l.topApp!.name} id={l.topApp!.id} />
                   <span>
                     <b>{l.topApp!.name}</b>
                     <small>{l.name}</small>

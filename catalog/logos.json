@@ -1,0 +1,3129 @@
+{
+ "source": "Each app's Xero App Store listing logo (owner has permission to use them, 23 Dec 2026)",
+ "logos": {
+  "a2x": {
+   "file": "a2x.svg",
+   "color": "#2C2E8B"
+  },
+  "adfin": {
+   "file": "adfin.svg",
+   "color": "#084235"
+  },
+  "agicap": {
+   "file": "agicap.svg",
+   "color": "#316DF0"
+  },
+  "airwallex": {
+   "file": "airwallex.svg",
+   "color": "#FF4F42"
+  },
+  "approvalmax": {
+   "file": "approvalmax.svg",
+   "color": "#36CF8A"
+  },
+  "autoentry": {
+   "file": "autoentry.svg",
+   "color": "#000000"
+  },
+  "brightpay": {
+   "file": "brightpay.svg",
+   "color": "#e87e04"
+  },
+  "calxa": {
+   "file": "calxa.svg",
+   "color": "#F7941D"
+  },
+  "cashflowfrog": {
+   "file": "cash-flow-frog.svg",
+   "color": "#00906B"
+  },
+  "castaway": {
+   "file": "castaway-cloud.svg",
+   "color": "#0D3B5D"
+  },
+  "chargebee": {
+   "file": "chargebee.svg",
+   "color": "#FF7846"
+  },
+  "chartmogul": {
+   "file": "chartmogul-sync.svg",
+   "color": "#12324b"
+  },
+  "chaser": {
+   "file": "chaser.svg",
+   "color": "#ED683E"
+  },
+  "cin7": {
+   "file": "cin7-core.svg",
+   "color": "#5fc3a1"
+  },
+  "datarails": {
+   "file": "datarails.svg",
+   "color": "#0C142B"
+  },
+  "deel": {
+   "file": "deel.svg",
+   "color": "#0F147C"
+  },
+  "deputy": {
+   "file": "deputy.svg",
+   "color": "#33275e"
+  },
+  "dext": {
+   "file": "dext.svg",
+   "color": "#FF5A02"
+  },
+  "easymonthend": {
+   "file": "easy-month-end.svg",
+   "color": "#000000"
+  },
+  "employmenthero": {
+   "file": "employment-hero-payroll.svg",
+   "color": "#7622D7"
+  },
+  "eposnow": {
+   "file": "epos-now.svg",
+   "color": "#071323"
+  },
+  "expensify": {
+   "file": "expensify.svg",
+   "color": "#002E22"
+  },
+  "ezzybills": {
+   "file": "ezzybills.svg",
+   "color": "#25A0DA"
+  },
+  "fathom": {
+   "file": "fathom.svg",
+   "color": "#23DCB7"
+  },
+  "fergus": {
+   "file": "fergus.svg",
+   "color": "#0036D0"
+  },
+  "float": {
+   "file": "float-cashflow-forecasting.svg",
+   "color": "#0F0215"
+  },
+  "g_accon": {
+   "file": "g-accon-for-xero.svg",
+   "color": "#F1901B"
+  },
+  "gocardless": {
+   "file": "gocardless.svg",
+   "color": "#1C1B18"
+  },
+  "gojee": {
+   "file": "gojee.svg",
+   "color": "#12c357"
+  },
+  "harvest": {
+   "file": "harvest.svg",
+   "color": "#FA5D00"
+  },
+  "hubdoc": {
+   "file": "hubdoc.svg",
+   "color": "#015D91"
+  },
+  "joiin": {
+   "file": "joiin.svg",
+   "color": "#00A3E0"
+  },
+  "katana": {
+   "file": "katana-cloud-inventory.svg",
+   "color": "#092332"
+  },
+  "lightspeed": {
+   "file": "lightspeed-restaurant-k-series.svg",
+   "color": "#9E030A"
+  },
+  "lightyear": {
+   "file": "lightyear.svg",
+   "color": "#2e4f68"
+  },
+  "linkmybooks": {
+   "file": "link-my-books.svg",
+   "color": "#2d3958"
+  },
+  "marketman": {
+   "file": "marketman.svg",
+   "color": "#004445"
+  },
+  "maxio": {
+   "file": "maxio.svg",
+   "color": "#000000"
+  },
+  "modulr": {
+   "file": "modulr.svg",
+   "color": "#003056"
+  },
+  "paidnice": {
+   "file": "paidnice.svg",
+   "color": "#449b93"
+  },
+  "payhawk": {
+   "file": "payhawk.svg",
+   "color": "#143230"
+  },
+  "paypal": {
+   "file": "paypal.svg",
+   "color": "#003087"
+  },
+  "planday": {
+   "file": "planday.svg",
+   "color": "#199bd7"
+  },
+  "pleo": {
+   "file": "pleo.svg",
+   "color": "#FEB6FE"
+  },
+  "projectworks": {
+   "file": "projectworks.svg",
+   "color": "#11212D"
+  },
+  "ramp": {
+   "file": "ramp.svg",
+   "color": "#3D3D3D"
+  },
+  "revolut": {
+   "file": "revolut-business.svg",
+   "color": "#000000"
+  },
+  "rotaready": {
+   "file": "rotaready.png",
+   "color": "#0D51FF"
+  },
+  "scoro": {
+   "file": "scoro.svg",
+   "color": "#232D41"
+  },
+  "servicem8": {
+   "file": "servicem8.svg",
+   "color": "#7dc836"
+  },
+  "shopify": {
+   "file": "shopify.svg",
+   "color": "#96bf48"
+  },
+  "simpro": {
+   "file": "simpro.svg",
+   "color": "#002f87"
+  },
+  "soldo": {
+   "file": "soldo.svg",
+   "color": "#191919"
+  },
+  "spotlight": {
+   "file": "spotlight-reporting.svg",
+   "color": "#04255B"
+  },
+  "square": {
+   "file": "square.svg",
+   "color": "#565b62"
+  },
+  "staffology": {
+   "file": "staffology.svg",
+   "color": "#0077c8"
+  },
+  "stripe": {
+   "file": "stripe.svg",
+   "color": "#6772E5"
+  },
+  "sumup": {
+   "file": "sumup-payments-and-pos.svg",
+   "color": "#0F131A"
+  },
+  "syft": {
+   "file": "syft.svg",
+   "color": "#1b305f"
+  },
+  "telleroo": {
+   "file": "telleroo.svg",
+   "color": "#1f233b"
+  },
+  "tipalti": {
+   "file": "tipalti.svg",
+   "color": "#8194DD"
+  },
+  "tradify": {
+   "file": "tradify.svg",
+   "color": "#0085ff"
+  },
+  "unleashed": {
+   "file": "unleashed-software.svg",
+   "color": "#e51734"
+  },
+  "wise": {
+   "file": "wise-business.svg",
+   "color": "#163300"
+  },
+  "workflowmax": {
+   "file": "workflowmax.svg",
+   "color": "#63d994"
+  },
+  "workguru": {
+   "file": "workguru.svg",
+   "color": "#2B388F"
+  },
+  "xa-a2x": {
+   "file": "a2x.svg",
+   "color": "#2C2E8B"
+  },
+  "xa-abacumio-connector": {
+   "file": "abacumio-connector.svg",
+   "color": "#6E18F5"
+  },
+  "xa-abode": {
+   "file": "abode.svg",
+   "color": "#6fcaf2"
+  },
+  "xa-accelo": {
+   "file": "accelo.svg",
+   "color": "#041863"
+  },
+  "xa-accountingbi": {
+   "file": "accountingbi.svg",
+   "color": "#808080"
+  },
+  "xa-accountkit": {
+   "file": "accountkit.svg",
+   "color": "#02E3B3"
+  },
+  "xa-acterys": {
+   "file": "acterys.svg",
+   "color": "#00828c"
+  },
+  "xa-active-workpapers": {
+   "file": "active-workpapers.svg",
+   "color": "#000000"
+  },
+  "xa-adfin": {
+   "file": "adfin.svg",
+   "color": "#084235"
+  },
+  "xa-advisorli": {
+   "file": "advisorli.svg",
+   "color": "#000000"
+  },
+  "xa-aem-journaler": {
+   "file": "aem-journaler.svg",
+   "color": "#061B39"
+  },
+  "xa-ag-drive": {
+   "file": "ag-drive.svg",
+   "color": "#0430cf"
+  },
+  "xa-agicap": {
+   "file": "agicap.svg",
+   "color": "#316DF0"
+  },
+  "xa-agilico-verify": {
+   "file": "agilico-verify.svg",
+   "color": "#000431"
+  },
+  "xa-airpos": {
+   "file": "airpos.svg",
+   "color": "#00a0dd"
+  },
+  "xa-airpurchase": {
+   "file": "airpurchase.svg",
+   "color": "#FF4244"
+  },
+  "xa-airsquare": {
+   "file": "airsquare.svg",
+   "color": "#6080dc"
+  },
+  "xa-airwallex": {
+   "file": "airwallex.svg",
+   "color": "#FF4F42"
+  },
+  "xa-aleph": {
+   "file": "aleph.svg",
+   "color": "#000000"
+  },
+  "xa-allocat": {
+   "file": "allocat.svg",
+   "color": "#FF9A76"
+  },
+  "xa-amaka": {
+   "file": "amaka.svg",
+   "color": "#1FD076"
+  },
+  "xa-amaka-bills": {
+   "file": "amaka-bills.svg",
+   "color": "#008C83"
+  },
+  "xa-amlcc": {
+   "file": "amlcc.svg",
+   "color": "#0c202d"
+  },
+  "xa-analytics": {
+   "file": "analytics.svg",
+   "color": "#000000"
+  },
+  "xa-annature": {
+   "file": "annature.svg",
+   "color": "#2A0E3B"
+  },
+  "xa-anrok": {
+   "file": "anrok.svg",
+   "color": "#201A36"
+  },
+  "xa-appogee-hr": {
+   "file": "appogee-hr.svg",
+   "color": "#1674b4"
+  },
+  "xa-approvalmax": {
+   "file": "approvalmax.svg",
+   "color": "#36CF8A"
+  },
+  "xa-approvalmgr": {
+   "file": "approvalmgr.svg",
+   "color": "#1B1464"
+  },
+  "xa-approveit": {
+   "file": "approveit.svg",
+   "color": "#662DEF"
+  },
+  "xa-apptivo": {
+   "file": "apptivo.svg",
+   "color": "#1fade4"
+  },
+  "xa-appventory": {
+   "file": "appventory.svg",
+   "color": "#540443"
+  },
+  "xa-appy-pie-connect": {
+   "file": "appy-pie-connect.svg",
+   "color": "#02a49d"
+  },
+  "xa-apron": {
+   "file": "apron.svg",
+   "color": null
+  },
+  "xa-apxium": {
+   "file": "apxium.svg",
+   "color": "#ff8000"
+  },
+  "xa-archdesk-erp": {
+   "file": "archdesk-erp.svg",
+   "color": "#0A0706"
+  },
+  "xa-aroflo": {
+   "file": "aroflo.svg",
+   "color": "#13B5EA"
+  },
+  "xa-artifact-ai": {
+   "file": "artifact-ai.svg",
+   "color": "#0f325f"
+  },
+  "xa-ascora": {
+   "file": "ascora.svg",
+   "color": "#11acef"
+  },
+  "xa-assetaccountant": {
+   "file": "assetaccountant.svg",
+   "color": "#1689c2"
+  },
+  "xa-assetguru": {
+   "file": "assetguru.svg",
+   "color": "#2fc4d0"
+  },
+  "xa-assist": {
+   "file": "assist.svg",
+   "color": "#252934"
+  },
+  "xa-atoa-instant-bank-pay": {
+   "file": "atoa-instant-bank-pay.svg",
+   "color": "#E42646"
+  },
+  "xa-atto": {
+   "file": "atto.svg",
+   "color": "#00B9CB"
+  },
+  "xa-autoentry": {
+   "file": "autoentry.svg",
+   "color": "#000000"
+  },
+  "xa-autogold": {
+   "file": "autogold.svg",
+   "color": "#edc82f"
+  },
+  "xa-autohive": {
+   "file": "autohive.svg",
+   "color": "#FFDF2A"
+  },
+  "xa-avaza": {
+   "file": "avaza.svg",
+   "color": "#2F9AEA"
+  },
+  "xa-b2b-wave": {
+   "file": "b2b-wave.svg",
+   "color": "#2CC0D4"
+  },
+  "xa-backupmybooks": {
+   "file": "backupmybooks.svg",
+   "color": "#DD2366"
+  },
+  "xa-bamboohr-payroll": {
+   "file": "bamboohr-payroll.svg",
+   "color": "#64B100"
+  },
+  "xa-basecom": {
+   "file": "basecom.svg",
+   "color": "#2F7DFF"
+  },
+  "xa-batch2sepa": {
+   "file": "batch2sepa.svg",
+   "color": "#ed174b"
+  },
+  "xa-batchly": {
+   "file": "batchly.svg",
+   "color": "#A288F8"
+  },
+  "xa-batchpay": {
+   "file": "batchpay.svg",
+   "color": "#44C7F4"
+  },
+  "xa-beacon": {
+   "file": "beacon.svg",
+   "color": "#012B3A"
+  },
+  "xa-beanbox": {
+   "file": "beanbox.svg",
+   "color": "#21BA6E"
+  },
+  "xa-bedful-booking-system": {
+   "file": "bedful-booking-system.svg",
+   "color": "#41a5ff"
+  },
+  "xa-beds24-channel-manager-pms": {
+   "file": "beds24-channel-manager-pms.svg",
+   "color": "#019cde"
+  },
+  "xa-bi4cloud": {
+   "file": "bi4cloud.svg",
+   "color": "#1b6eb1"
+  },
+  "xa-billbjorn": {
+   "file": "billbjorn.svg",
+   "color": "#4285f4"
+  },
+  "xa-billdu": {
+   "file": "billdu.svg",
+   "color": "#0028F2"
+  },
+  "xa-billfront": {
+   "file": "billfront.svg",
+   "color": "#086DFF"
+  },
+  "xa-billingbooth-one": {
+   "file": "billingbooth-one.svg",
+   "color": "#cc00ca"
+  },
+  "xa-bitwave": {
+   "file": "bitwave.svg",
+   "color": "#08ABFF"
+  },
+  "xa-bold-commerce": {
+   "file": "bold-commerce.svg",
+   "color": "#df3626"
+  },
+  "xa-boma": {
+   "file": "boma.svg",
+   "color": "#44a0ff"
+  },
+  "xa-bookkeepcom": {
+   "file": "bookkeepcom.svg",
+   "color": "#009BDF"
+  },
+  "xa-booqable": {
+   "file": "booqable.svg",
+   "color": "#000000"
+  },
+  "xa-boostsync-for-clickup": {
+   "file": "boostsync-for-clickup.svg",
+   "color": "#4663DB"
+  },
+  "xa-bourn": {
+   "file": "bourn.svg",
+   "color": "#1b00a0"
+  },
+  "xa-boxkitebackup": {
+   "file": "boxkitebackup.svg",
+   "color": "#63ADF2"
+  },
+  "xa-breadwinner": {
+   "file": "breadwinner.svg",
+   "color": "#0f9bd7"
+  },
+  "xa-breathe": {
+   "file": "breathe.svg",
+   "color": "#1370ED"
+  },
+  "xa-breezing": {
+   "file": "breezing.svg",
+   "color": null
+  },
+  "xa-brewman": {
+   "file": "brewman.svg",
+   "color": "#002e5d"
+  },
+  "xa-bricks-and-agent": {
+   "file": "bricks-and-agent.svg",
+   "color": "#eb4c4b"
+  },
+  "xa-brieff": {
+   "file": "brieff.svg",
+   "color": "#23346F"
+  },
+  "xa-brightanalytics": {
+   "file": "brightanalytics.svg",
+   "color": "#143278"
+  },
+  "xa-brightmanager": {
+   "file": "brightmanager.svg",
+   "color": "#009d48"
+  },
+  "xa-brightpay": {
+   "file": "brightpay.svg",
+   "color": "#e87e04"
+  },
+  "xa-britebiz": {
+   "file": "britebiz.svg",
+   "color": "#2BA9C2"
+  },
+  "xa-brixx": {
+   "file": "brixx.svg",
+   "color": "#f96531"
+  },
+  "xa-buddy": {
+   "file": "buddy.svg",
+   "color": "#ea611c"
+  },
+  "xa-budget-consolidator": {
+   "file": "budget-consolidator.svg",
+   "color": "#37715D"
+  },
+  "xa-buildern": {
+   "file": "buildern.svg",
+   "color": "#2855FF"
+  },
+  "xa-buildzilla": {
+   "file": "buildzilla.svg",
+   "color": "#fe5618"
+  },
+  "xa-bulk-contact-manager": {
+   "file": "bulk-contact-manager.svg",
+   "color": "#0F6E63"
+  },
+  "xa-business-importer": {
+   "file": "business-importer.svg",
+   "color": "#428bca"
+  },
+  "xa-business-pilot-crm": {
+   "file": "business-pilot-crm.svg",
+   "color": "#529f99"
+  },
+  "xa-bustle": {
+   "file": "bustle.svg",
+   "color": "#2748F2"
+  },
+  "xa-caax": {
+   "file": "caax.svg",
+   "color": "#73c800"
+  },
+  "xa-cafe": {
+   "file": "cafe.svg",
+   "color": "#11034c"
+  },
+  "xa-calxa": {
+   "file": "calxa.svg",
+   "color": "#F7941D"
+  },
+  "xa-capsule-crm": {
+   "file": "capsule-crm.svg",
+   "color": "#453dd8"
+  },
+  "xa-capture-expense": {
+   "file": "capture-expense.svg",
+   "color": "#1c9c94"
+  },
+  "xa-carboninvoice": {
+   "file": "carboninvoice.svg",
+   "color": null
+  },
+  "xa-carry-the-one": {
+   "file": "carry-the-one.svg",
+   "color": "#73BDE9"
+  },
+  "xa-cas360": {
+   "file": "cas360.svg",
+   "color": "#75A501"
+  },
+  "xa-cash-flow-frog": {
+   "file": "cash-flow-frog.svg",
+   "color": "#00906B"
+  },
+  "xa-castaway-cloud": {
+   "file": "castaway-cloud.svg",
+   "color": "#0D3B5D"
+  },
+  "xa-causal": {
+   "file": "causal.svg",
+   "color": "#1D75DD"
+  },
+  "xa-caxton-wallet-sync": {
+   "file": "caxton-wallet-sync.svg",
+   "color": "#d52027"
+  },
+  "xa-cdata-connector": {
+   "file": "cdata-connector.svg",
+   "color": "#00A0FF"
+  },
+  "xa-ces-touch": {
+   "file": "ces-touch.svg",
+   "color": "#3c78d8"
+  },
+  "xa-chargebee": {
+   "file": "chargebee.svg",
+   "color": "#FF7846"
+  },
+  "xa-chargeover": {
+   "file": "chargeover.svg",
+   "color": "#2C439B"
+  },
+  "xa-charliehr": {
+   "file": "charliehr.svg",
+   "color": "#111128"
+  },
+  "xa-chartmogul-sync": {
+   "file": "chartmogul-sync.svg",
+   "color": "#12324b"
+  },
+  "xa-chaser": {
+   "file": "chaser.svg",
+   "color": "#ED683E"
+  },
+  "xa-chazy": {
+   "file": "chazy.svg",
+   "color": "#000000"
+  },
+  "xa-checkeeper": {
+   "file": "checkeeper.svg",
+   "color": "#244FE9"
+  },
+  "xa-checkfront": {
+   "file": "checkfront.svg",
+   "color": "#1c8bcb"
+  },
+  "xa-cheetah": {
+   "file": "cheetah.svg",
+   "color": "#fac975"
+  },
+  "xa-chidesk": {
+   "file": "chidesk.svg",
+   "color": "#0072c6"
+  },
+  "xa-cin7-core": {
+   "file": "cin7-core.svg",
+   "color": "#5fc3a1"
+  },
+  "xa-cin7-omni": {
+   "file": "cin7-omni.svg",
+   "color": "#002EFF"
+  },
+  "xa-circlr": {
+   "file": "circlr.svg",
+   "color": "#043D39"
+  },
+  "xa-citrus-lime-cloud-pos": {
+   "file": "citrus-lime-cloud-pos.png",
+   "color": "#323E48"
+  },
+  "xa-clarity-go": {
+   "file": "clarity-go.svg",
+   "color": "#ff5d01"
+  },
+  "xa-clarity-hq": {
+   "file": "clarity-hq.svg",
+   "color": "#003F6E"
+  },
+  "xa-cleancloud-dry-cleaning-and-laundry": {
+   "file": "cleancloud-dry-cleaning-and-laundry.svg",
+   "color": "#00AEFC"
+  },
+  "xa-clear-course": {
+   "file": "clear-course.svg",
+   "color": "#26B5E3"
+  },
+  "xa-clearspend-ai": {
+   "file": "clearspend-ai.svg",
+   "color": "#3B3B4F"
+  },
+  "xa-clickpos": {
+   "file": "clickpos.svg",
+   "color": "#3864A6"
+  },
+  "xa-client-hub": {
+   "file": "client-hub.svg",
+   "color": "#0075ff"
+  },
+  "xa-client-insight": {
+   "file": "client-insight.svg",
+   "color": "#0022a5"
+  },
+  "xa-climate-zero": {
+   "file": "climate-zero.svg",
+   "color": "#007CA5"
+  },
+  "xa-clio": {
+   "file": "clio.svg",
+   "color": "#0172bd"
+  },
+  "xa-clockwork-ai": {
+   "file": "clockwork-ai.svg",
+   "color": "#44cec1"
+  },
+  "xa-cloud-depot": {
+   "file": "cloud-depot.svg",
+   "color": "#00aeef"
+  },
+  "xa-cloudfuse": {
+   "file": "cloudfuse.svg",
+   "color": "#080808"
+  },
+  "xa-cloudify": {
+   "file": "cloudify.svg",
+   "color": "#2c91e3"
+  },
+  "xa-clubright": {
+   "file": "clubright.svg",
+   "color": "#e95a0c"
+  },
+  "xa-cmap": {
+   "file": "cmap.svg",
+   "color": "#0087d1"
+  },
+  "xa-coho-property-management": {
+   "file": "coho-property-management.svg",
+   "color": "#293B5B"
+  },
+  "xa-collectsio": {
+   "file": "collectsio.svg",
+   "color": "#000080"
+  },
+  "xa-commusoft": {
+   "file": "commusoft.svg",
+   "color": "#F58634"
+  },
+  "xa-compare-your-footprint": {
+   "file": "compare-your-footprint.svg",
+   "color": "#130834"
+  },
+  "xa-compleat": {
+   "file": "compleat.svg",
+   "color": "#00B09D"
+  },
+  "xa-cone": {
+   "file": "cone.svg",
+   "color": "#AAA000"
+  },
+  "xa-connecteam": {
+   "file": "connecteam.svg",
+   "color": "#2998ff"
+  },
+  "xa-connectorly": {
+   "file": "connectorly.svg",
+   "color": "#13224D"
+  },
+  "xa-connectorly-for-powerbi": {
+   "file": "connectorly-for-powerbi.svg",
+   "color": "#13224D"
+  },
+  "xa-constant-contact": {
+   "file": "constant-contact.svg",
+   "color": "#1856ed"
+  },
+  "xa-construction-manager": {
+   "file": "construction-manager.svg",
+   "color": "#007f64"
+  },
+  "xa-constructionclock": {
+   "file": "constructionclock.svg",
+   "color": "#243D42"
+  },
+  "xa-content-snare": {
+   "file": "content-snare.svg",
+   "color": "#703dc1"
+  },
+  "xa-controlc": {
+   "file": "controlc.svg",
+   "color": "#c72030"
+  },
+  "xa-coreclose": {
+   "file": "coreclose.svg",
+   "color": "#4f46e5"
+  },
+  "xa-coreloops": {
+   "file": "coreloops.svg",
+   "color": "#057adf"
+  },
+  "xa-corpay-one": {
+   "file": "corpay-one.svg",
+   "color": "#00B5E2"
+  },
+  "xa-costtracker": {
+   "file": "costtracker.svg",
+   "color": "#1e3667"
+  },
+  "xa-couplerio": {
+   "file": "couplerio.svg",
+   "color": "#0078A0"
+  },
+  "xa-cradle-for-accountants": {
+   "file": "cradle-for-accountants.svg",
+   "color": "#240D50"
+  },
+  "xa-credec": {
+   "file": "credec.svg",
+   "color": "#00A6D6"
+  },
+  "xa-creditorwatch-collect": {
+   "file": "creditorwatch-collect.svg",
+   "color": "#d20e35"
+  },
+  "xa-crezco": {
+   "file": "crezco.svg",
+   "color": "#2A6355"
+  },
+  "xa-cryptio": {
+   "file": "cryptio.svg",
+   "color": "#08343c"
+  },
+  "xa-cryptoworth": {
+   "file": "cryptoworth.svg",
+   "color": "#1e7dff"
+  },
+  "xa-cube": {
+   "file": "cube.svg",
+   "color": "#163D83"
+  },
+  "xa-current-rms": {
+   "file": "current-rms.svg",
+   "color": "#94c442"
+  },
+  "xa-dante": {
+   "file": "dante.svg",
+   "color": "#00a098"
+  },
+  "xa-data-fetcher": {
+   "file": "data-fetcher.svg",
+   "color": "#7A6BEB"
+  },
+  "xa-data-sync-by-hubspot": {
+   "file": "data-sync-by-hubspot.svg",
+   "color": "#FF7A59"
+  },
+  "xa-datagate": {
+   "file": "datagate.svg",
+   "color": "#0087C5"
+  },
+  "xa-datamolino": {
+   "file": "datamolino.svg",
+   "color": "#cc535c"
+  },
+  "xa-datarails": {
+   "file": "datarails.svg",
+   "color": "#0C142B"
+  },
+  "xa-dayfive": {
+   "file": "dayfive.svg",
+   "color": "#E91E63"
+  },
+  "xa-deel": {
+   "file": "deel.svg",
+   "color": "#0F147C"
+  },
+  "xa-dentally": {
+   "file": "dentally.svg",
+   "color": "#0071eb"
+  },
+  "xa-deputy": {
+   "file": "deputy.svg",
+   "color": "#33275e"
+  },
+  "xa-derive": {
+   "file": "derive.svg",
+   "color": "#365449"
+  },
+  "xa-dext": {
+   "file": "dext.svg",
+   "color": "#FF5A02"
+  },
+  "xa-dext-commerce": {
+   "file": "dext-commerce.svg",
+   "color": "#FF5A02"
+  },
+  "xa-dext-precision": {
+   "file": "dext-precision.svg",
+   "color": "#FF5A02"
+  },
+  "xa-digintu": {
+   "file": "digintu.svg",
+   "color": "#9B51E0"
+  },
+  "xa-docuclipper": {
+   "file": "docuclipper.svg",
+   "color": "#3F6AD8"
+  },
+  "xa-dokka": {
+   "file": "dokka.svg",
+   "color": "#002B55"
+  },
+  "xa-double": {
+   "file": "double.svg",
+   "color": "#574feb"
+  },
+  "xa-draftworx": {
+   "file": "draftworx.svg",
+   "color": "#55b2e9"
+  },
+  "xa-drivetrain": {
+   "file": "drivetrain.svg",
+   "color": "#0d0968"
+  },
+  "xa-drum": {
+   "file": "drum.svg",
+   "color": "#3185fc"
+  },
+  "xa-dryrun": {
+   "file": "dryrun.svg",
+   "color": "#242c2f"
+  },
+  "xa-dubsado": {
+   "file": "dubsado.svg",
+   "color": "#0E2458"
+  },
+  "xa-dytto": {
+   "file": "dytto.svg",
+   "color": "#18181B"
+  },
+  "xa-easy-insight": {
+   "file": "easy-insight.svg",
+   "color": "#B7141D"
+  },
+  "xa-easy-month-end": {
+   "file": "easy-month-end.svg",
+   "color": "#000000"
+  },
+  "xa-easyaccrue": {
+   "file": "easyaccrue.svg",
+   "color": "#25408f"
+  },
+  "xa-easycsv": {
+   "file": "easycsv.svg",
+   "color": "#92CB99"
+  },
+  "xa-easyinterest": {
+   "file": "easyinterest.svg",
+   "color": "#f17a2a"
+  },
+  "xa-eazy-costing": {
+   "file": "eazy-costing.svg",
+   "color": "#179B99"
+  },
+  "xa-eazycollect": {
+   "file": "eazycollect.svg",
+   "color": "#0164A5"
+  },
+  "xa-ebg-linnworks-adaptor": {
+   "file": "ebg-linnworks-adaptor.svg",
+   "color": "#0788c8"
+  },
+  "xa-ecohedge-express": {
+   "file": "ecohedge-express.svg",
+   "color": "#111827"
+  },
+  "xa-ecomledger": {
+   "file": "ecomledger.svg",
+   "color": "#420338"
+  },
+  "xa-emasphere": {
+   "file": "emasphere.svg",
+   "color": "#025659"
+  },
+  "xa-emerge-app": {
+   "file": "emerge-app.svg",
+   "color": "#48B6E4"
+  },
+  "xa-employment-hero": {
+   "file": "employment-hero.svg",
+   "color": "#7622D7"
+  },
+  "xa-employment-hero-payroll": {
+   "file": "employment-hero-payroll.svg",
+   "color": "#7622D7"
+  },
+  "xa-empowerrd": {
+   "file": "empowerrd.svg",
+   "color": "#011d32"
+  },
+  "xa-enrolmy": {
+   "file": "enrolmy.svg",
+   "color": "#5836CB"
+  },
+  "xa-entryrocket": {
+   "file": "entryrocket.svg",
+   "color": "#4B4B48"
+  },
+  "xa-envisionbx": {
+   "file": "envisionbx.svg",
+   "color": "#00B5E2"
+  },
+  "xa-envoice": {
+   "file": "envoice.svg",
+   "color": "#3AC060"
+  },
+  "xa-envy-analytics": {
+   "file": "envy-analytics.svg",
+   "color": "#198754"
+  },
+  "xa-epos-now": {
+   "file": "epos-now.svg",
+   "color": "#071323"
+  },
+  "xa-etsy": {
+   "file": "etsy.svg",
+   "color": "#F45800"
+  },
+  "xa-evalue8": {
+   "file": "evalue8.svg",
+   "color": "#2AB392"
+  },
+  "xa-eviivo-suite": {
+   "file": "eviivo-suite.svg",
+   "color": "#808080"
+  },
+  "xa-evolution-fms": {
+   "file": "evolution-fms.svg",
+   "color": "#066E3D"
+  },
+  "xa-evopos": {
+   "file": "evopos.svg",
+   "color": "#303030"
+  },
+  "xa-eworks-manager": {
+   "file": "eworks-manager.svg",
+   "color": "#3088c9"
+  },
+  "xa-exconnect": {
+   "file": "exconnect.svg",
+   "color": "#5650af"
+  },
+  "xa-exl-cloud-by-xlc": {
+   "file": "exl-cloud-by-xlc.svg",
+   "color": "#1D6F42"
+  },
+  "xa-expandly": {
+   "file": "expandly.svg",
+   "color": "#000000"
+  },
+  "xa-expend": {
+   "file": "expend.svg",
+   "color": "#00BED2"
+  },
+  "xa-expensein": {
+   "file": "expensein.svg",
+   "color": "#EE5456"
+  },
+  "xa-expenseondemand": {
+   "file": "expenseondemand.png",
+   "color": "#26BBED"
+  },
+  "xa-expensify": {
+   "file": "expensify.svg",
+   "color": "#002E22"
+  },
+  "xa-ezycollect": {
+   "file": "ezycollect.svg",
+   "color": "#FF5A28"
+  },
+  "xa-ezzybills": {
+   "file": "ezzybills.svg",
+   "color": "#25A0DA"
+  },
+  "xa-factory": {
+   "file": "factory.svg",
+   "color": "#190041"
+  },
+  "xa-fastpay": {
+   "file": "fastpay.svg",
+   "color": "#0e76bc"
+  },
+  "xa-fathom": {
+   "file": "fathom.svg",
+   "color": "#23DCB7"
+  },
+  "xa-fena-toolkit": {
+   "file": "fena-toolkit.svg",
+   "color": "#13273f"
+  },
+  "xa-fergus": {
+   "file": "fergus.svg",
+   "color": "#0036D0"
+  },
+  "xa-field-ascend": {
+   "file": "field-ascend.svg",
+   "color": "#2563eb"
+  },
+  "xa-fieldinsight": {
+   "file": "fieldinsight.svg",
+   "color": "#FF7A53"
+  },
+  "xa-fieldmotion": {
+   "file": "fieldmotion.svg",
+   "color": "#65a701"
+  },
+  "xa-figured": {
+   "file": "figured.svg",
+   "color": "#102c58"
+  },
+  "xa-fileai": {
+   "file": "fileai.svg",
+   "color": "#000000"
+  },
+  "xa-finnex-ai-assistant": {
+   "file": "finnex-ai-assistant.svg",
+   "color": "#1E88E5"
+  },
+  "xa-finsit": {
+   "file": "finsit.svg",
+   "color": "#007AC3"
+  },
+  "xa-fishbowl-manufacturing-and-warehouse": {
+   "file": "fishbowl-manufacturing-and-warehouse.svg",
+   "color": "#052ef0"
+  },
+  "xa-flex-catering": {
+   "file": "flex-catering.svg",
+   "color": "#30ade0"
+  },
+  "xa-flex-financial-reporting": {
+   "file": "flex-financial-reporting.svg",
+   "color": "#343a40"
+  },
+  "xa-flexearn": {
+   "file": "flexearn.svg",
+   "color": "#3A1270"
+  },
+  "xa-float-cashflow-forecasting": {
+   "file": "float-cashflow-forecasting.svg",
+   "color": "#0F0215"
+  },
+  "xa-floqast": {
+   "file": "floqast.svg",
+   "color": "#62ce23"
+  },
+  "xa-flow": {
+   "file": "flow.svg",
+   "color": "#000000"
+  },
+  "xa-flowlens": {
+   "file": "flowlens.svg",
+   "color": "#D20A11"
+  },
+  "xa-flowrev": {
+   "file": "flowrev.svg",
+   "color": "#3a84db"
+  },
+  "xa-fluenccy": {
+   "file": "fluenccy.svg",
+   "color": "#08A86A"
+  },
+  "xa-foodrazor": {
+   "file": "foodrazor.svg",
+   "color": "#FF6900"
+  },
+  "xa-fooman-connect": {
+   "file": "fooman-connect.svg",
+   "color": "#fac400"
+  },
+  "xa-forecastr": {
+   "file": "forecastr.svg",
+   "color": "#00cd93"
+  },
+  "xa-formitize": {
+   "file": "formitize.svg",
+   "color": "#009ee2"
+  },
+  "xa-fourfourfive": {
+   "file": "fourfourfive.svg",
+   "color": "#000000"
+  },
+  "xa-franchiseops": {
+   "file": "franchiseops.svg",
+   "color": "#354462"
+  },
+  "xa-francis": {
+   "file": "francis.svg",
+   "color": "#1b1b1b"
+  },
+  "xa-fresh-projects": {
+   "file": "fresh-projects.svg",
+   "color": "#01474c"
+  },
+  "xa-fresho": {
+   "file": "fresho.svg",
+   "color": "#009A44"
+  },
+  "xa-freshpay": {
+   "file": "freshpay.svg",
+   "color": "#161441"
+  },
+  "xa-friendly-manager": {
+   "file": "friendly-manager.svg",
+   "color": "#1e2157"
+  },
+  "xa-fumopay": {
+   "file": "fumopay.svg",
+   "color": "#eb6824"
+  },
+  "xa-fusesign": {
+   "file": "fusesign.svg",
+   "color": "#3AA54C"
+  },
+  "xa-futrli": {
+   "file": "futrli.svg",
+   "color": "#000000"
+  },
+  "xa-fyi": {
+   "file": "fyi.svg",
+   "color": "#214D74"
+  },
+  "xa-g-accon-for-xero": {
+   "file": "g-accon-for-xero.svg",
+   "color": "#F1901B"
+  },
+  "xa-garfield": {
+   "file": "garfield.svg",
+   "color": "#72CCA6"
+  },
+  "xa-gas-engineer-software": {
+   "file": "gas-engineer-software.svg",
+   "color": "#133C6C"
+  },
+  "xa-generatetax": {
+   "file": "generatetax.svg",
+   "color": "#41AAAF"
+  },
+  "xa-gennaiio": {
+   "file": "gennaiio.svg",
+   "color": "#5D45FD"
+  },
+  "xa-getpaid": {
+   "file": "getpaid.svg",
+   "color": "#426D81"
+  },
+  "xa-gini": {
+   "file": "gini.svg",
+   "color": "#8A81FC"
+  },
+  "xa-glue-up": {
+   "file": "glue-up.svg",
+   "color": "#0C63FE"
+  },
+  "xa-gocardless": {
+   "file": "gocardless.svg",
+   "color": "#1C1B18"
+  },
+  "xa-gojee": {
+   "file": "gojee.svg",
+   "color": "#12c357"
+  },
+  "xa-goproposal": {
+   "file": "goproposal.svg",
+   "color": "#008347"
+  },
+  "xa-greenly": {
+   "file": "greenly.svg",
+   "color": "#07503E"
+  },
+  "xa-groundplan": {
+   "file": "groundplan.svg",
+   "color": "#3037f8"
+  },
+  "xa-halopsa": {
+   "file": "halopsa.png",
+   "color": "#F8384B"
+  },
+  "xa-hammock": {
+   "file": "hammock.svg",
+   "color": "#6629E7"
+  },
+  "xa-harvest": {
+   "file": "harvest.svg",
+   "color": "#FA5D00"
+  },
+  "xa-hedgeflows": {
+   "file": "hedgeflows.svg",
+   "color": "#1CBD85"
+  },
+  "xa-hello-cashflow": {
+   "file": "hello-cashflow.svg",
+   "color": "#0C0341"
+  },
+  "xa-hello-club": {
+   "file": "hello-club.svg",
+   "color": "#19a083"
+  },
+  "xa-hi-bob-connector": {
+   "file": "hi-bob-connector.svg",
+   "color": "#e42c50"
+  },
+  "xa-hike-pos": {
+   "file": "hike-pos.svg",
+   "color": "#35bdb9"
+  },
+  "xa-hirehop-equipment-rental-software": {
+   "file": "hirehop-equipment-rental-software.svg",
+   "color": "#0c3368"
+  },
+  "xa-hoopscrm": {
+   "file": "hoopscrm.svg",
+   "color": "#00ccf0"
+  },
+  "xa-houzz-pro": {
+   "file": "houzz-pro.svg",
+   "color": "#0066C3"
+  },
+  "xa-hr-partner": {
+   "file": "hr-partner.svg",
+   "color": "#7277ef"
+  },
+  "xa-hubdoc": {
+   "file": "hubdoc.svg",
+   "color": "#015D91"
+  },
+  "xa-hydr": {
+   "file": "hydr.svg",
+   "color": "#1c0066"
+  },
+  "xa-i-mve": {
+   "file": "i-mve.svg",
+   "color": "#0016FF"
+  },
+  "xa-identitycheck": {
+   "file": "identitycheck.svg",
+   "color": "#8C66F2"
+  },
+  "xa-idu": {
+   "file": "idu.svg",
+   "color": "#BEE5F7"
+  },
+  "xa-ignition": {
+   "file": "ignition.svg",
+   "color": "#00504B"
+  },
+  "xa-ilglu": {
+   "file": "ilglu.svg",
+   "color": "#585BE8"
+  },
+  "xa-inbound-accounts": {
+   "file": "inbound-accounts.svg",
+   "color": "#f6653c"
+  },
+  "xa-inflow-inventory": {
+   "file": "inflow-inventory.svg",
+   "color": "#E38B26"
+  },
+  "xa-infoodle": {
+   "file": "infoodle.svg",
+   "color": "#20b6ac"
+  },
+  "xa-insightly-crm": {
+   "file": "insightly-crm.svg",
+   "color": "#f1591d"
+  },
+  "xa-installerpro": {
+   "file": "installerpro.svg",
+   "color": "#000000"
+  },
+  "xa-integrabalanceai": {
+   "file": "integrabalanceai.svg",
+   "color": "#534BB6"
+  },
+  "xa-intellibook": {
+   "file": "intellibook.svg",
+   "color": "#FF6A00"
+  },
+  "xa-intelligentgolf": {
+   "file": "intelligentgolf.svg",
+   "color": "#96b542"
+  },
+  "xa-inview": {
+   "file": "inview.svg",
+   "color": "#6051e6"
+  },
+  "xa-invoice-stack-for-hubspot": {
+   "file": "invoice-stack-for-hubspot.svg",
+   "color": "#0066FF"
+  },
+  "xa-invoice2go": {
+   "file": "invoice2go.svg",
+   "color": "#00DD8D"
+  },
+  "xa-iris-accounts-production": {
+   "file": "iris-accounts-production.svg",
+   "color": "#24303B"
+  },
+  "xa-itrade": {
+   "file": "itrade.svg",
+   "color": "#62ae37"
+  },
+  "xa-iwocapay": {
+   "file": "iwocapay.svg",
+   "color": "#FB534A"
+  },
+  "xa-jazoodle": {
+   "file": "jazoodle.svg",
+   "color": "#F7A400"
+  },
+  "xa-jebra": {
+   "file": "jebra.svg",
+   "color": "#0c5538"
+  },
+  "xa-jibble": {
+   "file": "jibble.svg",
+   "color": "#FF6603"
+  },
+  "xa-jivrus-data-studio-connector": {
+   "file": "jivrus-data-studio-connector.svg",
+   "color": "#df8505"
+  },
+  "xa-jobadder": {
+   "file": "jobadder.svg",
+   "color": "#1C7ED6"
+  },
+  "xa-jobber": {
+   "file": "jobber.svg",
+   "color": "#012939"
+  },
+  "xa-jobflow": {
+   "file": "jobflow.svg",
+   "color": "#39B54A"
+  },
+  "xa-joiin": {
+   "file": "joiin.svg",
+   "color": "#00A3E0"
+  },
+  "xa-juice": {
+   "file": "juice.svg",
+   "color": "#fc4f0f"
+  },
+  "xa-karbon": {
+   "file": "karbon.svg",
+   "color": "#000000"
+  },
+  "xa-katana-cloud-inventory": {
+   "file": "katana-cloud-inventory.svg",
+   "color": "#092332"
+  },
+  "xa-kikin": {
+   "file": "kikin.svg",
+   "color": "#132214"
+  },
+  "xa-kim": {
+   "file": "kim.svg",
+   "color": "#F5BF19"
+  },
+  "xa-klipboard": {
+   "file": "klipboard.svg",
+   "color": "#33195B"
+  },
+  "xa-klipfolio-dashboard": {
+   "file": "klipfolio-dashboard.svg",
+   "color": "#E92524"
+  },
+  "xa-kolleno": {
+   "file": "kolleno.svg",
+   "color": "#1B2B79"
+  },
+  "xa-konsolidator---financial-consolidation--reporting": {
+   "file": "konsolidator---financial-consolidation--reporting.svg",
+   "color": "#10137e"
+  },
+  "xa-konsolidator-financial-consolidation-reporting": {
+   "file": "konsolidator---financial-consolidation--reporting.svg",
+   "color": "#10137e"
+  },
+  "xa-kudwa": {
+   "file": "kudwa.svg",
+   "color": "#B09280"
+  },
+  "xa-labelconnector": {
+   "file": "labelconnector.svg",
+   "color": "#5d83bd"
+  },
+  "xa-landlord-studio": {
+   "file": "landlord-studio.svg",
+   "color": "#2272E2"
+  },
+  "xa-landlord-vision": {
+   "file": "landlord-vision.svg",
+   "color": "#2AA36F"
+  },
+  "xa-leavecal-by-finlert": {
+   "file": "leavecal-by-finlert.svg",
+   "color": "#0D1D6D"
+  },
+  "xa-lemonbooking": {
+   "file": "lemonbooking.svg",
+   "color": "#FFD60A"
+  },
+  "xa-lightspeed-kounta-pos": {
+   "file": "lightspeed-kounta-pos.svg",
+   "color": "#FF800A"
+  },
+  "xa-lightspeed-restaurant-k-series": {
+   "file": "lightspeed-restaurant-k-series.svg",
+   "color": "#9E030A"
+  },
+  "xa-lightspeed-retail-pos-x-series": {
+   "file": "lightspeed-retail-pos-x-series.svg",
+   "color": null
+  },
+  "xa-lightyear": {
+   "file": "lightyear.svg",
+   "color": "#2e4f68"
+  },
+  "xa-link": {
+   "file": "link.svg",
+   "color": "#393838"
+  },
+  "xa-link-my-books": {
+   "file": "link-my-books.svg",
+   "color": "#2d3958"
+  },
+  "xa-linnworks-xero-connector-synctools": {
+   "file": "linnworks-xero-connector-synctools.svg",
+   "color": "#1C76A9"
+  },
+  "xa-livecostscom": {
+   "file": "livecostscom.svg",
+   "color": "#5091e7"
+  },
+  "xa-liveplan": {
+   "file": "liveplan.svg",
+   "color": "#202D41"
+  },
+  "xa-loaded": {
+   "file": "loaded.svg",
+   "color": "#eddbb7"
+  },
+  "xa-loc8": {
+   "file": "loc8.svg",
+   "color": "#f04e23"
+  },
+  "xa-logicglue": {
+   "file": "logicglue.svg",
+   "color": "#47638e"
+  },
+  "xa-london--zurich": {
+   "file": "london--zurich.svg",
+   "color": "#00152f"
+  },
+  "xa-london-zurich": {
+   "file": "london--zurich.svg",
+   "color": "#00152f"
+  },
+  "xa-lopay": {
+   "file": "lopay.svg",
+   "color": "#554672"
+  },
+  "xa-luca": {
+   "file": "luca.svg",
+   "color": "#370556"
+  },
+  "xa-lucanet": {
+   "file": "lucanet.svg",
+   "color": "#202a60"
+  },
+  "xa-lucida": {
+   "file": "lucida.svg",
+   "color": "#1E72BC"
+  },
+  "xa-lumin": {
+   "file": "lumin.svg",
+   "color": "#012832"
+  },
+  "xa-luxie-tech-for-monday-com": {
+   "file": "luxie-tech-for-monday-com.png",
+   "color": "#7FCCB8"
+  },
+  "xa-made-simplr": {
+   "file": "made-simplr.svg",
+   "color": "#462e8d"
+  },
+  "xa-magmanager": {
+   "file": "magmanager.png",
+   "color": "#662b90"
+  },
+  "xa-magnetic": {
+   "file": "magnetic.svg",
+   "color": "#ec174c"
+  },
+  "xa-magnetism-solutions-dynamics-365-integration": {
+   "file": "magnetism-solutions-dynamics-365-integration.svg",
+   "color": "#13B5EA"
+  },
+  "xa-magnetism-solutions-power-platform-connector": {
+   "file": "magnetism-solutions-power-platform-connector.svg",
+   "color": "#13B5EA"
+  },
+  "xa-make": {
+   "file": "make.svg",
+   "color": "#6D00CC"
+  },
+  "xa-manu-online-ltd": {
+   "file": "manu-online-ltd.svg",
+   "color": "#00005E"
+  },
+  "xa-maralytics": {
+   "file": "maralytics.svg",
+   "color": "#39D1EE"
+  },
+  "xa-marketman": {
+   "file": "marketman.svg",
+   "color": "#004445"
+  },
+  "xa-maus-business-systems": {
+   "file": "maus-business-systems.svg",
+   "color": "#3a74a9"
+  },
+  "xa-maxio": {
+   "file": "maxio.svg",
+   "color": "#000000"
+  },
+  "xa-mayday": {
+   "file": "mayday.svg",
+   "color": "#FF4461"
+  },
+  "xa-mechanicdesk": {
+   "file": "mechanicdesk.svg",
+   "color": "#FB8405"
+  },
+  "xa-medfin": {
+   "file": "medfin.svg",
+   "color": "#000000"
+  },
+  "xa-membershipworks": {
+   "file": "membershipworks.svg",
+   "color": "#00adef"
+  },
+  "xa-memtime": {
+   "file": "memtime.svg",
+   "color": "#27a7ff"
+  },
+  "xa-midexpro": {
+   "file": "midexpro.svg",
+   "color": "#2f4050"
+  },
+  "xa-migrate-from-qbo-by-mmc-convert": {
+   "file": "migrate-from-qbo-by-mmc-convert.svg",
+   "color": "#FF9516"
+  },
+  "xa-mimo": {
+   "file": "mimo.svg",
+   "color": "#00311C"
+  },
+  "xa-mindbridge": {
+   "file": "mindbridge.svg",
+   "color": "#32a0ff"
+  },
+  "xa-mintsoft": {
+   "file": "mintsoft.svg",
+   "color": "#54b9b3"
+  },
+  "xa-minutedock": {
+   "file": "minutedock.svg",
+   "color": "#77c731"
+  },
+  "xa-mixed-analytics-api-client-for-sheets": {
+   "file": "mixed-analytics-api-client-for-sheets.png",
+   "color": "#06a206"
+  },
+  "xa-mmc-convert": {
+   "file": "mmc-convert.svg",
+   "color": "#FF9516"
+  },
+  "xa-mmc-excel-converter": {
+   "file": "mmc-excel-converter-.svg",
+   "color": "#FF9516"
+  },
+  "xa-mmc-excel-converter-": {
+   "file": "mmc-excel-converter-.svg",
+   "color": "#FF9516"
+  },
+  "xa-modano": {
+   "file": "modano.svg",
+   "color": "#b14525"
+  },
+  "xa-modlr---the-corporate-performance-cloud": {
+   "file": "modlr---the-corporate-performance-cloud.svg",
+   "color": "#1F2442"
+  },
+  "xa-modlr-the-corporate-performance-cloud": {
+   "file": "modlr---the-corporate-performance-cloud.svg",
+   "color": "#1F2442"
+  },
+  "xa-modulr": {
+   "file": "modulr.svg",
+   "color": "#003056"
+  },
+  "xa-mollie": {
+   "file": "mollie.svg",
+   "color": "#000000"
+  },
+  "xa-monzo-business": {
+   "file": "monzo-business.svg",
+   "color": "#FF4F40"
+  },
+  "xa-moss": {
+   "file": "moss.svg",
+   "color": "#002414"
+  },
+  "xa-motordesk": {
+   "file": "motordesk.svg",
+   "color": "#3FB2AA"
+  },
+  "xa-movemybooks": {
+   "file": "movemybooks.svg",
+   "color": "#27a9e0"
+  },
+  "xa-mrpeasy": {
+   "file": "mrpeasy.svg",
+   "color": "#0076B5"
+  },
+  "xa-muse-finance": {
+   "file": "muse-finance.svg",
+   "color": "#FCC832"
+  },
+  "xa-muzeek": {
+   "file": "muzeek.svg",
+   "color": "#131c35"
+  },
+  "xa-mydocsafe": {
+   "file": "mydocsafe.svg",
+   "color": "#0F305A"
+  },
+  "xa-myiq": {
+   "file": "myiq.svg",
+   "color": "#8360A9"
+  },
+  "xa-mytrucking": {
+   "file": "mytrucking.svg",
+   "color": "#f36d24"
+  },
+  "xa-myworkpapers": {
+   "file": "myworkpapers.svg",
+   "color": "#2e3e42"
+  },
+  "xa-myworks-sync": {
+   "file": "myworks-sync.svg",
+   "color": "#3370fd"
+  },
+  "xa-nagging-panda": {
+   "file": "nagging-panda.svg",
+   "color": "#00505a"
+  },
+  "xa-navan-expense": {
+   "file": "navan-expense.svg",
+   "color": "#7300CD"
+  },
+  "xa-neoeco": {
+   "file": "neoeco.svg",
+   "color": "#0e0f4c"
+  },
+  "xa-nettverk": {
+   "file": "nettverk.svg",
+   "color": "#073763"
+  },
+  "xa-nexudus": {
+   "file": "nexudus.svg",
+   "color": "#FF9B00"
+  },
+  "xa-nicejob": {
+   "file": "nicejob.svg",
+   "color": "#8f52f1"
+  },
+  "xa-nook": {
+   "file": "nook.svg",
+   "color": "#051527"
+  },
+  "xa-nucleus-commercial-finance": {
+   "file": "nucleus-commercial-finance.svg",
+   "color": "#EE7623"
+  },
+  "xa-nume": {
+   "file": "nume.svg",
+   "color": "#000000"
+  },
+  "xa-numeric": {
+   "file": "numeric.svg",
+   "color": "#1F0045"
+  },
+  "xa-numerintbackup": {
+   "file": "numerintbackup.svg",
+   "color": "#1fff6f"
+  },
+  "xa-ocerli": {
+   "file": "ocerli.svg",
+   "color": "#2335ff"
+  },
+  "xa-ocerra": {
+   "file": "ocerra.svg",
+   "color": "#5eb407"
+  },
+  "xa-ofx": {
+   "file": "ofx.svg",
+   "color": "#FF4D00"
+  },
+  "xa-omniboost": {
+   "file": "omniboost.svg",
+   "color": "#2f77a5"
+  },
+  "xa-omnipresent": {
+   "file": "omnipresent.svg",
+   "color": "#000000"
+  },
+  "xa-omono": {
+   "file": "omono.svg",
+   "color": "#17479e"
+  },
+  "xa-onboardme": {
+   "file": "onboardme.svg",
+   "color": "#993260"
+  },
+  "xa-oncord": {
+   "file": "oncord.svg",
+   "color": "#1d254b"
+  },
+  "xa-onepagecrm": {
+   "file": "onepagecrm.svg",
+   "color": "#000000"
+  },
+  "xa-onrent": {
+   "file": "onrent.svg",
+   "color": "#eb008b"
+  },
+  "xa-ontraport-powered-by-xosync": {
+   "file": "ontraport-powered-by-xosync.svg",
+   "color": "#0f283e"
+  },
+  "xa-open-payout": {
+   "file": "open-payout.svg",
+   "color": "#373c5e"
+  },
+  "xa-opsimize---financial-control": {
+   "file": "opsimize---financial-control.svg",
+   "color": "#300326"
+  },
+  "xa-opsimize-financial-control": {
+   "file": "opsimize---financial-control.svg",
+   "color": "#300326"
+  },
+  "xa-opsyte": {
+   "file": "opsyte.svg",
+   "color": "#000000"
+  },
+  "xa-orderez": {
+   "file": "orderez.svg",
+   "color": "#4d7cfe"
+  },
+  "xa-orderspace": {
+   "file": "orderspace.svg",
+   "color": "#000000"
+  },
+  "xa-otto-capture": {
+   "file": "otto-capture.svg",
+   "color": "#105E59"
+  },
+  "xa-outonsite": {
+   "file": "outonsite.svg",
+   "color": "#294359"
+  },
+  "xa-own-your-numbers": {
+   "file": "own-your-numbers.svg",
+   "color": "#16142B"
+  },
+  "xa-oysterhr": {
+   "file": "oysterhr.svg",
+   "color": "#1E4637"
+  },
+  "xa-pabbly-connect": {
+   "file": "pabbly-connect.svg",
+   "color": "#20b276"
+  },
+  "xa-paidnice": {
+   "file": "paidnice.svg",
+   "color": "#449b93"
+  },
+  "xa-paiyroll": {
+   "file": "paiyroll.svg",
+   "color": "#3a799a"
+  },
+  "xa-paperdrop": {
+   "file": "paperdrop.svg",
+   "color": "#243ce6"
+  },
+  "xa-paperless": {
+   "file": "paperless.svg",
+   "color": "#D2000C"
+  },
+  "xa-parex-bridge": {
+   "file": "parex-bridge.svg",
+   "color": "#98cc33"
+  },
+  "xa-payaca": {
+   "file": "payaca.svg",
+   "color": "#263e59"
+  },
+  "xa-payapps": {
+   "file": "payapps.svg",
+   "color": "#2c3e50"
+  },
+  "xa-paycircle": {
+   "file": "paycircle.svg",
+   "color": "#DB2D72"
+  },
+  "xa-payhawk": {
+   "file": "payhawk.svg",
+   "color": "#143230"
+  },
+  "xa-paypal": {
+   "file": "paypal.svg",
+   "color": "#003087"
+  },
+  "xa-paytraqer": {
+   "file": "paytraqer.svg",
+   "color": "#000000"
+  },
+  "xa-penfold": {
+   "file": "penfold.svg",
+   "color": "#030338"
+  },
+  "xa-personio": {
+   "file": "personio.svg",
+   "color": "#000000"
+  },
+  "xa-pet-manager": {
+   "file": "pet-manager.svg",
+   "color": "#0172fe"
+  },
+  "xa-phorest": {
+   "file": "phorest.svg",
+   "color": "#AAA000"
+  },
+  "xa-pikohana-dashboard": {
+   "file": "pikohana-dashboard.svg",
+   "color": "#5DADE2"
+  },
+  "xa-pipedrive-advanced-automation---syncq": {
+   "file": "pipedrive-advanced-automation---syncq.svg",
+   "color": "#7BAA3E"
+  },
+  "xa-pipedrive-advanced-automation-syncq": {
+   "file": "pipedrive-advanced-automation---syncq.svg",
+   "color": "#7BAA3E"
+  },
+  "xa-pixiebooks": {
+   "file": "pixiebooks.svg",
+   "color": "#fab743"
+  },
+  "xa-planday": {
+   "file": "planday.svg",
+   "color": "#199bd7"
+  },
+  "xa-planergy-p2p": {
+   "file": "planergy-p2p.svg",
+   "color": "#2297F3"
+  },
+  "xa-planright": {
+   "file": "planright.svg",
+   "color": "#35485D"
+  },
+  "xa-planyard": {
+   "file": "planyard.svg",
+   "color": "#2756ff"
+  },
+  "xa-playter": {
+   "file": "playter.svg",
+   "color": "#00112E"
+  },
+  "xa-pleo": {
+   "file": "pleo.svg",
+   "color": "#FEB6FE"
+  },
+  "xa-post-from-shopify-by-hyve": {
+   "file": "post-from-shopify-by-hyve.svg",
+   "color": "#FFBD59"
+  },
+  "xa-posttrans-for-xl": {
+   "file": "posttrans-for-xl.svg",
+   "color": "#0088CC"
+  },
+  "xa-powdr": {
+   "file": "powdr.svg",
+   "color": "#336ea7"
+  },
+  "xa-powered-now": {
+   "file": "powered-now.svg",
+   "color": "#ffba00"
+  },
+  "xa-precoro": {
+   "file": "precoro.svg",
+   "color": "#1D2452"
+  },
+  "xa-preno": {
+   "file": "preno.svg",
+   "color": "#ffbf5b"
+  },
+  "xa-prism-pay": {
+   "file": "prism-pay.svg",
+   "color": "#000000"
+  },
+  "xa-procore": {
+   "file": "procore.svg",
+   "color": "#FF5200"
+  },
+  "xa-procuredesk": {
+   "file": "procuredesk.svg",
+   "color": "#3785ed"
+  },
+  "xa-procurementexpresscom": {
+   "file": "procurementexpresscom.svg",
+   "color": "#006080"
+  },
+  "xa-productive": {
+   "file": "productive.svg",
+   "color": "#5D2BFF"
+  },
+  "xa-profitkeeper": {
+   "file": "profitkeeper.svg",
+   "color": "#62A614"
+  },
+  "xa-programa": {
+   "file": "programa.svg",
+   "color": "#000000"
+  },
+  "xa-projectworks": {
+   "file": "projectworks.svg",
+   "color": "#11212D"
+  },
+  "xa-propeller-powered": {
+   "file": "propeller-powered.svg",
+   "color": "#3980BE"
+  },
+  "xa-prospect-crm": {
+   "file": "prospect-crm.svg",
+   "color": "#045980"
+  },
+  "xa-pry": {
+   "file": "pry.svg",
+   "color": "#001133"
+  },
+  "xa-psohub": {
+   "file": "psohub.svg",
+   "color": "#2a9c8e"
+  },
+  "xa-pulsify": {
+   "file": "pulsify.svg",
+   "color": "#6466EF"
+  },
+  "xa-pylon": {
+   "file": "pylon.svg",
+   "color": "#007ee5"
+  },
+  "xa-qoblex": {
+   "file": "qoblex.svg",
+   "color": "#8600A7"
+  },
+  "xa-qssconnect": {
+   "file": "qssconnect.svg",
+   "color": "#69be3e"
+  },
+  "xa-quaderno": {
+   "file": "quaderno.svg",
+   "color": "#000000"
+  },
+  "xa-quadient-ap": {
+   "file": "quadient-ap.svg",
+   "color": "#64C03A"
+  },
+  "xa-quick-consols": {
+   "file": "quick-consols.svg",
+   "color": "#3af1c9"
+  },
+  "xa-quickb2b-order-management-system": {
+   "file": "quickb2b-order-management-system.svg",
+   "color": "#2898a1"
+  },
+  "xa-quoterite": {
+   "file": "quoterite.svg",
+   "color": "#009fda"
+  },
+  "xa-quotient": {
+   "file": "quotient.svg",
+   "color": "#2d84c6"
+  },
+  "xa-qurk": {
+   "file": "qurk.svg",
+   "color": "#2A115B"
+  },
+  "xa-qvinci": {
+   "file": "qvinci.svg",
+   "color": "#3c65b3"
+  },
+  "xa-qyon": {
+   "file": "qyon.svg",
+   "color": "#0d47a1"
+  },
+  "xa-radiuscore": {
+   "file": "radiuscore.svg",
+   "color": "#374f6b"
+  },
+  "xa-ramp": {
+   "file": "ramp.svg",
+   "color": "#3D3D3D"
+  },
+  "xa-rdvault": {
+   "file": "rdvault.svg",
+   "color": "#7168e8"
+  },
+  "xa-re-flow-connector": {
+   "file": "re-flow-connector.svg",
+   "color": "#e4003a"
+  },
+  "xa-re-leased": {
+   "file": "re-leased.svg",
+   "color": "#1A1A1A"
+  },
+  "xa-reach-reporting": {
+   "file": "reach-reporting.svg",
+   "color": "#3cb4e5"
+  },
+  "xa-really-simple-systems": {
+   "file": "really-simple-systems.svg",
+   "color": "#337fed"
+  },
+  "xa-realm-realtime": {
+   "file": "realm-realtime.svg",
+   "color": "#24293B"
+  },
+  "xa-receipt-bot": {
+   "file": "receipt-bot.svg",
+   "color": "#002b60"
+  },
+  "xa-receiptor-ai": {
+   "file": "receiptor-ai.svg",
+   "color": "#13532c"
+  },
+  "xa-rechargly": {
+   "file": "rechargly.svg",
+   "color": "#C82CDF"
+  },
+  "xa-rechound": {
+   "file": "rechound.svg",
+   "color": "#39CCCC"
+  },
+  "xa-reconcilely": {
+   "file": "reconcilely.svg",
+   "color": "#4062BB"
+  },
+  "xa-reducer": {
+   "file": "reducer.png",
+   "color": "#f40c8f"
+  },
+  "xa-redware-power-bi-connector": {
+   "file": "redware-power-bi-connector.svg",
+   "color": "#660000"
+  },
+  "xa-rekki": {
+   "file": "rekki.svg",
+   "color": "#150E0B"
+  },
+  "xa-remitclear": {
+   "file": "remitclear.svg",
+   "color": "#2DB99B"
+  },
+  "xa-remote": {
+   "file": "remote.svg",
+   "color": "#00234b"
+  },
+  "xa-repairdesk": {
+   "file": "repairdesk.svg",
+   "color": "#134e4a"
+  },
+  "xa-restoke": {
+   "file": "restoke.svg",
+   "color": "#ff642c"
+  },
+  "xa-retention-track": {
+   "file": "retention-track.svg",
+   "color": "#0b1c40"
+  },
+  "xa-revelation-pets": {
+   "file": "revelation-pets.svg",
+   "color": "#36B195"
+  },
+  "xa-revolut-business": {
+   "file": "revolut-business.svg",
+   "color": "#000000"
+  },
+  "xa-rippling": {
+   "file": "rippling.svg",
+   "color": "#502D3C"
+  },
+  "xa-rocketspark": {
+   "file": "rocketspark.svg",
+   "color": "#1C2558"
+  },
+  "xa-roll": {
+   "file": "roll.svg",
+   "color": "#007ee5"
+  },
+  "xa-rooby": {
+   "file": "rooby.svg",
+   "color": "#B82344"
+  },
+  "xa-rosterelf": {
+   "file": "rosterelf.svg",
+   "color": "#267339"
+  },
+  "xa-rotaready": {
+   "file": "rotaready.png",
+   "color": "#0D51FF"
+  },
+  "xa-roveel": {
+   "file": "roveel.svg",
+   "color": "#FC3F8E"
+  },
+  "xa-rubli": {
+   "file": "rubli.svg",
+   "color": "#2e3e4e"
+  },
+  "xa-ruddr": {
+   "file": "ruddr.svg",
+   "color": "#00b2a9"
+  },
+  "xa-runway-financial-inc": {
+   "file": "runway-financial-inc.svg",
+   "color": "#000000"
+  },
+  "xa-rvvup-payments": {
+   "file": "rvvup-payments.svg",
+   "color": "#3BA7AF"
+  },
+  "xa-saasant-transactions": {
+   "file": "saasant-transactions.svg",
+   "color": "#0000c9"
+  },
+  "xa-saasgrid": {
+   "file": "saasgrid.svg",
+   "color": "#0d72ff"
+  },
+  "xa-saasybill": {
+   "file": "saasybill.svg",
+   "color": "#ff914d"
+  },
+  "xa-salesin": {
+   "file": "salesin.svg",
+   "color": "#2AB7E5"
+  },
+  "xa-salesroller": {
+   "file": "salesroller.svg",
+   "color": "#3FCBCA"
+  },
+  "xa-satago": {
+   "file": "satago.svg",
+   "color": "#3b3530"
+  },
+  "xa-scalexp": {
+   "file": "scalexp.svg",
+   "color": "#091739"
+  },
+  "xa-scoro": {
+   "file": "scoro.svg",
+   "color": "#232D41"
+  },
+  "xa-scotts-add-ins": {
+   "file": "scotts-add-ins.svg",
+   "color": "#EB5E42"
+  },
+  "xa-see-my-bills": {
+   "file": "see-my-bills.svg",
+   "color": "#23b5e8"
+  },
+  "xa-semble": {
+   "file": "semble.svg",
+   "color": "#000000"
+  },
+  "xa-semper": {
+   "file": "semper.svg",
+   "color": "#1f618d"
+  },
+  "xa-senomix-timesheets": {
+   "file": "senomix-timesheets.svg",
+   "color": "#831f39"
+  },
+  "xa-senta": {
+   "file": "senta.png",
+   "color": "#333333"
+  },
+  "xa-servicem8": {
+   "file": "servicem8.svg",
+   "color": "#7dc836"
+  },
+  "xa-setyl": {
+   "file": "setyl.svg",
+   "color": "#0065F7"
+  },
+  "xa-sfx-connect": {
+   "file": "sfx-connect.svg",
+   "color": "#34aeeb"
+  },
+  "xa-sharesight": {
+   "file": "sharesight.svg",
+   "color": "#0C1141"
+  },
+  "xa-shiptheory": {
+   "file": "shiptheory.svg",
+   "color": "#102947"
+  },
+  "xa-shogo": {
+   "file": "shogo.svg",
+   "color": "#4f91d0"
+  },
+  "xa-shopify": {
+   "file": "shopify.svg",
+   "color": "#96bf48"
+  },
+  "xa-shopvox": {
+   "file": "shopvox.svg",
+   "color": "#1a86b9"
+  },
+  "xa-signwell": {
+   "file": "signwell.svg",
+   "color": "#49A3AF"
+  },
+  "xa-silverfin": {
+   "file": "silverfin.svg",
+   "color": "#71c1dd"
+  },
+  "xa-simpleai-books": {
+   "file": "simpleai-books.svg",
+   "color": "#000000"
+  },
+  "xa-simpro": {
+   "file": "simpro.svg",
+   "color": "#002f87"
+  },
+  "xa-skyvia": {
+   "file": "skyvia.svg",
+   "color": "#277DFF"
+  },
+  "xa-smartbiz-online": {
+   "file": "smartbiz-online.svg",
+   "color": "#e0e0e0"
+  },
+  "xa-smarterpay": {
+   "file": "smarterpay.svg",
+   "color": "#231C45"
+  },
+  "xa-smoothx-apps": {
+   "file": "smoothx-apps.svg",
+   "color": "#010b14"
+  },
+  "xa-socket": {
+   "file": "socket.svg",
+   "color": "#481946"
+  },
+  "xa-sodium": {
+   "file": "sodium.svg",
+   "color": "#2f4850"
+  },
+  "xa-soldo": {
+   "file": "soldo.svg",
+   "color": "#191919"
+  },
+  "xa-solido": {
+   "file": "solido.svg",
+   "color": "#141714"
+  },
+  "xa-sonovate": {
+   "file": "sonovate.svg",
+   "color": "#7C07FC"
+  },
+  "xa-sortscape": {
+   "file": "sortscape.svg",
+   "color": "#4F8F00"
+  },
+  "xa-sotsyncpro": {
+   "file": "sotsyncpro.svg",
+   "color": "#000080"
+  },
+  "xa-specifi": {
+   "file": "specifi.svg",
+   "color": "#122236"
+  },
+  "xa-splose": {
+   "file": "splose.svg",
+   "color": "#216947"
+  },
+  "xa-splynx": {
+   "file": "splynx.svg",
+   "color": "#921616"
+  },
+  "xa-spotlight-reporting": {
+   "file": "spotlight-reporting.svg",
+   "color": "#04255B"
+  },
+  "xa-spread": {
+   "file": "spread.svg",
+   "color": "#fc3683"
+  },
+  "xa-sps-commerce": {
+   "file": "sps-commerce.svg",
+   "color": "#00AAE5"
+  },
+  "xa-square": {
+   "file": "square.svg",
+   "color": "#565b62"
+  },
+  "xa-staffology": {
+   "file": "staffology.svg",
+   "color": "#0077c8"
+  },
+  "xa-standard-metrics": {
+   "file": "standard-metrics.svg",
+   "color": "#152751"
+  },
+  "xa-starshipit": {
+   "file": "starshipit.svg",
+   "color": "#007BFF"
+  },
+  "xa-statey": {
+   "file": "statey.svg",
+   "color": "#010E1E"
+  },
+  "xa-stayonhire": {
+   "file": "stayonhire.svg",
+   "color": "#3ea611"
+  },
+  "xa-sterling": {
+   "file": "sterling.svg",
+   "color": "#F74400"
+  },
+  "xa-stocktrim": {
+   "file": "stocktrim.svg",
+   "color": "#11006F"
+  },
+  "xa-stockunify": {
+   "file": "stockunify.svg",
+   "color": "#1179FC"
+  },
+  "xa-streamtime": {
+   "file": "streamtime.svg",
+   "color": "#000000"
+  },
+  "xa-stripe": {
+   "file": "stripe.svg",
+   "color": "#6772E5"
+  },
+  "xa-studio-ninja": {
+   "file": "studio-ninja.svg",
+   "color": "#04A660"
+  },
+  "xa-subscript": {
+   "file": "subscript.svg",
+   "color": "#14AE65"
+  },
+  "xa-subsync-by-finlert": {
+   "file": "subsync-by-finlert.svg",
+   "color": "#E4B1F7"
+  },
+  "xa-suitefiles": {
+   "file": "suitefiles.svg",
+   "color": "#8973df"
+  },
+  "xa-summ": {
+   "file": "summ.svg",
+   "color": "#A55FFF"
+  },
+  "xa-sumup-payments-and-pos": {
+   "file": "sumup-payments-and-pos.svg",
+   "color": "#0F131A"
+  },
+  "xa-sumup-pos-pro": {
+   "file": "sumup-pos-pro.svg",
+   "color": "#000000"
+  },
+  "xa-superops": {
+   "file": "superops.svg",
+   "color": "#170426"
+  },
+  "xa-supy-accounting-integration": {
+   "file": "supy-accounting-integration.svg",
+   "color": "#503390"
+  },
+  "xa-surefire-software": {
+   "file": "surefire-software.svg",
+   "color": "#008CBC"
+  },
+  "xa-syft": {
+   "file": "syft.svg",
+   "color": "#1b305f"
+  },
+  "xa-sync-by-boost-plugins": {
+   "file": "sync-by-boost-plugins.svg",
+   "color": "#635DFF"
+  },
+  "xa-synchub": {
+   "file": "synchub.svg",
+   "color": "#38C172"
+  },
+  "xa-syncpenguin": {
+   "file": "syncpenguin.svg",
+   "color": "#122713"
+  },
+  "xa-synctools-app": {
+   "file": "synctools-app.svg",
+   "color": "#1d75a7"
+  },
+  "xa-synder": {
+   "file": "synder.svg",
+   "color": "#48affb"
+  },
+  "xa-synergist-partner": {
+   "file": "synergist-partner.svg",
+   "color": "#020422"
+  },
+  "xa-synergy": {
+   "file": "synergy.svg",
+   "color": "#000000"
+  },
+  "xa-syngency": {
+   "file": "syngency.svg",
+   "color": "#0083CA"
+  },
+  "xa-synnch": {
+   "file": "synnch.svg",
+   "color": "#0F0337"
+  },
+  "xa-syntax": {
+   "file": "syntax.svg",
+   "color": "#0A0A0A"
+  },
+  "xa-syrve": {
+   "file": "syrve.svg",
+   "color": "#15172D"
+  },
+  "xa-tabology": {
+   "file": "tabology.svg",
+   "color": "#00AEEF"
+  },
+  "xa-tahua": {
+   "file": "tahua.svg",
+   "color": "#3c96d2"
+  },
+  "xa-tailride": {
+   "file": "tailride.svg",
+   "color": "#000000"
+  },
+  "xa-tallybreeze": {
+   "file": "tallybreeze.svg",
+   "color": "#343E46"
+  },
+  "xa-tanda": {
+   "file": "tanda.svg",
+   "color": "#3fafd7"
+  },
+  "xa-taxcalc-accounts-production": {
+   "file": "taxcalc-accounts-production.svg",
+   "color": "#0b4b84"
+  },
+  "xa-taxfiler": {
+   "file": "taxfiler.svg",
+   "color": "#78A440"
+  },
+  "xa-taxomate": {
+   "file": "taxomate.svg",
+   "color": "#2239f6"
+  },
+  "xa-telleroo": {
+   "file": "telleroo.svg",
+   "color": "#1f233b"
+  },
+  "xa-tempus-tools": {
+   "file": "tempus-tools.svg",
+   "color": "#ff8f00"
+  },
+  "xa-the-fleet-office": {
+   "file": "the-fleet-office.svg",
+   "color": "#4f285e"
+  },
+  "xa-the-gap": {
+   "file": "the-gap.svg",
+   "color": "#331435"
+  },
+  "xa-the-percentage-app": {
+   "file": "the-percentage-app.svg",
+   "color": "#fa1e28"
+  },
+  "xa-the-portal-genie": {
+   "file": "the-portal-genie.svg",
+   "color": "#112136"
+  },
+  "xa-thinksmart-software-apps": {
+   "file": "thinksmart-software-apps.svg",
+   "color": "#202020"
+  },
+  "xa-tidybuild": {
+   "file": "tidybuild.svg",
+   "color": "#f5bb29"
+  },
+  "xa-tidyclinic": {
+   "file": "tidyclinic.svg",
+   "color": "#007BFF"
+  },
+  "xa-tidyflow": {
+   "file": "tidyflow.svg",
+   "color": "#0B1D37"
+  },
+  "xa-tidystock": {
+   "file": "tidystock.svg",
+   "color": "#74bc43"
+  },
+  "xa-tidywork": {
+   "file": "tidywork.svg",
+   "color": "#16b2e0"
+  },
+  "xa-time-invoice-finance-ltd": {
+   "file": "time-invoice-finance-ltd-.svg",
+   "color": "#3C1053"
+  },
+  "xa-time-invoice-finance-ltd-": {
+   "file": "time-invoice-finance-ltd-.svg",
+   "color": "#3C1053"
+  },
+  "xa-time-tracker-by-ebillity": {
+   "file": "time-tracker-by-ebillity.svg",
+   "color": "#F9A73F"
+  },
+  "xa-timedock": {
+   "file": "timedock.svg",
+   "color": "#006B85"
+  },
+  "xa-timekeeper": {
+   "file": "timekeeper.svg",
+   "color": null
+  },
+  "xa-timely": {
+   "file": "timely.svg",
+   "color": "#39464E"
+  },
+  "xa-timesheet-portal": {
+   "file": "timesheet-portal.png",
+   "color": "#0995d3"
+  },
+  "xa-tipalti": {
+   "file": "tipalti.svg",
+   "color": "#8194DD"
+  },
+  "xa-tofu": {
+   "file": "tofu.svg",
+   "color": "#228EAE"
+  },
+  "xa-tomahawk--resbook": {
+   "file": "tomahawk--resbook.svg",
+   "color": "#1E3667"
+  },
+  "xa-tomahawk-resbook": {
+   "file": "tomahawk--resbook.svg",
+   "color": "#1E3667"
+  },
+  "xa-top-5": {
+   "file": "top-5.svg",
+   "color": "#3E4E5F"
+  },
+  "xa-trace": {
+   "file": "trace.svg",
+   "color": "#29AD9F"
+  },
+  "xa-tradebox-one": {
+   "file": "tradebox-one.svg",
+   "color": "#006ba5"
+  },
+  "xa-tradify": {
+   "file": "tradify.svg",
+   "color": "#0085ff"
+  },
+  "xa-traild": {
+   "file": "traild.svg",
+   "color": "#4c1034"
+  },
+  "xa-translucent-multi-entity": {
+   "file": "translucent-multi-entity.svg",
+   "color": "#17181A"
+  },
+  "xa-transport-exchange-group": {
+   "file": "transport-exchange-group.svg",
+   "color": "#000000"
+  },
+  "xa-trelica": {
+   "file": "trelica.svg",
+   "color": "#1b4a48"
+  },
+  "xa-tres-finance-web3-accounting": {
+   "file": "tres-finance-web3-accounting.svg",
+   "color": "#0E0E52"
+  },
+  "xa-triffin": {
+   "file": "triffin.svg",
+   "color": "#292929"
+  },
+  "xa-tripcatcher": {
+   "file": "tripcatcher.svg",
+   "color": "#10DBE4"
+  },
+  "xa-triplog": {
+   "file": "triplog.svg",
+   "color": "#369cee"
+  },
+  "xa-triver": {
+   "file": "triver.svg",
+   "color": "#03313d"
+  },
+  "xa-trove": {
+   "file": "trove.svg",
+   "color": "#00897B"
+  },
+  "xa-trybooking": {
+   "file": "trybooking.svg",
+   "color": "#03517E"
+  },
+  "xa-tugger": {
+   "file": "tugger.svg",
+   "color": "#35A8E0"
+  },
+  "xa-twocanconnect": {
+   "file": "twocanconnect.svg",
+   "color": "#153258"
+  },
+  "xa-uber": {
+   "file": "uber.svg",
+   "color": "#000000"
+  },
+  "xa-ucollect": {
+   "file": "ucollect.svg",
+   "color": "#00b9d2"
+  },
+  "xa-uncapped": {
+   "file": "uncapped.svg",
+   "color": "#082E55"
+  },
+  "xa-uncat": {
+   "file": "uncat.svg",
+   "color": "#84aea3"
+  },
+  "xa-unifyordering": {
+   "file": "unifyordering.svg",
+   "color": "#000000"
+  },
+  "xa-uniify": {
+   "file": "uniify.svg",
+   "color": "#121C5A"
+  },
+  "xa-unleashed-software": {
+   "file": "unleashed-software.svg",
+   "color": "#e51734"
+  },
+  "xa-upflow": {
+   "file": "upflow.svg",
+   "color": "#0d264b"
+  },
+  "xa-uphance": {
+   "file": "uphance.svg",
+   "color": "#BAA381"
+  },
+  "xa-upsheets": {
+   "file": "upsheets.svg",
+   "color": "#0c58b0"
+  },
+  "xa-uptick-workforce": {
+   "file": "uptick-workforce.svg",
+   "color": "#ff5f12"
+  },
+  "xa-utilmate": {
+   "file": "utilmate.svg",
+   "color": "#a6192e"
+  },
+  "xa-vendoralert": {
+   "file": "vendoralert.svg",
+   "color": "#172EFF"
+  },
+  "xa-verifyiq": {
+   "file": "verifyiq.png",
+   "color": "#00B31B"
+  },
+  "xa-veryfi-receipts-expenses-and-projects": {
+   "file": "veryfi-receipts-expenses-and-projects.svg",
+   "color": "#171C3A"
+  },
+  "xa-vibe-cfo": {
+   "file": "vibe-cfo.svg",
+   "color": "#8C52FF"
+  },
+  "xa-viberent": {
+   "file": "viberent.svg",
+   "color": "#15BFED"
+  },
+  "xa-vinyl": {
+   "file": "vinyl.svg",
+   "color": "#0A0A0A"
+  },
+  "xa-virtual-finance-director": {
+   "file": "virtual-finance-director.svg",
+   "color": "#56af00"
+  },
+  "xa-virtual-garage-manager": {
+   "file": "virtual-garage-manager.svg",
+   "color": "#ff9f1c"
+  },
+  "xa-virtual-yard": {
+   "file": "virtual-yard.svg",
+   "color": "#0c84e4"
+  },
+  "xa-vtiger-crm": {
+   "file": "vtiger-crm.svg",
+   "color": "#2196F3"
+  },
+  "xa-vwork": {
+   "file": "vwork.svg",
+   "color": "#f04e23"
+  },
+  "xa-vxt": {
+   "file": "vxt.svg",
+   "color": "#144fb1"
+  },
+  "xa-w2x": {
+   "file": "w2x.svg",
+   "color": "#000000"
+  },
+  "xa-wagestream": {
+   "file": "wagestream.svg",
+   "color": "#8F5DE7"
+  },
+  "xa-wave": {
+   "file": "wave.svg",
+   "color": "#007A7F"
+  },
+  "xa-wayflyer": {
+   "file": "wayflyer.svg",
+   "color": "#10B981"
+  },
+  "xa-waylog": {
+   "file": "waylog.svg",
+   "color": "#000000"
+  },
+  "xa-wbsync": {
+   "file": "wbsync.svg",
+   "color": "#7BB28E"
+  },
+  "xa-weava": {
+   "file": "weava.svg",
+   "color": "#2f8fe4"
+  },
+  "xa-wellybox": {
+   "file": "wellybox.svg",
+   "color": "#26b4fd"
+  },
+  "xa-wequote": {
+   "file": "wequote.svg",
+   "color": "#ff4655"
+  },
+  "xa-windcave-payments": {
+   "file": "windcave-payments.svg",
+   "color": "#F9423A"
+  },
+  "xa-windsorai": {
+   "file": "windsorai.svg",
+   "color": "#272E3F"
+  },
+  "xa-wink-reports": {
+   "file": "wink-reports.svg",
+   "color": "#32C1F3"
+  },
+  "xa-wiplist": {
+   "file": "wiplist.svg",
+   "color": "#1c1c1c"
+  },
+  "xa-wise-business": {
+   "file": "wise-business.svg",
+   "color": "#163300"
+  },
+  "xa-wolters-kluwer-cch-oneclick": {
+   "file": "wolters-kluwer-cch-oneclick.svg",
+   "color": "#007AC3"
+  },
+  "xa-workever": {
+   "file": "workever.svg",
+   "color": "#F46F22"
+  },
+  "xa-workflowmax": {
+   "file": "workflowmax.svg",
+   "color": "#63d994"
+  },
+  "xa-workguru": {
+   "file": "workguru.svg",
+   "color": "#2B388F"
+  },
+  "xa-workhorse-order--inventory-management": {
+   "file": "workhorse-order--inventory-management.svg",
+   "color": "#205865"
+  },
+  "xa-workhorse-order-inventory-management": {
+   "file": "workhorse-order--inventory-management.svg",
+   "color": "#205865"
+  },
+  "xa-workshop-software": {
+   "file": "workshop-software.svg",
+   "color": "#0d8a8a"
+  },
+  "xa-workxflow-planner": {
+   "file": "workxflow-planner.svg",
+   "color": "#4F44BA"
+  },
+  "xa-xbert": {
+   "file": "xbert.svg",
+   "color": "#4e53bd"
+  },
+  "xa-xelation": {
+   "file": "xelation.svg",
+   "color": "#000640"
+  },
+  "xa-xemplo": {
+   "file": "xemplo.svg",
+   "color": "#0060D7"
+  },
+  "xa-xenett": {
+   "file": "xenett.svg",
+   "color": "#3D3D3D"
+  },
+  "xa-xenon-connect": {
+   "file": "xenon-connect.svg",
+   "color": "#05668d"
+  },
+  "xa-xero-bill-payments": {
+   "file": "xero-bill-payments.svg",
+   "color": "#13B5EA"
+  },
+  "xa-xero-practice-manager": {
+   "file": "xero-practice-manager.svg",
+   "color": "#13B5EA"
+  },
+  "xa-xeyex-software-for-opticians": {
+   "file": "xeyex-software-for-opticians.svg",
+   "color": "#cf181f"
+  },
+  "xa-xfe": {
+   "file": "xfe.svg",
+   "color": "#023047"
+  },
+  "xa-xlreporting": {
+   "file": "xlreporting.svg",
+   "color": "#465b6e"
+  },
+  "xa-xo-report": {
+   "file": "xo-report.svg",
+   "color": "#217346"
+  },
+  "xa-xpna": {
+   "file": "xpna.svg",
+   "color": "#342AA2"
+  },
+  "xa-xportmydata": {
+   "file": "xportmydata.svg",
+   "color": "#E63F52"
+  },
+  "xa-xpos": {
+   "file": "xpos.svg",
+   "color": "#1E468C"
+  },
+  "xa-yourtradebase": {
+   "file": "yourtradebase.svg",
+   "color": "#f62d19"
+  },
+  "xa-zahara": {
+   "file": "zahara.svg",
+   "color": "#2A68EC"
+  },
+  "xa-zanda": {
+   "file": "zanda.svg",
+   "color": "#6862f9"
+  },
+  "xa-zap-data-hub": {
+   "file": "zap-data-hub.svg",
+   "color": "#fab589"
+  },
+  "xa-zapier": {
+   "file": "zapier.svg",
+   "color": "#FF4F00"
+  },
+  "xa-zeablue-inventory-management": {
+   "file": "zeablue-inventory-management.svg",
+   "color": "#0000FF"
+  },
+  "xa-zeevou": {
+   "file": "zeevou.svg",
+   "color": "#3c2458"
+  },
+  "xa-zelt": {
+   "file": "zelt.svg",
+   "color": "#000000"
+  },
+  "xa-zenflow": {
+   "file": "zenflow.svg",
+   "color": "#25608E"
+  },
+  "xa-zenoti": {
+   "file": "zenoti.svg",
+   "color": "#00B6ED"
+  },
+  "xa-zettle": {
+   "file": "zettle.svg",
+   "color": "#293663"
+  },
+  "xa-zigaflow": {
+   "file": "zigaflow.svg",
+   "color": "#17103e"
+  },
+  "xa-zoho-flow": {
+   "file": "zoho-flow.svg",
+   "color": "#089949"
+  },
+  "xa-zomentum": {
+   "file": "zomentum.svg",
+   "color": "#000000"
+  },
+  "xpna": {
+   "file": "xpna.svg",
+   "color": "#342AA2"
+  },
+  "zettle": {
+   "file": "zettle.svg",
+   "color": "#293663"
+  }
+ }
+}

@@ -9,6 +9,7 @@ import { gbp, gbpValue, hoursMonth, lineHref, pct, when } from "@/lib/ui/format"
 import { ParticleField } from "@/components/ui/particle-field";
 import { AppLogo } from "@/components/ui/atoms";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 /**
@@ -23,6 +24,7 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
   } catch {
     return null; // the layout shows sign-in / not found
   }
+  await redirectIfTrialEnded(org);
   const s = await summaryView(org);
   if (!s) return null;
   const run = s.lastRun;
@@ -95,7 +97,7 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
                       <i />
                     </span>
                     <span className="hl2">
-                      {l.topApp ? <AppLogo name={l.topApp.name} size="s" /> : null}
+                      {l.topApp ? <AppLogo name={l.topApp.name} id={l.topApp.id} size="s" /> : null}
                       <span>
                         <b>{l.topApp?.name ?? "Being checked"}</b>
                         <small>{l.netValueYear ? <em>{gbpValue(l.netValueYear)}/yr</em> : l.topApp ? `${l.topApp.match}% match` : ""}</small>
@@ -148,7 +150,7 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
                     <span className="note">
                       {l.topApp ? (
                         <>
-                          <AppLogo name={l.topApp.name} size="s" />
+                          <AppLogo name={l.topApp.name} id={l.topApp.id} size="s" />
                           <b>{l.topApp.name}</b>
                           <span className="fig">
                             {l.savesMonth ? <>{hoursMonth(l.savesMonth)} · </> : null}
@@ -239,7 +241,7 @@ export default async function OrgPage({ params }: { params: Promise<{ org: strin
               <div className="found">
                 {(s.appsInUse ?? []).map((a) => (
                   <Link key={a.id} className="fnd" href={`/app/${org}/apps?app=${encodeURIComponent(a.id)}`}>
-                    <AppLogo name={a.name} />
+                    <AppLogo name={a.name} id={a.id} />
                     <span>
                       <b>{a.name}</b>
                       <small>

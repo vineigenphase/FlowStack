@@ -9,7 +9,11 @@ const config: NextConfig = {
   // The CSP (per-request nonce) is set in proxy.ts.
   poweredByHeader: false,
   async headers() {
-    return [{ source: "/:path*", headers: STATIC_HEADERS }];
+    return [
+      { source: "/:path*", headers: STATIC_HEADERS },
+      // App logos are vendor SVGs: never run script or load anything if one is opened directly.
+      { source: "/logos/:file*", headers: [{ key: "Content-Security-Policy", value: "default-src 'none'; img-src data:; style-src 'unsafe-inline'; sandbox" }, { key: "Cache-Control", value: "public, max-age=604800" }] },
+    ];
   },
   // e2e runs its own dev server alongside a normal one; keep their build folders apart.
   ...(process.env.NEXT_DIST_DIR ? { distDir: process.env.NEXT_DIST_DIR } : {}),

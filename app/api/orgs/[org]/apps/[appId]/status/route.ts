@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { body, handle, type Params } from "@/lib/api";
 import { requireOrgMember } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { answerAppStatus } from "@/lib/detect/status";
 
 export const dynamic = "force-dynamic";
@@ -17,6 +18,7 @@ const Answer = z.discriminatedUnion("answer", [
 export const POST = handle(async (req: Request, { params }: Params<{ org: string; appId: string }>) => {
   const { org, appId } = await params;
   const u = await requireOrgMember(org);
+  await requireTrialOpen(org);
   const b = await body(req, Answer);
   const input =
     b.answer === "moved" ? { answer: "moved" as const, replacedBy: b.replaced_by_app_id } : b.answer === "replacing" ? { answer: "replacing" as const, old: b.old_app_id } : { answer: b.answer };

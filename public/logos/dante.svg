@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 586.2 151.1" style="enable-background:new 0 0 586.2 151.1;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#ffffff;}
+	.st1{opacity:0.5;}
+	.st2{clip-path:url(#SVGID_2_);}
+	.st3{clip-path:url(#SVGID_4_);fill:#ffffff;}
+	.st4{clip-path:url(#SVGID_4_);fill:#ffffff;}
+	.st5{clip-path:url(#SVGID_4_);fill:#ffffff;}
+	.st6{clip-path:url(#SVGID_4_);fill:#ffffff;}
+	.st7{clip-path:url(#SVGID_4_);fill:#ffffff;}
+	.st8{fill:#ffffff;}
+</style>
+<g>
+	<path class="st0" d="M118.8,13.6v62.1h0c-0.1,23.8-19.4,43.1-43.3,43.1c-23.9,0-43.3-19.4-43.3-43.3s19.4-43.3,43.3-43.3   c5.9,0,11.5,1.2,16.6,3.3V1.9C86.8,0.7,81.3,0,75.6,0C33.8,0,0,33.8,0,75.6s33.8,75.6,75.6,75.6c41.7,0,75.6-33.8,75.6-75.6   C151.1,49.9,138.4,27.3,118.8,13.6z" fill="#ffffff"/>
+	<g class="st1">
+		<defs fill="#ffffff">
+			<path id="SVGID_1_" class="st1" d="M118.8,13.6v62.1h0c-0.1,23.8-19.4,43.1-43.3,43.1c-23.9,0-43.3-19.4-43.3-43.3     s19.4-43.3,43.3-43.3c5.9,0,11.5,1.2,16.6,3.3V1.9C86.8,0.7,81.3,0,75.6,0C33.8,0,0,33.8,0,75.6s33.8,75.6,75.6,75.6     c41.7,0,75.6-33.8,75.6-75.6C151.1,49.9,138.4,27.3,118.8,13.6z" fill="#ffffff"/>
+		</defs>
+		<clipPath id="SVGID_2_" fill="#ffffff">
+			<use xlink:href="#SVGID_1_" style="overflow:visible;" fill="#ffffff"/>
+		</clipPath>
+		<g class="st2">
+			<defs fill="#ffffff">
+				<rect id="SVGID_3_" x="-18.1" y="-21.6" width="181.3" height="181.3" fill="#ffffff"/>
+			</defs>
+			<clipPath id="SVGID_4_" fill="#ffffff">
+				<use xlink:href="#SVGID_3_" style="overflow:visible;" fill="#ffffff"/>
+			</clipPath>
+			<polygon class="st3" points="216.6,55.3 154.2,27.5 207.2,114.4    " fill="#ffffff"/>
+			<polygon class="st4" points="154.2,27.5 163.2,-21.6 216.6,55.3    " fill="#ffffff"/>
+			<polygon class="st5" points="170.1,104 207.2,114.4 154.2,27.5    " fill="#ffffff"/>
+			<polygon class="st6" points="-18,159.7 26,114.4 -11.2,104    " fill="#ffffff"/>
+			<polygon class="st4" points="154.3,27.5 115.5,76.7 170.1,104    " fill="#ffffff"/>
+			<polygon class="st6" points="75.4,125.3 26,114.4 35.3,55.3    " fill="#ffffff"/>
+			<polygon class="st4" points="115.5,76.7 75.4,125.3 35.3,55.3    " fill="#ffffff"/>
+			<polygon class="st7" points="57.9,16.5 109.9,90.7 35.3,55.3    " fill="#ffffff"/>
+			<polygon class="st6" points="57.9,16.5 35.3,55.3 -18.1,-21.6    " fill="#ffffff"/>
+			<polygon class="st5" points="115.5,76.7 75.4,125.3 108.2,152.1    " fill="#ffffff"/>
+			<polygon class="st3" points="57.9,16.5 100.7,16.5 115.5,76.7    " fill="#ffffff"/>
+			<polygon class="st6" points="115.5,76.7 154.3,27.5 100.7,16.5    " fill="#ffffff"/>
+			<polygon class="st3" points="108.2,152.1 170.1,104 115.5,76.7    " fill="#ffffff"/>
+			<polygon class="st6" points="100.7,16.5 108.2,-29.2 57.9,16.5    " fill="#ffffff"/>
+			<polygon class="st5" points="108.2,-29.2 39.1,-13.7 57.9,16.5    " fill="#ffffff"/>
+			<polygon class="st3" points="-18.1,-21.6 39.1,-13.7 57.9,16.5    " fill="#ffffff"/>
+			<polygon class="st3" points="154.3,27.5 163.2,-21.6 108.2,-29.2    " fill="#ffffff"/>
+			<polygon class="st4" points="154.3,27.5 108.2,-29.2 100.7,16.5    " fill="#ffffff"/>
+			<polygon class="st4" points="39.1,-13.7 75.4,-55.9 108.2,-29.1    " fill="#ffffff"/>
+			<polygon class="st3" points="75.4,-55.9 26,-66.8 39.1,-13.7    " fill="#ffffff"/>
+			<polygon class="st6" points="100.7,197.8 108.2,152.1 57.9,197.8    " fill="#ffffff"/>
+			<polygon class="st5" points="108.2,152.1 39.1,167.5 57.9,197.8    " fill="#ffffff"/>
+			<polygon class="st3" points="154.3,208.8 163.2,159.7 108.2,152.1    " fill="#ffffff"/>
+			<polygon class="st4" points="154.3,208.8 108.2,152.1 100.7,197.8    " fill="#ffffff"/>
+			<polygon class="st4" points="39.1,167.5 75.4,125.3 108.2,152.1    " fill="#ffffff"/>
+			<polygon class="st3" points="75.4,125.3 26,114.4 39.1,167.5    " fill="#ffffff"/>
+			<polygon class="st3" points="35.3,55.3 -27.1,27.5 26,114.4    " fill="#ffffff"/>
+			<polygon class="st4" points="-27.1,27.5 -18.1,-21.6 35.3,55.3    " fill="#ffffff"/>
+			<polygon class="st5" points="-11.2,104 26,114.4 -27.1,27.5    " fill="#ffffff"/>
+			<polygon class="st4" points="-27,27.5 -65.7,76.7 -11.2,104    " fill="#ffffff"/>
+			<polygon class="st3" points="-73.1,152.1 -11.2,104 -65.7,76.7    " fill="#ffffff"/>
+			<polygon class="st4" points="26,-66.8 -18.1,-21.6 39.1,-13.7    " fill="#ffffff"/>
+			<polygon class="st4" points="26,114.4 -18.1,159.7 39.1,167.5    " fill="#ffffff"/>
+		</g>
+	</g>
+	<path class="st0" d="M559.6,105.3c0-7.3,6.1-13.4,13.3-13.4c7.3,0,13.4,6.1,13.4,13.4c0,7.1-6.1,13.3-13.4,13.3   C565.7,118.5,559.6,112.4,559.6,105.3z" fill="#ffffff"/>
+	<path class="st8" d="M75.6,57.4c10,0,18.1,8.1,18.1,18.1s-8.1,18.1-18.1,18.1s-18.1-8.1-18.1-18.1S65.5,57.4,75.6,57.4z    M451.3,21.4h-21V58c-0.3,5.8,0,12.5,0,19.7c0,22.2,18,40.2,40.2,40.2c0.1,0,0.1,0,0.2,0l0,0h4.6v-21h-4.8   c-10.6,0-19.2-8.6-19.2-19.2V58.6h23.9v-21h-23.9V21.4z M232.6,21.4h20.2v57c0,22.2-18,40.2-40.2,40.2c-22.2,0-40.2-18-40.2-40.2   c0-22.2,18-40.2,40.2-40.2c7.3,0,14.1,2,20,5.3V21.4z M231.8,78.4c0-10.6-8.6-19.2-19.2-19.2c-10.6,0-19.2,8.6-19.2,19.2   s8.6,19.2,19.2,19.2C223.2,97.5,231.8,89,231.8,78.4z M558.9,86.5h-54.1c2.7,8,9.7,12.2,19.1,12.2c9.5,0,12.5-2.1,17.9-4.3l13,12.5   c-6.9,6.7-16.1,11.6-31.7,11.6c-19.2,0-42.2-13.3-42.2-39.9c0-27.1,23.2-40.4,40.8-40.4C539.3,38.2,563.8,51.5,558.9,86.5z    M538.1,70c-2.4-7.7-9.7-11.6-16.4-11.6c-6.7,0-13.6,3.9-16.5,11.6H538.1z M384.5,38.2c-22.2,0-40.2,18-40.2,40.2   c0,0.1,0,0.1,0,0.2l0,0v38.7h21V78.4c0-10.6,8.6-19.2,19.2-19.2c10.6,0,19.2,8.6,19.2,19.2V117h21V78.4   C424.6,56.2,406.6,38.2,384.5,38.2z M338.7,79.3V117h-20.2v-6.4c-0.5,1.2-2.3,3.1-5.3,4.8c-1.9,1.1-4.1,1.7-6.2,2.2   c-5.3,1.2-11,1.3-16.9,0c-16.6-3.6-29.4-17.6-31.4-34.5c-2.9-25.4,17.9-46.8,43.2-44.8C322.8,40,338.7,58.2,338.7,79.3z    M317.7,78.4c0-10.6-8.6-19.2-19.2-19.2c-10.6,0-19.2,8.6-19.2,19.2s8.6,19.2,19.2,19.2C309.1,97.5,317.7,89,317.7,78.4z" fill="#ffffff"/>
+</g>
+</svg>

@@ -6,6 +6,7 @@ import { PostButton } from "@/components/post-button";
 
 import { PageSheet } from "@/components/ui/page-sheet";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 const STATUS: Record<string, string> = { pending: "Waiting for a check", published: "Public", rejected: "Not published", withdrawn: "Withdrawn" };
@@ -17,6 +18,7 @@ export default async function ReviewsPage({ params }: { params: Promise<{ org: s
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const [can, mine] = await Promise.all([reviewable(org), myReviews(org)]);
 
   return (

@@ -6,6 +6,7 @@ import { gbp, lineHref } from "@/lib/ui/format";
 import { AppLogo } from "@/components/ui/atoms";
 import { AppPanelSlot } from "@/components/ui/app-panel";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 const STATUS: Record<FunctionStatus, string> = {
@@ -58,7 +59,7 @@ function JobCard({ org, f }: { org: string; f: MapFunction }) {
       {f.status === "checking" ? <p className="mut">We&apos;re checking which accounts belong here.</p> : null}
       {f.suggestion && f.status === "gap" ? (
         <div className="bm">
-          <AppLogo name={f.suggestion.name} size="s" />
+          <AppLogo name={f.suggestion.name} id={f.suggestion.id} size="s" />
           <span>
             Best match <b>{f.suggestion.name}</b> <span className="fig mut">{f.suggestion.match}%</span>
           </span>
@@ -79,6 +80,7 @@ export default async function MapPage({ params, searchParams }: { params: Promis
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const m = await stackMapView(org);
   const head = (
     <div className="ph">

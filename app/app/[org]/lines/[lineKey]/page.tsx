@@ -3,6 +3,7 @@ import { requireOrgReader } from "@/lib/auth/session";
 import { lineView } from "@/lib/read/views";
 import { isPriority } from "@/lib/rank/priority";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 /**
@@ -17,6 +18,7 @@ export default async function LinePage({ params, searchParams }: { params: Promi
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const key = decodeURIComponent(lineKey);
   const l = await lineView(org, key);
   if (!l) redirect(`/app/${org}/statements/pl`);

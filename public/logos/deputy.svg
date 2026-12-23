@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 451.39 122.79">
+    <defs>
+        <style>
+            .prefix__cls-2 {
+                fill: #ffff
+            }
+
+            .prefix__cls-3 {
+                fill: #ffff
+            }
+        </style>
+    </defs>
+    <g id="prefix__Layer_2" data-name="Layer 2">
+        <g id="prefix__Layer_1-2" data-name="Layer 1">
+            <path fill="#0000" d="M0 0h451.39v122.79H0z" />
+            <g id="prefix__Layer_2-2" data-name="Layer 2">
+                <g id="prefix__white-rgb">
+                    <g id="prefix__type">
+                        <path id="prefix__type_CompoundPathItem_" data-name="type CompoundPathItem"
+                            class="prefix__cls-2"
+                            d="M174.25 33.48a19.28 19.28 0 00-17.2 11.19V34.52h-13.34V111h13.78V85.64s3.44 10.53 19 10.53c13.6 0 25.23-12.53 25.23-31.11s-11.52-31.58-27.47-31.58m-2.06 49c-8.43 0-14.7-6.39-14.7-17.32s6.27-18 14.7-18c8.67 0 14.59 7.19 14.59 17.91s-5.92 17.43-14.59 17.43" />
+                        <path id="prefix__type_CompoundPathItem_2" data-name="type CompoundPathItem 2"
+                            class="prefix__cls-2"
+                            d="M60.52 13.4v28.51C56 35 50.4 33.52 44.18 33.52c-16.09 0-27.7 12.67-27.7 31.38s11.61 31.27 27.7 31.27c6.22 0 14.72-4.1 17.37-11.12v10.66H75V13.4zm-14.26 69c-8.75 0-14.72-6.67-14.72-17.47s6-17.59 14.72-17.59c8.51 0 14.82 6.43 14.82 17.47s-6.31 17.56-14.82 17.56" />
+                        <path id="prefix__type_PathItem_" data-name="type PathItem" class="prefix__cls-2"
+                            d="M244.25 72.81c0 5.93-4.57 9.6-11.63 9.6-5.47 0-11.28-2.45-11.28-11.9v-36h-13.28v38.8c0 12.43 6.66 22.76 20.79 22.76 7.35 0 15.13-5.6 16.41-10.46v10H258V34.52h-13.75z" />
+                        <path id="prefix__type_PathItem_2" data-name="type PathItem 2" class="prefix__cls-2"
+                            d="M276.69 22.34s-.61 12.18-11.6 12.18V47.4h6.51v31c0 12.3 5.71 17.66 16.65 17.66a41.11 41.11 0 0010.91-1.48v-14a19.92 19.92 0 01-8.16 1.83c-3 0-5.52-1.25-5.52-5.13V47.4h21.37l14 46.23-6.54 17.37h14.32l27.59-76.46h-14.81l-13 39.78L316 34.52h-30.5V22.34z" />
+                        <path id="prefix__type_CompoundPathItem_3" data-name="type CompoundPathItem 3"
+                            class="prefix__cls-2"
+                            d="M96.1 58.42h26.65c-.35-7.64-4.55-12.35-12.23-12.35-8 0-13.38 5-14.39 12.35m16.2 37.89c-17.34 0-31.1-11.85-31.1-30.85 0-20.36 13.27-32 29.33-32 14.31 0 26.39 8.9 26.39 31 0 1.49-.11 3.09-.23 4.8H96c.58 8.92 8.72 13.23 18.66 13.23 12.84 0 19.55-4.59 19.55-4.59l.06 13.1s-7.45 5.27-22 5.27" />
+                    </g>
+                    <g id="prefix__logoMark">
+                        <path id="prefix__logoMark_PathItem_" data-name="logoMark PathItem" class="prefix__cls-3"
+                            d="M400.11 52.84l-.06.1a12.64 12.64 0 00-1.28 2.92l-8.06 27.51h11.86l7.14-24.3a1.95 1.95 0 013.36-.71L424.78 71l6-10.49-9.03-9.51a13.34 13.34 0 00-21.64 1.85" />
+                        <path id="prefix__logoMark_PathItem_2" data-name="logoMark PathItem 2" class="prefix__cls-3"
+                            d="M392.21 48.37l-.07-.11a13.46 13.46 0 00-1.9-2.54l-19.79-20.79L364.26 35 382 53.58a1.85 1.85 0 01.44 1.94 1.9 1.9 0 01-1.5 1.32l-16.75 3.85 6.06 10.47L383 68a13.34 13.34 0 009.26-19.66" />
+                        <path id="prefix__logoMark_PathItem_3" data-name="logoMark PathItem 3" class="prefix__cls-3"
+                            d="M400 43.92h.13a13.28 13.28 0 003.14-.37l27.83-6.75-5.56-10.4-25 6.06a1.94 1.94 0 01-2.35-1.46 1.91 1.91 0 01.06-1.11l5-16.41h-12.06l-3.62 12.6a13.32 13.32 0 008.07 17 13.12 13.12 0 004.35.78" />
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

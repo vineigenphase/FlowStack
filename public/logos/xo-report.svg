@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 635" role="img" aria-label="XO Report logo white on transparent background">
+  <defs>
+    <style>
+      .stroke { fill: none; stroke: #ffffff; stroke-width: 18; stroke-linejoin: round; stroke-linecap: round; }
+      .fill { fill: #ffffff; }
+      .t { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Cube icon -->
+  <g transform="translate(40,28)">
+    <polygon class="stroke" points="345,22 95,118 345,226 595,118"/>
+    <polygon class="stroke" points="95,118 95,432 345,568 345,226"/>
+    <polygon class="stroke" points="595,118 595,432 345,568 345,226"/>
+
+    <!-- x on left face -->
+    <g transform="translate(205,355) rotate(-16)">
+      <rect x="-22" y="-110" width="44" height="240" class="fill"/>
+      <rect x="-22" y="-110" width="44" height="240" class="fill" transform="rotate(56)"/>
+    </g>
+
+    <!-- o on right face -->
+    <path class="fill" fill-rule="evenodd" d="M 470 330
+      m -78 0
+      a 78 110 20 1 0 156 0
+      a 78 110 20 1 0 -156 0
+      z
+      M 470 330
+      m -40 0
+      a 40 63 20 1 1 80 0
+      a 40 63 20 1 1 -80 0
+      z"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(735,80)">
+    <text class="t" x="0" y="370" font-size="390" letter-spacing="2">report</text>
+  </g>
+</svg>

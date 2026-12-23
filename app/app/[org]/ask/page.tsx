@@ -6,6 +6,7 @@ import { AskBox } from "@/components/ask-box";
 
 import { PageSheet } from "@/components/ui/page-sheet";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 export default async function AskPage({ params }: { params: Promise<{ org: string }> }) {
@@ -23,6 +24,7 @@ export default async function AskPage({ params }: { params: Promise<{ org: strin
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const s = await getSettings(org);
   const written = env().LLM_ENABLED && Boolean(env().ANTHROPIC_API_KEY);
   return (

@@ -1,10 +1,24 @@
 /**
- * App UI (brief 23 Dec 2026) atoms: AppLogo (initials tile until logos have a licensed source), StatusChip,
- * MappingTag and the lock icon. Server-safe, no state.
+ * App UI (brief 23 Dec 2026) atoms: AppLogo, StatusChip, MappingTag and the lock icon. Server-safe, no state.
+ * Logos are each app's own Xero App Store listing logo (owner has permission, 23 Dec 2026), self-hosted under
+ * /logos by `pnpm logos:fetch`; apps without one get an initials tile.
  */
+import logoMap from "@/catalog/logos.json";
 import { STATE_LABEL } from "@/lib/ui/format";
 
-export function AppLogo({ name, size }: { name: string; size?: "s" | "xl" }) {
+// Each logo sits on its listing's own tile colour (many are white marks), as on the Xero App Store.
+const LOGOS = (logoMap as { logos: Record<string, { file: string; color: string | null }> }).logos;
+
+export function AppLogo({ name, id, size }: { name: string; id?: string; size?: "s" | "xl" }) {
+  const logo = id ? LOGOS[id] : undefined;
+  if (logo) {
+    return (
+      <span className={size ? `lg im ${size}` : "lg im"} style={logo.color ? { background: logo.color, borderColor: logo.color } : undefined} aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element -- tiny self-hosted logos, no optimisation needed */}
+        <img src={`/logos/${logo.file}`} alt="" decoding="async" />
+      </span>
+    );
+  }
   const init = name
     .replace(/[^A-Za-z0-9 ]/g, "")
     .split(/\s+/)

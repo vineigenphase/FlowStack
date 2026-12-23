@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { body, handle, type Params } from "@/lib/api";
 import { requireOrgMember } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { afterInstallView, markInstalled } from "@/lib/checkins";
 
 export const dynamic = "force-dynamic";
@@ -17,6 +18,7 @@ const Install = z.object({
 export const GET = handle(async (_req: Request, { params }: Params<{ org: string }>) => {
   const { org } = await params;
   await requireOrgMember(org);
+  await requireTrialOpen(org);
   return { installs: await afterInstallView(org) };
 });
 
@@ -24,6 +26,7 @@ export const GET = handle(async (_req: Request, { params }: Params<{ org: string
 export const POST = handle(async (req: Request, { params }: Params<{ org: string }>) => {
   const { org } = await params;
   const u = await requireOrgMember(org);
+  await requireTrialOpen(org);
   const b = await body(req, Install);
   return markInstalled(org, { ...b, userId: u.userId });
 });

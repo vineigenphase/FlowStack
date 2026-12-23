@@ -632,3 +632,9 @@ Branch `security` off `hotfix/open-redirect` (= main c1dd2e9 + 84524df). Not mer
 - Deviations: branched from dev, not main (main lacks the security build). There's no accuracy lab, so `/admin/match-model` previews draft vs active against an answer key (`match_model_labels`); auto-calibration is not built. Value is computed on v2 and joined onto v1 by (flag, app). Bills and invoices are all counted, because Xero gives no source field. Overdue contacts come from ACCREC invoices. Existing orgs are grandfathered to `business`.
 - The client dev-tools "what-if" weights panel is gone, as is the Weight column in the breakdown. Model tuning is server-only.
 - 22 Dec: full suite 687/687 in two batches, eslint + tsc clean, eval gate passes; mocks regenerated. Landing calculator default changed £55,000 → £50,000 (private constant out of the bundle).
+
+## App UI (23 Dec 2026)
+- Visual system per the app UI brief; artifact CSS in `app/ui.css` scoped under `.ui`, colours as `--ui-*` tokens (CLAUDE.md §1).
+- **App logos** (owner: we have permission to use each app's Xero App Store listing logo): `pnpm logos:fetch` reads the local listing captures (gitignored) and self-hosts each logo in `public/logos/`, mapped in `catalog/logos.json` (with the listing's tile colour, since many marks are white). SVGs with script, handlers, foreignObject, external references or external entities are refused; `/logos/*` is served with a no-script sandbox CSP. Apps with no captured listing (e.g. Brightpearl, Gusto, Spendesk) show initials.
+- **Trial end** (owner): straight to choosing a plan, enforced server-side (`lib/plan` `redirectIfTrialEnded` on pages, `requireTrialOpen` on org data routes; tests/trial-end.test.ts checks every route and page).
+- Local browser checks: see memory recipe — PGlite dir must live outside the repo or Turbopack reload-loops; Playwright via Edge (`channel: "msedge"`).

@@ -8,6 +8,7 @@ import { day, gbp, lineHref } from "@/lib/ui/format";
 import { AppLogo } from "@/components/ui/atoms";
 import { PageSheet } from "@/components/ui/page-sheet";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 const CHECK_LABEL: Record<string, string> = { d7: "Day 7", d30: "Day 30", d90: "Day 90", renewal: "Before renewal" };
@@ -56,6 +57,7 @@ export default async function AfterPage({ params }: { params: Promise<{ org: str
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const rows = await afterInstallView(org);
 
   return (
@@ -75,7 +77,7 @@ export default async function AfterPage({ params }: { params: Promise<{ org: str
       {rows.map((r) => (
         <section key={r.id} className="ai">
           <div className="hd">
-            <AppLogo name={r.name} />
+            <AppLogo name={r.name} id={r.appId} />
             <h2>{r.name}</h2>
             {r.source === "detected" ? <span className="stt cov">seen in your bills</span> : null}
           </div>

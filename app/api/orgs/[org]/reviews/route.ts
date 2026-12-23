@@ -1,5 +1,6 @@
 import { body, handle, type Params } from "@/lib/api";
 import { requireOrgMember } from "@/lib/auth/session";
+import { requireTrialOpen } from "@/lib/plan";
 import { myReviews, reviewable, ReviewInput, submitReview } from "@/lib/reviews";
 
 export const dynamic = "force-dynamic";
@@ -8,6 +9,7 @@ export const dynamic = "force-dynamic";
 export const GET = handle(async (_req: Request, { params }: Params<{ org: string }>) => {
   const { org } = await params;
   await requireOrgMember(org);
+  await requireTrialOpen(org);
   return { reviewable: await reviewable(org), mine: await myReviews(org) };
 });
 
@@ -15,5 +17,6 @@ export const GET = handle(async (_req: Request, { params }: Params<{ org: string
 export const POST = handle(async (req: Request, { params }: Params<{ org: string }>) => {
   const { org } = await params;
   const u = await requireOrgMember(org);
+  await requireTrialOpen(org);
   return submitReview(org, u.userId, await body(req, ReviewInput));
 });

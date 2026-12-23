@@ -9,6 +9,7 @@ import { AppLogo } from "@/components/ui/atoms";
 import { AppPanelSlot } from "@/components/ui/app-panel";
 import { PageSheet } from "@/components/ui/page-sheet";
 
+import { redirectIfTrialEnded } from "@/lib/plan";
 export const dynamic = "force-dynamic";
 
 const MARKETS = ["UK", "US", "CA", "AU"] as const;
@@ -27,6 +28,7 @@ export default async function OrgAppsPage({ params, searchParams }: { params: Pr
   } catch {
     return null;
   }
+  await redirectIfTrialEnded(org);
   const cats = appCategories();
   const job = cats.find((c) => c.key === sp.job)?.key;
   const market = MARKETS.find((m) => m === sp.market);
@@ -113,7 +115,7 @@ export default async function OrgAppsPage({ params, searchParams }: { params: Pr
           {apps.map((a) => (
             <Link key={a.id} className={`dg dr${sp.app === a.id ? " sel" : ""}`} href={here({ app: a.id })} scroll={false}>
               <span className="an">
-                <AppLogo name={a.name} />
+                <AppLogo name={a.name} id={a.id} />
                 <span>
                   <span className="t">
                     <b>{a.name}</b>
