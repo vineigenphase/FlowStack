@@ -16,11 +16,26 @@ const RAW = "data/xero-apps/handoff/enrichment_run/raw";
 const DIR = "data/xero-apps/directory.json";
 const OUT = "public/logos";
 const MAP = "catalog/logos.json";
+const VENDOR = "catalog/logos-vendor.json";
 const MAX_BYTES = 250_000;
 const TYPES: Record<string, string> = { "image/svg+xml": "svg", "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp" };
 const force = process.argv.includes("--force");
 /** Listing slug → catalogue id where the names differ. */
 const ALIASES: Record<string, string> = { "chartmogul-sync": "chartmogul", "lightspeed-restaurant-k-series": "lightspeed" };
+/**
+ * Catalogue apps whose listing isn't in the UK captures: logo taken from their listing in another Xero App Store
+ * region (checked 25 Dec 2026). Same rules as the rest: Xero listing logos only, self-hosted, SVG safety check.
+ */
+const EXTRA: { id: string; slug: string; listing: string; url: string; color: string }[] = [
+  { id: "gusto", slug: "gusto", listing: "https://apps.xero.com/us/app/gusto", url: "https://images.ctfassets.net/8y4on51kf6pi/1UmNe9OC5wEulgEQegbpmE/969b3be62fe419d00d72444578619a09/gusto-logo-image.svg", color: "#F15E4E" },
+  { id: "weel", slug: "weel", listing: "https://apps.xero.com/au/app/weel", url: "https://images.ctfassets.net/8y4on51kf6pi/4c4f2845-0dd8-48eb-ac1e-e8abf9078cee/babf414cc2c1258dc2c2de99ed4a2ac6/Weel_lockup_HORZ_REV_sRGB__1_.svg", color: "#407A7D" },
+  { id: "pinch", slug: "pinch-payments", listing: "https://apps.xero.com/au/app/pinch-payments", url: "https://images.ctfassets.net/8y4on51kf6pi/pinch-payments-logo-image/9b35810cce10740ed37ddec44997a98f/pinch-payments-logo-image.svg", color: "#311b92" },
+];
+
+/** Illustrator leaves hidden <image> placeholders pointing at a local file (e.g. DataSights); they never render, so drop them. */
+export function stripHiddenImages(text: string): string {
+  return text.replace(/<image\b[^>]*display\s*:\s*none[^>]*?(?:\/>|>\s*<\/image>)/gi, "");
+}
 
 type Raw = { slug?: string; name?: string; logo?: { url?: string; hexColor?: string } | null };
 type Entry = { id: string; yamlId: string | null; listing?: { slug: string | null } };
@@ -56,10 +71,16 @@ async function main() {
   const catalogByName = new Map(catalogApps().map((a) => [norm(a.name), a.id]));
   const map: Record<string, { file: string; color: string | null }> = {};
   const counts = { ok: 0, kept: 0, noLogo: 0, rejected: 0, failed: 0 };
+  const jobs: { slug: string; url: string | null; hex: string | null; ids: string[] }[] = [];
   for (const f of fs.readdirSync(RAW).filter((x) => x.endsWith(".json")).sort()) {
     const r = JSON.parse(fs.readFileSync(path.join(RAW, f), "utf8")) as Raw;
     const slug = r.slug ?? f.replace(/\.json$/, "");
     const url = r.logo?.url ? (r.logo.url.startsWith("//") ? `https:${r.logo.url}` : r.logo.url) : null;
+    const byName = ALIASES[slug] ?? (r.name ? catalogByName.get(norm(r.name)) : undefined);
+    jobs.push({ slug, url, hex: r.logo?.hexColor ?? null, ids: [...(idsBySlug.get(slug) ?? [`xa-${slug}`]), ...(byName ? [byName] : [])] });
+  }
+  for (const x of EXTRA) jobs.push({ slug: x.slug, url: x.url, hex: x.color, ids: [x.id] });
+  for (const { slug, url, hex, ids } of jobs) {
     if (!url || !/^https:\/\/images\.ctfassets\.net\//.test(url)) {
       counts.noLogo++;
       continue;
@@ -71,11 +92,12 @@ async function main() {
         const res = await fetch(url, { headers: { "user-agent": "FlowStack-logo-fetch" } });
         const type = (res.headers.get("content-type") ?? "").split(";")[0]!.trim();
         const ext = TYPES[type];
-        const buf = Buffer.from(await res.arrayBuffer());
+        let buf = Buffer.from(await res.arrayBuffer());
         if (!res.ok || !ext || buf.length > MAX_BYTES) {
           counts.failed++;
           continue;
         }
+        if (ext === "svg") buf = Buffer.from(stripHiddenImages(buf.toString("utf8")), "utf8");
         if (ext === "svg" && unsafeSvg(buf.toString("utf8"))) {
           counts.rejected++;
           continue;
@@ -89,10 +111,12 @@ async function main() {
         continue;
       }
     } else counts.kept++;
-    const color = /^#[0-9a-f]{6}$/i.test(r.logo?.hexColor ?? "") ? r.logo!.hexColor! : null;
-    const byName = ALIASES[slug] ?? (r.name ? catalogByName.get(norm(r.name)) : undefined);
-    for (const id of [...(idsBySlug.get(slug) ?? [`xa-${slug}`]), ...(byName ? [byName] : [])]) map[id] ??= { file: file!, color };
+    const color = /^#[0-9a-f]{6}$/i.test(hex ?? "") ? hex : null;
+    for (const id of ids) map[id] ??= { file: file!, color };
   }
+  // Apps with no Xero listing: logos from the company's own site, committed under public/logos/vendor-*, kept here.
+  const vendor = JSON.parse(fs.readFileSync(VENDOR, "utf8")) as { logos: Record<string, { file: string; color: string | null }> };
+  for (const [id, v] of Object.entries(vendor.logos)) map[id] ??= { file: v.file, color: v.color };
   const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)));
   fs.writeFileSync(MAP, JSON.stringify({ source: "Each app's Xero App Store listing logo (owner has permission to use them, 23 Dec 2026)", logos: sorted }, null, 1) + "\n");
   console.log(`logos: ${counts.ok} fetched, ${counts.kept} kept, ${counts.noLogo} without a logo, ${counts.rejected} rejected SVGs, ${counts.failed} failed; ${Object.keys(sorted).length} app ids mapped`);
