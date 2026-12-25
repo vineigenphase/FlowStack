@@ -1,0 +1,2237 @@
+{
+ "_sample": "SAMPLE DATA",
+ "BankTransactions": [
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000001",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1762306497061+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 28.6
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000002",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1762557320044+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 104.08
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000003",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763084378425+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 132.15
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000004",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763330254479+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 150.48
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000005",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763890840954+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 100.84
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000006",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1764218931332+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 142.56
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000007",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1764716810666+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 24.03
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000008",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765114248429+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 89.82
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000009",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765658544132+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 66.57
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000010",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1766225039485+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 121.47
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000011",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1766761093049+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 175.04
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000012",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1767142297994+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 15.32
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000013",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1767439527157+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 64.96
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000014",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768115238182+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 131.14
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000015",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768622760388+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 108.11
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000016",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768897708003+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 133.66
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000017",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1769517806390+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 63.44
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000018",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1769829756825+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 92.86
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000019",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770418212238+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 68.56
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000020",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770736018153+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 9.97
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000021",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1771309626119+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 66.94
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000022",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1771453252533+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 108.91
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000023",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1772020471727+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 42.9
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000024",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1772551256344+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 82.57
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000025",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1772890037659+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 131.81
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000026",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1773406652681+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 78.93
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000027",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1773784869914+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 163.84
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000028",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1774278389699+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 128.9
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000029",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1774620631123+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 47.33
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000030",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1775200519394+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 69.14
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000031",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1775694058554+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 150
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000032",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1776210290399+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 60.37
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000033",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1776708634164+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 138.75
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000034",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777080504580+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 39.23
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000035",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777518439811+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 115.75
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000036",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777918459197+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 38.78
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000037",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1778455226247+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 44.71
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000038",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1778894046932+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 155.45
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000039",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1779434501517+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 141.58
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000040",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1779702612330+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 45.99
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000041",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1780284722744+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 105.24
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000042",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1780689085171+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 36.81
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000043",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1781192003684+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 166.51
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000044",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1781574054673+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 113.54
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000045",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782005277428+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 62.91
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000046",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782437436117+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 140.77
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000047",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782696413396+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 86.89
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000048",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1783157327723+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 53.91
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000049",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1783816666207+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 143.37
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000050",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784330114725+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 109.51
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000051",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784638150961+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 161.08
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000052",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1785101432399+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 158.11
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000053",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1785498063544+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 164.1
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000054",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1785938273220+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 121.02
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000055",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786448667313+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 142.47
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000056",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786915446664+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 67.28
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000057",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1787227877263+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 103.24
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000058",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1787669299350+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 152.11
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000059",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1788324172660+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 78.23
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000060",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1788847860826+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 120.98
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000061",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1789090404618+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 99.6
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000062",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1789748253740+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 15.64
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000063",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1790091893526+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 78.2
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000064",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1790381776234+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 67.85
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000065",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1791099523878+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 133.64
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000066",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1791253157779+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 153.09
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000067",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792037826757+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 13.47
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000068",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792424673079+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 43.43
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000069",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792776447182+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 26.43
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000070",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1793264392052+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 110.7
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000071",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1762325842402+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 224.57
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000072",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1762940859993+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 286.15
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000073",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763327363147+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 108.07
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000074",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763916089440+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 480.84
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000075",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1764573058527+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 478.79
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000076",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765082364968+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 425.95
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000077",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765570476790+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 419.76
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000078",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1766120777568+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 331.85
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000079",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1766601600524+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 395.23
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000080",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1767411935235+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 124.12
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000081",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1767782632937+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 212.98
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000082",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768393423011+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 547.61
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000083",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768972245038+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 343.89
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000084",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1769604383898+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 362.63
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000085",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770319144954+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 551.13
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000086",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770968016508+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 186.72
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000087",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1771532675819+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 46.45
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000088",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1771760740567+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 499.56
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000089",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1772563777546+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 224.61
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000090",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1773115840240+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 124.21
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000091",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1773845420307+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 22
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000092",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1774223274119+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 299.08
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000093",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1774695395483+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 184.69
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000094",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1775570497749+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 490.9
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000095",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1775908300519+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 16.83
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000096",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1776376794339+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 488.02
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000097",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777055815752+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 231.19
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000098",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777685446377+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 80.89
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000099",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1778056470994+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 496.99
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000100",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1778801101503+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 129.89
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000101",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1779276212202+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 248.23
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000102",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1779938763096+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 185.92
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000103",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1780425909230+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 558.27
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000104",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1781327787559+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 368.07
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000105",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1781892803593+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 293.34
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000106",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782331511033+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 251.76
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000107",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782931605901+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 379.63
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000108",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1783430432532+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 251.67
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000109",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784123123245+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 426.72
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000110",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784478030306+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 392.95
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000111",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784993556656+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 112.34
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000112",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1785693923433+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 338.19
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000113",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786267419364+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 143.44
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000114",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786879276816+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 208.34
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000115",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1787569271884+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 113.42
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000116",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1788012361117+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 78.93
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000117",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1788342309684+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 342.64
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000118",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1789315365360+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 451.5
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000119",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1789615971693+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 558.05
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000120",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1790371216918+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 293.98
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000121",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1790888359526+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 384.32
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000122",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1791582258876+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 215.84
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000123",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1791862055219+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 366.99
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000124",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792551262689+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 545.07
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000125",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792998997802+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 480.25
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000126",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1762627124736+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 9.47
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000127",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763066394494+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 36.52
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000128",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763785833085+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 9.5
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000129",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765172362402+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 38.85
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000130",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765479998240+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 2.23
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000131",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1766871917097+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 11.6
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000132",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1767263791678+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 27.65
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000133",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768685074577+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 20.39
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000134",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1769663524363+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 16.85
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000135",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770199791072+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 29.41
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000136",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770961780645+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 36.49
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000137",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1771766631933+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 9.7
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000138",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1772725779461+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 11.48
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000139",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1773749120354+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 37.33
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000140",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1774556198379+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 14.66
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000141",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1775444228044+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 22.24
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000142",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1776039867903+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 39.81
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000143",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777375904321+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 20.52
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000144",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777936190334+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 14.88
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000145",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1778789949493+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 29.01
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000146",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1779689459378+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 6.27
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000147",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1780684722762+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 20.01
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000148",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1781427653512+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 14.22
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000149",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782161334262+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 22.52
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000150",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1783314548074+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 13.43
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000151",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784365705207+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 39.95
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000152",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1784843537832+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 12.38
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000153",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786046189514+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 20.64
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000154",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786927783735+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 36.23
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000155",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1787995334641+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 39.07
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000156",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1788568794375+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 29.58
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000157",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1789377018736+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 37.6
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000158",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1790091724588+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 23.33
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000159",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1791407635592+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 21.45
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000160",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792354720495+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 6.91
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000161",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792757208265+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "404",
+     "LineAmount": 22.68
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000162",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1762306623529+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 35.03
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000163",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1763767181747+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 25
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000164",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765479310370+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 82.93
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000165",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1765808126460+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 18.56
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000166",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1767758089934+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 77.5
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000167",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1768893782048+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 59.74
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000168",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1769891225740+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 7.14
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000169",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1770872403488+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 38.73
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000170",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1772330424007+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 11.14
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000171",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1774291017603+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 20.81
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000172",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1775059435564+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 71.95
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000173",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1776262552491+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 31.64
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000174",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1777733536822+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 38.29
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000175",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1778576014649+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 25.55
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000176",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1780307402993+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 52.9
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000177",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1781189673260+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 22.89
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000178",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1782741246227+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 84.44
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000179",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1783853772555+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 52.97
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000180",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1785525734880+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 71.08
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000181",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1786385834702+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 51.49
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000182",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1787346945572+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 65.44
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000183",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1788907913163+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 85.55
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000184",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1789785891250+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 38.55
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000185",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1791692617933+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 23.8
+    }
+   ]
+  },
+  {
+   "BankTransactionID": "00000000-0000-0015-0000-000000000186",
+   "Status": "AUTHORISED",
+   "IsReconciled": false,
+   "Date": "/Date(1792792983922+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 23.43
+    }
+   ]
+  }
+ ]
+}

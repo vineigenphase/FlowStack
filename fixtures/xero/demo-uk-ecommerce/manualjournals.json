@@ -1,0 +1,985 @@
+{
+ "_sample": "SAMPLE DATA",
+ "ManualJournals": [
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000001",
+   "Date": "/Date(1764460800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal November",
+   "UpdatedDateUTC": "/Date(1764547200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23287.98
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2561.68
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1164.4
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27014.06
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000002",
+   "Date": "/Date(1764460800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment November stock count",
+   "UpdatedDateUTC": "/Date(1764547200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -689.17
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 689.17
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000003",
+   "Date": "/Date(1764460800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation November",
+   "UpdatedDateUTC": "/Date(1764547200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000004",
+   "Date": "/Date(1764460800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees November",
+   "UpdatedDateUTC": "/Date(1764547200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3904.33
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3904.33
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000005",
+   "Date": "/Date(1767139200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal December",
+   "UpdatedDateUTC": "/Date(1767225600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23966.58
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2636.32
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1198.33
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27801.230000000003
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000006",
+   "Date": "/Date(1767139200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment December stock count",
+   "UpdatedDateUTC": "/Date(1767225600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -362.47
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 362.47
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000007",
+   "Date": "/Date(1767139200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation December",
+   "UpdatedDateUTC": "/Date(1767225600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000008",
+   "Date": "/Date(1767139200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees December",
+   "UpdatedDateUTC": "/Date(1767225600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 4223.34
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -4223.34
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000009",
+   "Date": "/Date(1769817600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal January",
+   "UpdatedDateUTC": "/Date(1769904000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23733.93
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2610.73
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1186.7
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27531.36
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000010",
+   "Date": "/Date(1769817600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment January stock count",
+   "UpdatedDateUTC": "/Date(1769904000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -7456.95
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 7456.95
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000011",
+   "Date": "/Date(1769817600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation January",
+   "UpdatedDateUTC": "/Date(1769904000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000012",
+   "Date": "/Date(1769817600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees January",
+   "UpdatedDateUTC": "/Date(1769904000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 4428.9
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -4428.9
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000013",
+   "Date": "/Date(1769817600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Accruals and prepayments Q1",
+   "UpdatedDateUTC": "/Date(1769904000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2505.14
+    },
+    {
+     "AccountCode": "800",
+     "LineAmount": -1664.44
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000014",
+   "Date": "/Date(1772236800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal February",
+   "UpdatedDateUTC": "/Date(1772323200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23544.54
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2589.9
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1177.23
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27311.670000000002
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000015",
+   "Date": "/Date(1772236800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment February stock count",
+   "UpdatedDateUTC": "/Date(1772323200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": 7133.06
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": -7133.06
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000016",
+   "Date": "/Date(1772236800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation February",
+   "UpdatedDateUTC": "/Date(1772323200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000017",
+   "Date": "/Date(1772236800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees February",
+   "UpdatedDateUTC": "/Date(1772323200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3618.7
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3618.7
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000018",
+   "Date": "/Date(1774915200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal March",
+   "UpdatedDateUTC": "/Date(1775001600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 25055.88
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2756.15
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1252.79
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -29064.820000000003
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000019",
+   "Date": "/Date(1774915200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment March stock count",
+   "UpdatedDateUTC": "/Date(1775001600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": 7870.06
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": -7870.06
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000020",
+   "Date": "/Date(1774915200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation March",
+   "UpdatedDateUTC": "/Date(1775001600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000021",
+   "Date": "/Date(1774915200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees March",
+   "UpdatedDateUTC": "/Date(1775001600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3796
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3796
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000022",
+   "Date": "/Date(1777507200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal April",
+   "UpdatedDateUTC": "/Date(1777593600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23770.85
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2614.79
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1188.54
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27574.18
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000023",
+   "Date": "/Date(1777507200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment April stock count",
+   "UpdatedDateUTC": "/Date(1777593600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": 2314.16
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": -2314.16
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000024",
+   "Date": "/Date(1777507200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation April",
+   "UpdatedDateUTC": "/Date(1777593600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000025",
+   "Date": "/Date(1777507200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees April",
+   "UpdatedDateUTC": "/Date(1777593600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3888.92
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3888.92
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000026",
+   "Date": "/Date(1777507200000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Accruals and prepayments Q2",
+   "UpdatedDateUTC": "/Date(1777593600000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2997.72
+    },
+    {
+     "AccountCode": "800",
+     "LineAmount": -1921.69
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000027",
+   "Date": "/Date(1780185600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal May",
+   "UpdatedDateUTC": "/Date(1780272000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 25114.87
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2762.64
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1255.74
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -29133.25
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000028",
+   "Date": "/Date(1780185600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment May stock count",
+   "UpdatedDateUTC": "/Date(1780272000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": 5305.77
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": -5305.77
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000029",
+   "Date": "/Date(1780185600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation May",
+   "UpdatedDateUTC": "/Date(1780272000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000030",
+   "Date": "/Date(1780185600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees May",
+   "UpdatedDateUTC": "/Date(1780272000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3351.04
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3351.04
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000031",
+   "Date": "/Date(1782777600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal June",
+   "UpdatedDateUTC": "/Date(1782864000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 24955.51
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2745.11
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1247.78
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -28948.399999999998
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000032",
+   "Date": "/Date(1782777600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment June stock count",
+   "UpdatedDateUTC": "/Date(1782864000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -6539.42
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 6539.42
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000033",
+   "Date": "/Date(1782777600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation June",
+   "UpdatedDateUTC": "/Date(1782864000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000034",
+   "Date": "/Date(1782777600000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees June",
+   "UpdatedDateUTC": "/Date(1782864000000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 4597.83
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -4597.83
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000035",
+   "Date": "/Date(1785456000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal July",
+   "UpdatedDateUTC": "/Date(1785542400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 25366.89
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2790.36
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1268.34
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -29425.59
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000036",
+   "Date": "/Date(1785456000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment July stock count",
+   "UpdatedDateUTC": "/Date(1785542400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -6910.16
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 6910.16
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000037",
+   "Date": "/Date(1785456000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation July",
+   "UpdatedDateUTC": "/Date(1785542400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000038",
+   "Date": "/Date(1785456000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees July",
+   "UpdatedDateUTC": "/Date(1785542400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3811.11
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3811.11
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000039",
+   "Date": "/Date(1785456000000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Accruals and prepayments Q3",
+   "UpdatedDateUTC": "/Date(1785542400000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2907.58
+    },
+    {
+     "AccountCode": "800",
+     "LineAmount": -3747.96
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000040",
+   "Date": "/Date(1788134400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal August",
+   "UpdatedDateUTC": "/Date(1788220800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23287.68
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2561.64
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1164.38
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27013.7
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000041",
+   "Date": "/Date(1788134400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment August stock count",
+   "UpdatedDateUTC": "/Date(1788220800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": 5539.76
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": -5539.76
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000042",
+   "Date": "/Date(1788134400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation August",
+   "UpdatedDateUTC": "/Date(1788220800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000043",
+   "Date": "/Date(1788134400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees August",
+   "UpdatedDateUTC": "/Date(1788220800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 3518.15
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -3518.15
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000044",
+   "Date": "/Date(1790726400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal September",
+   "UpdatedDateUTC": "/Date(1790812800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23880.02
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2626.8
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1194
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -27700.82
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000045",
+   "Date": "/Date(1790726400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment September stock count",
+   "UpdatedDateUTC": "/Date(1790812800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": 4334.13
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": -4334.13
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000046",
+   "Date": "/Date(1790726400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation September",
+   "UpdatedDateUTC": "/Date(1790812800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000047",
+   "Date": "/Date(1790726400000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees September",
+   "UpdatedDateUTC": "/Date(1790812800000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 2994.02
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -2994.02
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000048",
+   "Date": "/Date(1793404800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Payroll journal October",
+   "UpdatedDateUTC": "/Date(1793491200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "477",
+     "LineAmount": 23213.32
+    },
+    {
+     "AccountCode": "478",
+     "LineAmount": 2553.47
+    },
+    {
+     "AccountCode": "479",
+     "LineAmount": 1160.67
+    },
+    {
+     "AccountCode": "825",
+     "LineAmount": -26927.46
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000049",
+   "Date": "/Date(1793404800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Stock adjustment October stock count",
+   "UpdatedDateUTC": "/Date(1793491200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "630",
+     "LineAmount": -3479.75
+    },
+    {
+     "AccountCode": "310",
+     "LineAmount": 3479.75
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000050",
+   "Date": "/Date(1793404800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Depreciation October",
+   "UpdatedDateUTC": "/Date(1793491200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "416",
+     "LineAmount": 450
+    },
+    {
+     "AccountCode": "711",
+     "LineAmount": -450
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000051",
+   "Date": "/Date(1793404800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Amazon settlement fees October",
+   "UpdatedDateUTC": "/Date(1793491200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 2888.42
+    },
+    {
+     "AccountCode": "201",
+     "LineAmount": -2888.42
+    }
+   ]
+  },
+  {
+   "ManualJournalID": "00000000-0000-0011-0000-000000000052",
+   "Date": "/Date(1793404800000+0000)/",
+   "Status": "POSTED",
+   "Narration": "Accruals and prepayments Q4",
+   "UpdatedDateUTC": "/Date(1793491200000+0000)/",
+   "JournalLines": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2730.24
+    },
+    {
+     "AccountCode": "800",
+     "LineAmount": -3796.17
+    }
+   ]
+  }
+ ]
+}

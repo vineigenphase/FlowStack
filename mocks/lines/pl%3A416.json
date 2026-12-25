@@ -7,7 +7,7 @@
   "share": 0.0033,
   "band": null,
   "state": "fine",
-  "flagId": "5d9993e9-4174-4638-9e06-4ce950ff1daf",
+  "flagId": "85a6251e-b07e-4a22-a46e-d1a19f02aaff",
   "topApp": null,
   "coveredBy": null,
   "savesMonth": null,
@@ -33,8 +33,8 @@
   "band": null,
   "ruleId": "fine_as_is",
   "ruleVersion": 3,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -85,7 +85,10 @@
     "value": 857.14
    }
   ],
-  "manualJournals": null,
+  "manualJournals": {
+   "count12m": 12,
+   "recurring": true
+  },
   "manualHoursMonth": null
  },
  "cause": null,

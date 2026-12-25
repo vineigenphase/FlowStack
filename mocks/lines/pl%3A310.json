@@ -7,15 +7,15 @@
   "share": 0.5047,
   "band": "high",
   "state": "flagged",
-  "flagId": "1c75ac2d-c8e2-4a98-9ac9-b9bcb1e057de",
+  "flagId": "1623619b-b067-48d1-9831-d5f2d383cc2c",
   "topApp": {
    "id": "brightpearl",
    "name": "Brightpearl",
    "match": 87
   },
   "coveredBy": null,
-  "savesMonth": null,
-  "netValueYear": null,
+  "savesMonth": 2,
+  "netValueYear": 748,
   "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
@@ -37,8 +37,8 @@
   "band": "high",
   "ruleId": "cost_of_sales_stock",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -89,8 +89,11 @@
     "value": 129285.71
    }
   ],
-  "manualJournals": null,
-  "manualHoursMonth": null
+  "manualJournals": {
+   "count12m": 12,
+   "recurring": true
+  },
+  "manualHoursMonth": 2.37
  },
  "cause": "Purchases this size are usually captured and costed by an inventory or bill-capture app.",
  "detectedInArea": [],
@@ -121,10 +124,10 @@
     "quality": 2,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 2,
+   "grossValueYear": 748,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 748,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",
@@ -158,10 +161,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 2,
+   "grossValueYear": 748,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 748,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",
@@ -195,10 +198,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 2,
+   "grossValueYear": 748,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 748,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",

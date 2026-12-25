@@ -7,7 +7,7 @@
   "share": 0.0036,
   "band": "low",
   "state": "covered",
-  "flagId": "43ad97af-7202-4df8-9e9b-d335ce67c368",
+  "flagId": "75921afd-4752-42f7-8319-38a3864e63c0",
   "topApp": {
    "id": "adfin",
    "name": "Adfin",
@@ -40,10 +40,10 @@
   "band": "low",
   "ruleId": "receivables",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "manualJournals": null,
-  "manualHoursMonth": null
+  "manualHoursMonth": 1
  },
  "cause": "Money owed by customers at this level is usually chased by a collections app.",
  "detectedInArea": [
@@ -87,10 +87,10 @@
     "quality": 2,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 0.5,
+   "grossValueYear": 187,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 187,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "You already pay for it (£1,020 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",

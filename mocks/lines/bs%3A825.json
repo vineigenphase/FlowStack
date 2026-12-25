@@ -7,15 +7,15 @@
   "share": 0.0167,
   "band": "low",
   "state": "flagged",
-  "flagId": "22ca5e14-586a-4ebe-b0a3-23bce52a5543",
+  "flagId": "25e6f9bd-980e-4067-85c9-f3899c30ca96",
   "topApp": {
    "id": "brightpay",
    "name": "BrightPay",
    "match": 20
   },
   "coveredBy": null,
-  "savesMonth": null,
-  "netValueYear": null,
+  "savesMonth": 1,
+  "netValueYear": 374,
   "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
@@ -37,8 +37,8 @@
   "band": "low",
   "ruleId": "payroll_liabilities",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -89,8 +89,11 @@
     "value": 9800
    }
   ],
-  "manualJournals": null,
-  "manualHoursMonth": null
+  "manualJournals": {
+   "count12m": 12,
+   "recurring": true
+  },
+  "manualHoursMonth": 1.5
  },
  "cause": "PAYE, NI and pension balances usually come from a payroll app's journal. Check how these reach Xero.",
  "detectedInArea": [],
@@ -119,10 +122,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 1,
+   "grossValueYear": 374,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 374,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "No integration with the apps you keep. Price not published · we're checking",

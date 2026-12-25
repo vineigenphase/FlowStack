@@ -1,0 +1,1229 @@
+{
+ "_sample": "SAMPLE DATA",
+ "Invoices": [
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000001",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1761970393402+0000)/",
+   "DueDate": "/Date(1764562393402+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 978.65
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000002",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1762504477621+0000)/",
+   "DueDate": "/Date(1765096477621+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4822.07
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000003",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1763053838674+0000)/",
+   "DueDate": "/Date(1765645838674+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000006"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2457.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000004",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1763396076300+0000)/",
+   "DueDate": "/Date(1765988076300+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3953.58
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000005",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1764031469590+0000)/",
+   "DueDate": "/Date(1766623469590+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000010"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4132.54
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000006",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1764309314100+0000)/",
+   "DueDate": "/Date(1766901314100+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000013"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1927.9
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000007",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1764849267235+0000)/",
+   "DueDate": "/Date(1767441267235+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3952.83
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000008",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1765203880116+0000)/",
+   "DueDate": "/Date(1767795880116+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000008"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5257.56
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000009",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1765794682153+0000)/",
+   "DueDate": "/Date(1768386682153+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000016"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2557.61
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000010",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1765947618931+0000)/",
+   "DueDate": "/Date(1768539618931+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000003"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2573.59
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000011",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1766385969241+0000)/",
+   "DueDate": "/Date(1768977969241+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000006"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3236.84
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000012",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1766858510837+0000)/",
+   "DueDate": "/Date(1769450510837+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000009"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3010.06
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000013",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1767262875943+0000)/",
+   "DueDate": "/Date(1769854875943+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000002"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2030.61
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000014",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1767790307406+0000)/",
+   "DueDate": "/Date(1770382307406+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000012"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 536.67
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000015",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1768351662451+0000)/",
+   "DueDate": "/Date(1770943662451+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000001"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4665.36
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000016",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1768604245643+0000)/",
+   "DueDate": "/Date(1771196245643+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000010"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2347.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000017",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1769048456059+0000)/",
+   "DueDate": "/Date(1771640456059+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000016"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4846.79
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000018",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1769727768666+0000)/",
+   "DueDate": "/Date(1772319768666+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4737.8
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000019",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1770155102756+0000)/",
+   "DueDate": "/Date(1772747102756+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 6354.94
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000020",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1770286073013+0000)/",
+   "DueDate": "/Date(1772878073013+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2729.1
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000021",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1770790877594+0000)/",
+   "DueDate": "/Date(1773382877594+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000017"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2111.47
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000022",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1771435082397+0000)/",
+   "DueDate": "/Date(1774027082397+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000004"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5321.44
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000023",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1771654751264+0000)/",
+   "DueDate": "/Date(1774246751264+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000016"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1814.76
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000024",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1772174214889+0000)/",
+   "DueDate": "/Date(1774766214889+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000018"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5384.44
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000025",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1772710283817+0000)/",
+   "DueDate": "/Date(1775302283817+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000015"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 6062.91
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000026",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1772935965216+0000)/",
+   "DueDate": "/Date(1775527965216+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000008"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1117.81
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000027",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1773690127328+0000)/",
+   "DueDate": "/Date(1776282127328+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000003"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3310.08
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000028",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1774064366036+0000)/",
+   "DueDate": "/Date(1776656366036+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000007"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2839.75
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000029",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1774543067800+0000)/",
+   "DueDate": "/Date(1777135067800+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 426.42
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000030",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1774945321748+0000)/",
+   "DueDate": "/Date(1777537321748+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000001"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3085.99
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000031",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1775209422513+0000)/",
+   "DueDate": "/Date(1777801422513+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000010"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1556.97
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000032",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1775856525582+0000)/",
+   "DueDate": "/Date(1778448525582+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000008"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5427.33
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000033",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1776003932467+0000)/",
+   "DueDate": "/Date(1778595932467+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000008"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3999.71
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000034",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1776455475386+0000)/",
+   "DueDate": "/Date(1779047475386+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000013"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1538.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000035",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1777138550497+0000)/",
+   "DueDate": "/Date(1779730550497+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000004"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2048.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000036",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1777296495750+0000)/",
+   "DueDate": "/Date(1779888495750+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000001"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1075.45
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000037",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1777750624098+0000)/",
+   "DueDate": "/Date(1780342624098+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000015"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3469.48
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000038",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1778331553741+0000)/",
+   "DueDate": "/Date(1780923553741+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 846.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000039",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1778696407909+0000)/",
+   "DueDate": "/Date(1781288407909+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000017"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3810.92
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000040",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1779206922774+0000)/",
+   "DueDate": "/Date(1781798922774+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000012"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 879.65
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000041",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1779812714259+0000)/",
+   "DueDate": "/Date(1782404714259+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000014"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5559.27
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000042",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1780044303776+0000)/",
+   "DueDate": "/Date(1782636303776+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5727.04
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000043",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1780681521111+0000)/",
+   "DueDate": "/Date(1783273521111+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000012"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5994.22
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000044",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1780913555010+0000)/",
+   "DueDate": "/Date(1783505555010+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5755.28
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000045",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1781541405176+0000)/",
+   "DueDate": "/Date(1784133405176+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1108.57
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000046",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1781985011635+0000)/",
+   "DueDate": "/Date(1784577011635+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000007"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1811.84
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000047",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1782310853909+0000)/",
+   "DueDate": "/Date(1784902853909+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000008"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5689.78
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000048",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1782675993220+0000)/",
+   "DueDate": "/Date(1785267993220+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000017"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3971.28
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000049",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1783020133538+0000)/",
+   "DueDate": "/Date(1785612133538+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000015"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5783.18
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000050",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1783469202151+0000)/",
+   "DueDate": "/Date(1786061202151+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000006"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3695.45
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000051",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1783858351206+0000)/",
+   "DueDate": "/Date(1786450351206+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000009"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5282.37
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000052",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1784499808059+0000)/",
+   "DueDate": "/Date(1787091808059+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5665.23
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000053",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1784809747750+0000)/",
+   "DueDate": "/Date(1787401747750+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 516.8
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000054",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1785194593048+0000)/",
+   "DueDate": "/Date(1787786593048+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5766.73
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000055",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1785703593591+0000)/",
+   "DueDate": "/Date(1788295593591+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4932.19
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000056",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1786109699744+0000)/",
+   "DueDate": "/Date(1788701699744+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000008"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4539.63
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000057",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1786493633611+0000)/",
+   "DueDate": "/Date(1789085633611+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000005"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3483.87
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000058",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1787135978823+0000)/",
+   "DueDate": "/Date(1789727978823+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000012"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 520.58
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000059",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1787453337871+0000)/",
+   "DueDate": "/Date(1790045337871+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000004"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4588.35
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000060",
+   "Type": "ACCREC",
+   "Status": "PAID",
+   "Date": "/Date(1788045374902+0000)/",
+   "DueDate": "/Date(1790637374902+0000)/",
+   "AmountDue": 0,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000011"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 939.43
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000061",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1788430163438+0000)/",
+   "DueDate": "/Date(1791022163438+0000)/",
+   "AmountDue": 2276.75,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000015"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5323.03
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000062",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1788715319327+0000)/",
+   "DueDate": "/Date(1791307319327+0000)/",
+   "AmountDue": 3351.09,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000001"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3333.57
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000063",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1789134318529+0000)/",
+   "DueDate": "/Date(1791726318529+0000)/",
+   "AmountDue": 2901.97,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000002"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 3394.85
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000064",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1789724615622+0000)/",
+   "DueDate": "/Date(1792316615622+0000)/",
+   "AmountDue": 4675.78,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000018"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 4525.97
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000065",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1789994643625+0000)/",
+   "DueDate": "/Date(1792586643625+0000)/",
+   "AmountDue": 6022.82,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000006"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5671.28
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000066",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1790464108019+0000)/",
+   "DueDate": "/Date(1793056108019+0000)/",
+   "AmountDue": 3441.39,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000012"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 6246.45
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000067",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1790936885133+0000)/",
+   "DueDate": "/Date(1793528885133+0000)/",
+   "AmountDue": 3950.33,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000002"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 1360.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000068",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1791618415680+0000)/",
+   "DueDate": "/Date(1794210415680+0000)/",
+   "AmountDue": 4077.28,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000012"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 6381.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000069",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1792046935636+0000)/",
+   "DueDate": "/Date(1794638935636+0000)/",
+   "AmountDue": 1674.38,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000004"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 586.99
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000070",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1792277894924+0000)/",
+   "DueDate": "/Date(1794869894924+0000)/",
+   "AmountDue": 3263.03,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000016"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5449.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000071",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1792631850669+0000)/",
+   "DueDate": "/Date(1795223850669+0000)/",
+   "AmountDue": 4064.58,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000001"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 5354.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0013-0000-000000000072",
+   "Type": "ACCREC",
+   "Status": "AUTHORISED",
+   "Date": "/Date(1793353058956+0000)/",
+   "DueDate": "/Date(1795945058956+0000)/",
+   "AmountDue": 4021.21,
+   "Contact": {
+    "ContactID": "00000000-0000-0014-0000-000000000009"
+   },
+   "LineItems": [
+    {
+     "AccountCode": "260",
+     "LineAmount": 2235.92
+    }
+   ]
+  }
+ ]
+}

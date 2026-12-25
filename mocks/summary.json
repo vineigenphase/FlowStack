@@ -1,13 +1,13 @@
 {
  "totals": {
-  "lines": 14,
-  "manual": 0,
-  "hours": 0,
-  "gross": 0,
+  "lines": 15,
+  "manual": 16,
+  "hours": 9,
+  "gross": 3366,
   "cost": 0,
-  "net": 0,
-  "apps": 0,
-  "fte": 0
+  "net": 3366,
+  "apps": 3,
+  "fte": 0.06
  },
  "totalsTrial": {
   "lines": 1,
@@ -27,7 +27,7 @@
  },
  "atStake": 1432900,
  "atStakeLabel": "of this year's costs run through lines with no app behind them",
- "flaggedLines": 13,
+ "flaggedLines": 14,
  "totalLines": 42,
  "appsInUse": 4,
  "appsMatched": 12,
@@ -42,15 +42,15 @@
    "share": 0.5047,
    "band": "high",
    "state": "flagged",
-   "flagId": "1c75ac2d-c8e2-4a98-9ac9-b9bcb1e057de",
+   "flagId": "1623619b-b067-48d1-9831-d5f2d383cc2c",
    "topApp": {
     "id": "brightpearl",
     "name": "Brightpearl",
     "match": 87
    },
    "coveredBy": null,
-   "savesMonth": null,
-   "netValueYear": null,
+   "savesMonth": 2,
+   "netValueYear": 748,
    "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
@@ -63,15 +63,15 @@
    "share": 0.5622,
    "band": "high",
    "state": "flagged",
-   "flagId": "55e126b2-4740-4bc6-8218-cc12f9b0c175",
+   "flagId": "0c0b0d62-12fd-40a5-8de1-4a374dc5d615",
    "topApp": {
     "id": "brightpearl",
     "name": "Brightpearl",
     "match": 93
    },
    "coveredBy": null,
-   "savesMonth": null,
-   "netValueYear": null,
+   "savesMonth": 1,
+   "netValueYear": 374,
    "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
@@ -84,7 +84,7 @@
    "share": 0.0937,
    "band": "medium",
    "state": "flagged",
-   "flagId": "3e5aff42-390b-4248-bf56-54fb0bc5d7ef",
+   "flagId": "78eed091-b867-403f-b08c-bfd947c3e74f",
    "topApp": {
     "id": "brightpay",
     "name": "BrightPay",
@@ -105,15 +105,15 @@
    "share": 0.0792,
    "band": "medium",
    "state": "flagged",
-   "flagId": "f2a295fa-d407-43a4-bdcc-d2ace04d4a42",
+   "flagId": "fcbb4ffb-4851-4098-bf66-40500df01fe2",
    "topApp": {
     "id": "airwallex",
     "name": "Airwallex",
     "match": 50
    },
    "coveredBy": null,
-   "savesMonth": null,
-   "netValueYear": null,
+   "savesMonth": 0.5,
+   "netValueYear": 187,
    "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
@@ -126,15 +126,15 @@
    "share": 0.0669,
    "band": "medium",
    "state": "flagged",
-   "flagId": "507943a4-8a6f-4e3a-b66e-05e59391133d",
+   "flagId": "f174c219-4868-47aa-82d8-2e6121c4f2f8",
    "topApp": {
     "id": "brightpearl",
     "name": "Brightpearl",
     "match": 48
    },
    "coveredBy": null,
-   "savesMonth": null,
-   "netValueYear": null,
+   "savesMonth": 1,
+   "netValueYear": 374,
    "handledBy": null,
    "oneOffNote": null,
    "snoozedUntil": null
@@ -303,11 +303,11 @@
    "flagged": true,
    "atStake": 51146.77,
    "band": "medium",
-   "flagId": "8a3b6964-7cd9-404d-85e2-bf3f7fd1d1c6",
+   "flagId": "c2f04475-82bc-47d8-a166-71086d475fbd",
    "lineKey": "trend:stock_days"
   }
  ],
- "lastRefreshAt": "2026-12-22T14:52:08.077Z",
+ "lastRefreshAt": "2026-12-25T14:17:23.090Z",
  "refreshing": false,
  "sample": true,
  "banners": [
