@@ -7,7 +7,7 @@
   "share": 0.3569,
   "band": "high",
   "state": "covered",
-  "flagId": "0777ef39-cc5e-4dd0-b824-9cebd5a7383a",
+  "flagId": "18db6c0a-b758-4733-ad1a-cdefafaec712",
   "topApp": {
    "id": "a2x",
    "name": "A2X",
@@ -40,8 +40,8 @@
   "band": "high",
   "ruleId": "sales_capture",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -92,8 +92,11 @@
     "value": 91428.57
    }
   ],
-  "manualJournals": null,
-  "manualHoursMonth": null
+  "manualJournals": {
+   "count12m": 12,
+   "recurring": true
+  },
+  "manualHoursMonth": 1.5
  },
  "cause": "Sales this size usually flow into Xero from an EPOS, ecommerce or invoicing app.",
  "detectedInArea": [
@@ -166,10 +169,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 1.5,
+   "grossValueYear": 561,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 561,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "You already pay for it (£588 over 12 months). Works directly with Shopify, which you keep. Price not published · we're checking",
@@ -203,10 +206,10 @@
     "quality": 2,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 1,
+   "grossValueYear": 374,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 374,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "You already pay for it (£14,400 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",
@@ -241,10 +244,10 @@
     "quality": 2,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 1,
+   "grossValueYear": 374,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 374,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "You already pay for it (£1,020 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",
@@ -278,10 +281,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 1.5,
+   "grossValueYear": 561,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 561,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "You already pay for it (£3,588 over 12 months). Works directly with A2X, which you keep. Price not published · we're checking",

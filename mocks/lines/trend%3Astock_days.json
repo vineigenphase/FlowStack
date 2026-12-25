@@ -7,7 +7,7 @@
   "share": 0.0285,
   "band": "medium",
   "state": "flagged",
-  "flagId": "8a3b6964-7cd9-404d-85e2-bf3f7fd1d1c6",
+  "flagId": "c2f04475-82bc-47d8-a166-71086d475fbd",
   "topApp": {
    "id": "brightpearl",
    "name": "Brightpearl",
@@ -37,8 +37,8 @@
   "band": "medium",
   "ruleId": "trend_stock_days",
   "ruleVersion": 1,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2026-01-31",

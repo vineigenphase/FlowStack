@@ -7,15 +7,15 @@
   "share": 0.1635,
   "band": "high",
   "state": "flagged",
-  "flagId": "7e058881-ea97-4760-8767-5a442ab61f3f",
+  "flagId": "9e1b08db-3360-49f4-8da3-dee72644ef0b",
   "topApp": {
    "id": "airwallex",
    "name": "Airwallex",
    "match": 57
   },
   "coveredBy": null,
-  "savesMonth": null,
-  "netValueYear": null,
+  "savesMonth": 0,
+  "netValueYear": 0,
   "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
@@ -37,8 +37,8 @@
   "band": "high",
   "ruleId": "supplier_bills",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -89,8 +89,11 @@
     "value": 96000
    }
   ],
-  "manualJournals": null,
-  "manualHoursMonth": null
+  "manualJournals": {
+   "count12m": 4,
+   "recurring": false
+  },
+  "manualHoursMonth": 0.11
  },
  "cause": "Bills at this volume are usually captured by an app rather than keyed by hand.",
  "detectedInArea": [],
@@ -123,10 +126,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 0,
+   "grossValueYear": 0,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 0,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",

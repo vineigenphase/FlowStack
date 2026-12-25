@@ -1,0 +1,4085 @@
+{
+ "_sample": "SAMPLE DATA",
+ "Invoices": [
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000001",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762027620909+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8820.26
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000002",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762169702241+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4395.89
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000003",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762416331748+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2057.23
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000004",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762627171629+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2857.95
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000005",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762908260579+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3375.48
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000006",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763075760186+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2615.15
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000007",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763170850317+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4106.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000008",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763402541126+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2655.64
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000009",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763668830563+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6000.95
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000010",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763821566672+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3736.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000011",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764012858868+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7630.59
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000012",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764233578390+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2809.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000013",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764451429759+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5745.2
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000014",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764622627066+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3793.72
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000015",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764936890714+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3283.01
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000016",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765036404235+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3570.68
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000017",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765343392055+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4992.14
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000018",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765439558792+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7458.79
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000019",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765654664289+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8493.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000020",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765870937808+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4125.24
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000021",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766053415728+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3882.83
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000022",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766210104327+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2382.78
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000023",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766524013623+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8009.23
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000024",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766761415955+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5171.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000025",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766949230588+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5649.27
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000026",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767072457901+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9044.79
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000027",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767343358495+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2036.12
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000028",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767504435905+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5004.18
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000029",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767749806706+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3036.46
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000030",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767935540508+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4098.01
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000031",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768087641162+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7610.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000032",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768376740500+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7523.26
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000033",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768453416270+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8014.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000034",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768732965551+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2235.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000035",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768909718146+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7075.84
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000036",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769137488284+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8586.54
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000037",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769360583176+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4106.54
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000038",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769473745102+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6019.37
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000039",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769682641677+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8845.37
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000040",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769905658444+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6076.85
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000041",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770164124212+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2886.56
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000042",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770375279103+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4747.84
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000043",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770530757723+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2570.22
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000044",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770741302149+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3958.92
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000045",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770868208747+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3119.4
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000046",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771110815957+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5148.35
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000047",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771280070610+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8548.36
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000048",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771489751818+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5636.4
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000049",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771678486932+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7148.76
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000050",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771963634513+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9324.34
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000051",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772165278075+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7340.48
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000052",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772356269094+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9241.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000053",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772603674870+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4657.23
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000054",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772766535911+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3596.44
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000055",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772996172900+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7181.16
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000056",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773131473823+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4013.77
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000057",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773387692914+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5250.78
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000058",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773631818353+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8410.14
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000059",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773686845754+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8199.55
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000060",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774041742509+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7355.16
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000061",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774108437854+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3044.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000062",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774401523276+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2704.81
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000063",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774563308464+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9388.55
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000064",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774770272387+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6961.86
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000065",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775040746699+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4748.53
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000066",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775125033679+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7764.41
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000067",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775390756953+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5986.63
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000068",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775512476517+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5473
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000069",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775715325115+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8288.57
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000070",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776030182315+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9195.36
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000071",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776145200759+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3861.25
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000072",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776368821413+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5089.74
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000073",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776542028990+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5699.54
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000074",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776788242813+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5901.69
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000075",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776934309145+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2408.04
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000076",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777240680306+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2548.91
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000077",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777349826046+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8981.96
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000078",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777662899880+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7152.9
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000079",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777747216102+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7204.79
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000080",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778009359723+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5158.89
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000081",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778233364430+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7114.71
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000082",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778381356292+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8664.8
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000083",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778591734248+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4684.23
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000084",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778818887839+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3530.51
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000085",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779080013647+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3053.56
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000086",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779177488196+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3638.64
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000087",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779485796848+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2414.77
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000088",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779676691540+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7960.76
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000089",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779851981707+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4266.33
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000090",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780087791037+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 1928.89
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000091",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780295547193+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 1803.16
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000092",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780405673718+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3252.15
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000093",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780665804623+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3981.62
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000094",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780766766115+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9334.9
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000095",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781099817640+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2958.27
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000096",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781213017736+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2075.55
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000097",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781398827493+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7652.32
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000098",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781673320836+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5636.84
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000099",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781860494473+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4779.85
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000100",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782079076743+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9309.27
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000101",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782209957942+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7060.75
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000102",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782506771134+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8121.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000103",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782644541655+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3761.57
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000104",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782929767082+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4312.24
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000105",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783006218844+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6616.76
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000106",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783191403746+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8965.82
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000107",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783419764245+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4622.18
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000108",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783685300392+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3814.09
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000109",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783808411854+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8125.55
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000110",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784015940645+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7981.07
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000111",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784265776859+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3904.06
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000112",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784450581345+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8229.9
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000113",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784613449458+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8526.63
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000114",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784809140266+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2225.16
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000115",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785103119498+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2002.99
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000116",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785344413304+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5732.53
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000117",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785493743987+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5430.52
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000118",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785660770107+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3841.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000119",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785862847639+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8618.47
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000120",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786151977308+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2440.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000121",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786258965148+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7204.82
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000122",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786562477666+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5385.47
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000123",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786765569693+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8538.39
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000124",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786834095910+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2802.36
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000125",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787148308366+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7786.14
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000126",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787264871220+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6340.89
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000127",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787448997204+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2897.3
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000128",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787703101096+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4791.27
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000129",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787857047021+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3819.41
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000130",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788040660467+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8538.96
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000131",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788251750087+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4272.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000132",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788439002454+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7132.63
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000133",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788710495508+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 2751.3
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000134",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788849676253+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5632.46
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000135",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789077159228+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4505.52
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000136",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789364882500+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4632.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000137",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789591063877+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3229.14
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000138",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789778880921+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 9091.04
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000139",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789872562596+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5367.35
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000140",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790192999937+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3484.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000141",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790350669446+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8081.94
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000142",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790495773138+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8814.35
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000143",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790816267937+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3899.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000144",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790873450849+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5661.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000145",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791144340002+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8885.2
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000146",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791345714107+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7083.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000147",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791476847436+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 3301.86
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000148",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791778407057+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 5832.25
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000149",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791969889358+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6235.87
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000150",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792133486722+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4694.09
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000151",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792292937440+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6652.24
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000152",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792597781639+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 7650.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000153",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792841376799+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 8589.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000154",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792917706875+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 4847.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000155",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1793190823982+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6573.19
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000156",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1793405679306+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "310",
+     "LineAmount": 6608.27
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000157",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762366898839+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1176.33
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000158",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762585804705+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1363.86
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000159",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763620827717+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2047.73
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000160",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763916747173+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2140.77
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000161",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764583148954+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1597.75
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000162",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765081389091+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1604.74
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000163",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765972487354+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2191.41
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000164",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766302861202+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1256.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000165",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767252840811+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1151.19
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000166",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767534519106+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 896.59
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000167",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768316201077+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1534.2
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000168",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768715080749+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1341.93
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000169",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769512603846+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1151.69
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000170",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769884000883+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2156.26
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000171",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770784322921+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 934.11
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000172",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771139374289+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 769.33
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000173",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772069524892+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2048.9
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000174",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772538635291+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 618.59
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000175",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773094938983+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1771.55
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000176",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773603110253+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1155.8
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000177",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774428156101+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2154.91
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000178",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775002759329+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1442.75
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000179",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775650990119+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1900.8
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000180",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776014705995+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1024.98
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000181",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776611497616+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2273.18
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000182",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777371582464+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1531.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000183",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777920267486+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 666.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000184",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778799731321+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2015.08
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000185",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779349243471+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1519
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000186",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779609621780+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1740.11
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000187",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780259446300+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2100.7
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000188",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781005508892+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1335.26
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000189",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781679563791+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 672.17
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000190",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782379878217+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 907.09
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000191",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782852215507+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2266.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000192",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783341269203+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2223.88
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000193",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784250204053+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1052.55
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000194",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784579642390+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 978.16
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000195",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785256237986+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1162.7
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000196",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785790948576+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 811.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000197",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786348866798+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1759.1
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000198",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786930018430+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 758.32
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000199",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787749122048+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 857.93
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000200",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788478610971+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1842.46
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000201",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789072595038+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2162.99
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000202",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789254931243+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1266.03
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000203",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789962846540+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 2365.47
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000204",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790517858958+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 956.16
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000205",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791453199637+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 795.49
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000206",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792009628717+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1119.1
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000207",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792605928019+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1628.65
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000208",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1793341953119+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "320",
+     "LineAmount": 1284.51
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000209",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762785131356+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 835.97
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000210",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764221153139+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 338.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000211",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765184732557+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 661.53
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000212",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766227369067+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 702.09
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000213",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767407936142+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 605.26
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000214",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769073771455+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 400.41
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000215",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770826505080+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 352.75
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000216",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771869725262+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 656.87
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000217",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773277799030+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1235.53
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000218",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773877066291+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 840.14
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000219",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776073278937+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1169.01
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000220",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776961590590+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1568.72
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000221",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778097555101+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1602.36
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000222",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779732996600+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 457.81
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000223",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781324558620+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1163.47
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000224",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781800718551+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 422.26
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000225",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783390636387+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 787.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000226",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784405753620+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 564.37
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000227",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786152202654+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 357.54
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000228",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787880811970+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 567.44
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000229",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789250525488+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1738.95
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000230",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790243807838+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 778.94
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000231",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791470384243+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1748.42
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000232",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792692561371+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "325",
+     "LineAmount": 1145.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000233",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762282418278+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 4007.25
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000234",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763226641155+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1771.87
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000235",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764103785118+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2945.11
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000236",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764920862506+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3781.6
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000237",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765156942231+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 805.25
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000238",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766387212210+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3139.39
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000239",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766765852555+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1116.01
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000240",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767927212218+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1112.14
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000241",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768731517771+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2442.86
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000242",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769607833947+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 483.88
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000243",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770046178282+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1909.61
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000244",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771225115864+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2708.94
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000245",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771814773352+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3518.57
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000246",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772732515534+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 270.47
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000247",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773066451816+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3238.23
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000248",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774280691723+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1501.61
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000249",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774813995993+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 457.76
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000250",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775700950583+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2649.64
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000251",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776580301107+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 4081.31
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000252",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776960265867+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3050.44
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000253",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778277399692+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3437.25
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000254",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778815256589+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 327.15
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000255",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779562115181+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2015.93
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000256",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780104156445+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2207.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000257",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781424691035+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 959.93
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000258",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781908497797+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3760.99
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000259",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782648171462+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3172.15
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000260",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783410658894+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 823.32
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000261",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784499526987+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1813.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000262",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784947726514+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3871.94
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000263",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785943782779+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3940.33
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000264",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786710767090+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3859.05
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000265",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787582179873+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3631.84
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000266",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788346917852+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 1691.94
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000267",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789050899073+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3495.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000268",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790149605443+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 3339.59
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000269",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790642084547+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2925.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000270",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791422852914+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 2312.03
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000271",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792498198778+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 540.93
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000272",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792732546921+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "400",
+     "LineAmount": 4035.75
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000273",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762068851881+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000274",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765423678318+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000275",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769053293566+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000276",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771589628274+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000277",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772523532530+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000278",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1775456100669+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000279",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779245455306+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000280",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781460388163+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000281",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783987871889+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000282",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785859416124+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000283",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788928978041+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000284",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1791777212045+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "412",
+     "LineAmount": 650
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000285",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765592820104+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "433",
+     "LineAmount": 2271.24
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000286",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778306273648+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "433",
+     "LineAmount": 2250.61
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000287",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762784502415+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000288",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765891216084+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000289",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768765318840+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000290",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771351989580+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000291",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773023682476+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000292",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1777091094101+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000293",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779267164706+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000294",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781248016759+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000295",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784013291660+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000296",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786903840349+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000297",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788806925176+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000298",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792951305246+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "469",
+     "LineAmount": 3500
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000299",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1762038631999+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 115.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000300",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763401636337+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 426.08
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000301",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1764536309784+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 375.39
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000302",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1765814442395+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 290.77
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000303",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766185788113+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 131.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000304",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1767247518459+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 278.58
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000305",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769035470826+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 372.17
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000306",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1769445148728+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 175.21
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000307",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770908988106+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 150.96
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000308",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1771488058436+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 49.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000309",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1772974505347+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 447.2
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000310",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1773917392915+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 281.05
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000311",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774586979619+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 183.92
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000312",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776447005410+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 218.45
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000313",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776883260145+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 281.76
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000314",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778291746962+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 305.64
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000315",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779565805429+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 132.35
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000316",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1779923922862+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 178.38
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000317",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1781029875954+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 362.25
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000318",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1782613721472+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 273.4
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000319",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783182797600+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 47.65
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000320",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1784100952442+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 390.44
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000321",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1785725317200+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 256.15
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000322",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786590372600+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 39.51
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000323",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1787762267867+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 383.78
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000324",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788804509049+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 393.82
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000325",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1789582168024+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 407.24
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000326",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1790685490256+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 40.34
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000327",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792015634277+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 183.12
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000328",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1793210247155+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "485",
+     "LineAmount": 255.9
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000329",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1763233450908+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 131.7
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000330",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1766415898585+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 151.29
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000331",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1768432894327+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 127
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000332",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1770992844766+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 131.09
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000333",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1774430517070+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 166.13
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000334",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1776457408496+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 123.04
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000335",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1778326730764+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 130.64
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000336",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1780999299250+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 168.37
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000337",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1783699242124+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 130.87
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000338",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1786437915413+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 125.5
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000339",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1788926999250+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 141.41
+    }
+   ]
+  },
+  {
+   "InvoiceID": "00000000-0000-0012-0000-000000000340",
+   "Type": "ACCPAY",
+   "Status": "PAID",
+   "Date": "/Date(1792490905493+0000)/",
+   "LineItems": [
+    {
+     "AccountCode": "489",
+     "LineAmount": 165.87
+    }
+   ]
+  }
+ ]
+}

@@ -5,13 +5,17 @@
   "name": "Increase in PAYE & NI Payable",
   "value": 800,
   "share": 0.0004,
-  "band": null,
-  "state": "fine",
-  "flagId": "54e424a4-b02d-43a9-8bce-92f1e5c3e824",
-  "topApp": null,
+  "band": "low",
+  "state": "flagged",
+  "flagId": "95f082da-f121-4732-884f-4d36c259877a",
+  "topApp": {
+   "id": "brightpay",
+   "name": "BrightPay",
+   "match": 18
+  },
   "coveredBy": null,
-  "savesMonth": null,
-  "netValueYear": null,
+  "savesMonth": 1,
+  "netValueYear": 374,
   "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
@@ -30,16 +34,127 @@
    "value": 1793200
   },
   "materiality": 0.0004,
-  "band": null,
+  "band": "low",
   "ruleId": "payroll_liabilities",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
-  "manualJournals": null,
-  "manualHoursMonth": null
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
+  "manualJournals": {
+   "count12m": 12,
+   "recurring": true
+  },
+  "manualHoursMonth": 1.5
  },
  "cause": "PAYE, NI and pension balances usually come from a payroll app's journal. Check how these reach Xero.",
  "detectedInArea": [],
- "recommendations": [],
+ "recommendations": [
+  {
+   "rank": 1,
+   "app": {
+    "id": "brightpay",
+    "name": "BrightPay",
+    "categories": [
+     "payroll"
+    ],
+    "markets": [
+     "UK"
+    ],
+    "price": {
+     "value": null,
+     "state": "missing"
+    },
+    "sample": true
+   },
+   "match": 18,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 3,
+    "price_fit": null
+   },
+   "hoursSavedMonth": 1,
+   "grossValueYear": 374,
+   "appCostYear": null,
+   "netValueYear": 374,
+   "paybackMonths": null,
+   "priceKnown": false,
+   "reason": "No integration with the apps you keep. Price not published · we're checking",
+   "inUse": false,
+   "kind": "add"
+  },
+  {
+   "rank": 2,
+   "app": {
+    "id": "deel",
+    "name": "Deel",
+    "categories": [
+     "payroll"
+    ],
+    "markets": [
+     "UK",
+     "US",
+     "CA",
+     "AU"
+    ],
+    "price": {
+     "value": null,
+     "state": "missing"
+    },
+    "sample": true
+   },
+   "match": 18,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 2,
+    "price_fit": null
+   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
+   "reason": "No integration with the apps you keep. Price not published · we're checking",
+   "inUse": false,
+   "kind": "add"
+  },
+  {
+   "rank": 3,
+   "app": {
+    "id": "employmenthero",
+    "name": "Employment Hero",
+    "categories": [
+     "payroll",
+     "rota"
+    ],
+    "markets": [
+     "UK",
+     "AU"
+    ],
+    "price": {
+     "value": null,
+     "state": "missing"
+    },
+    "sample": true
+   },
+   "match": 18,
+   "factors": {
+    "line_size": 0,
+    "job_fit": 1,
+    "quality": 2,
+    "price_fit": null
+   },
+   "hoursSavedMonth": null,
+   "grossValueYear": null,
+   "appCostYear": null,
+   "netValueYear": null,
+   "paybackMonths": null,
+   "priceKnown": false,
+   "reason": "No integration with the apps you keep. Price not published · we're checking",
+   "inUse": false,
+   "kind": "add"
+  }
+ ],
  "feedback": null
 }

@@ -7,15 +7,15 @@
   "share": 0.0064,
   "band": "low",
   "state": "flagged",
-  "flagId": "328f2d17-67eb-462c-9547-53cda1d3e885",
+  "flagId": "be924d47-7b7e-4b37-9d10-709113fa0e39",
   "topApp": {
    "id": "airwallex",
    "name": "Airwallex",
    "match": 43
   },
   "coveredBy": null,
-  "savesMonth": null,
-  "netValueYear": null,
+  "savesMonth": 0.5,
+  "netValueYear": 187,
   "handledBy": null,
   "oneOffNote": null,
   "snoozedUntil": null
@@ -37,8 +37,8 @@
   "band": "low",
   "ruleId": "card_spend",
   "ruleVersion": 2,
-  "runId": "3434244a-c9c9-4aa7-86b0-b1a0c110bdbc",
-  "refreshedAt": "2026-12-22T14:52:08.077Z",
+  "runId": "740321b2-f3e6-4373-b892-47c356aa2c40",
+  "refreshedAt": "2026-12-25T14:17:23.090Z",
   "series": [
    {
     "month": "2025-11-30",
@@ -90,7 +90,7 @@
    }
   ],
   "manualJournals": null,
-  "manualHoursMonth": null
+  "manualHoursMonth": 0.36
  },
  "cause": "Card and expense spend is usually captured by a spend app with receipts attached.",
  "detectedInArea": [],
@@ -123,10 +123,10 @@
     "quality": 3,
     "price_fit": null
    },
-   "hoursSavedMonth": null,
-   "grossValueYear": null,
+   "hoursSavedMonth": 0.5,
+   "grossValueYear": 187,
    "appCostYear": null,
-   "netValueYear": null,
+   "netValueYear": 187,
    "paybackMonths": null,
    "priceKnown": false,
    "reason": "Works directly with Shopify, which you keep. Price not published · we're checking",

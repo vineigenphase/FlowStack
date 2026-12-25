@@ -8,7 +8,7 @@
  */
 import { randomUUID } from "node:crypto";
 import { and, desc, eq, gte, lt } from "drizzle-orm";
-import { guestActions, orgs, statements } from "@/db/schema";
+import { accountActivity, guestActions, orgs, statements } from "@/db/schema";
 import { adminDb, withOrg } from "@/lib/db/client";
 import { env } from "@/lib/env";
 import { HttpError } from "@/lib/api";
@@ -42,7 +42,9 @@ export async function ensureDemoOrg(now = new Date()): Promise<string> {
     if (!created.length) return id; // another request is building it
   }
   const [s] = await withOrg(id, (tx) => tx.select({ id: statements.id }).from(statements).limit(1));
-  if (!s) {
+  // Built before the fixtures had activity counts (value engine): rebuild once so the sample shows hours and £ saved.
+  const [a] = s ? await withOrg(id, (tx) => tx.select({ orgId: accountActivity.orgId }).from(accountActivity).limit(1)) : [];
+  if (!s || !a) {
     const { runRefresh, RefreshBusyError } = await import("@/lib/sync/refresh");
     const { FixtureXeroClient } = await import("@/lib/xero/client");
     try {
