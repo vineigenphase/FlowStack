@@ -1,0 +1,83 @@
+{
+ "source": "Apps with no Xero App Store listing: the logo from the company's own website (owner approved, 25 Dec 2026). Kept by pnpm logos:fetch.",
+ "logos": {
+  "amazon_seller": {
+   "file": "vendor-amazon-seller.svg",
+   "color": "#FFFFFF",
+   "source": "https://sell.amazon.co.uk/",
+   "checked": "2026-12-25"
+  },
+  "avalara": {
+   "file": "vendor-avalara.svg",
+   "color": "#FFFFFF",
+   "source": "https://www.avalara.com/us/en/index.html",
+   "checked": "2026-12-25"
+  },
+  "baremetrics": {
+   "file": "vendor-baremetrics.svg",
+   "color": "#FFFFFF",
+   "source": "https://baremetrics.com/",
+   "checked": "2026-12-25"
+  },
+  "brightpearl": {
+   "file": "vendor-brightpearl.svg",
+   "color": "#16212D",
+   "source": "https://www.brightpearl.com/",
+   "checked": "2026-12-25"
+  },
+  "capitalontap": {
+   "file": "vendor-capitalontap.svg",
+   "color": "#FFFFFF",
+   "source": "https://www.capitalontap.com/en/",
+   "checked": "2026-12-25"
+  },
+  "cledara": {
+   "file": "vendor-cledara.svg",
+   "color": "#FFFFFF",
+   "source": "https://www.cledara.com/",
+   "checked": "2026-12-25"
+  },
+  "equals": {
+   "file": "vendor-equals.svg",
+   "color": "#FFFFFF",
+   "source": "https://equalsmoney.com/",
+   "checked": "2026-12-25"
+  },
+  "google_workspace": {
+   "file": "vendor-google-workspace.png",
+   "color": "#FFFFFF",
+   "source": "https://www.gstatic.com/images/branding/googleg/1x/googleg_standard_color_128dp.png",
+   "checked": "2026-12-25"
+  },
+  "microsoft_365": {
+   "file": "vendor-microsoft-365.png",
+   "color": "#FFFFFF",
+   "source": "https://www.microsoft.com/en-gb/microsoft-365",
+   "checked": "2026-12-25"
+  },
+  "procure_wizard": {
+   "file": "vendor-procure-wizard.png",
+   "color": "#FFFFFF",
+   "source": "https://www.theaccessgroup.com/en-gb/our-brands/procurewizard/",
+   "checked": "2026-12-25"
+  },
+  "slack": {
+   "file": "vendor-slack.svg",
+   "color": "#FFFFFF",
+   "source": "https://slack.com/intl/en-gb/",
+   "checked": "2026-12-25"
+  },
+  "spendesk": {
+   "file": "vendor-spendesk.svg",
+   "color": "#FFFFFF",
+   "source": "https://www.spendesk.com/en/",
+   "checked": "2026-12-25"
+  },
+  "xero": {
+   "file": "vendor-xero.svg",
+   "color": "#13B5EA",
+   "source": "https://www.xero.com/uk/",
+   "checked": "2026-12-25"
+  }
+ }
+}

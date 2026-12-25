@@ -17,6 +17,10 @@
    "file": "airwallex.svg",
    "color": "#FF4F42"
   },
+  "amazon_seller": {
+   "file": "vendor-amazon-seller.svg",
+   "color": "#FFFFFF"
+  },
   "approvalmax": {
    "file": "approvalmax.svg",
    "color": "#36CF8A"
@@ -25,13 +29,29 @@
    "file": "autoentry.svg",
    "color": "#000000"
   },
+  "avalara": {
+   "file": "vendor-avalara.svg",
+   "color": "#FFFFFF"
+  },
+  "baremetrics": {
+   "file": "vendor-baremetrics.svg",
+   "color": "#FFFFFF"
+  },
   "brightpay": {
    "file": "brightpay.svg",
    "color": "#e87e04"
   },
+  "brightpearl": {
+   "file": "vendor-brightpearl.svg",
+   "color": "#16212D"
+  },
   "calxa": {
    "file": "calxa.svg",
    "color": "#F7941D"
+  },
+  "capitalontap": {
+   "file": "vendor-capitalontap.svg",
+   "color": "#FFFFFF"
   },
   "cashflowfrog": {
    "file": "cash-flow-frog.svg",
@@ -57,9 +77,17 @@
    "file": "cin7-core.svg",
    "color": "#5fc3a1"
   },
+  "cledara": {
+   "file": "vendor-cledara.svg",
+   "color": "#FFFFFF"
+  },
   "datarails": {
    "file": "datarails.svg",
    "color": "#0C142B"
+  },
+  "datasights": {
+   "file": "datasights.svg",
+   "color": "#0071BC"
   },
   "deel": {
    "file": "deel.svg",
@@ -84,6 +112,10 @@
   "eposnow": {
    "file": "epos-now.svg",
    "color": "#071323"
+  },
+  "equals": {
+   "file": "vendor-equals.svg",
+   "color": "#FFFFFF"
   },
   "expensify": {
    "file": "expensify.svg",
@@ -116,6 +148,14 @@
   "gojee": {
    "file": "gojee.svg",
    "color": "#12c357"
+  },
+  "google_workspace": {
+   "file": "vendor-google-workspace.png",
+   "color": "#FFFFFF"
+  },
+  "gusto": {
+   "file": "gusto.svg",
+   "color": "#F15E4E"
   },
   "harvest": {
    "file": "harvest.svg",
@@ -153,6 +193,10 @@
    "file": "maxio.svg",
    "color": "#000000"
   },
+  "microsoft_365": {
+   "file": "vendor-microsoft-365.png",
+   "color": "#FFFFFF"
+  },
   "modulr": {
    "file": "modulr.svg",
    "color": "#003056"
@@ -169,6 +213,10 @@
    "file": "paypal.svg",
    "color": "#003087"
   },
+  "pinch": {
+   "file": "pinch-payments.svg",
+   "color": "#311b92"
+  },
   "planday": {
    "file": "planday.svg",
    "color": "#199bd7"
@@ -176,6 +224,10 @@
   "pleo": {
    "file": "pleo.svg",
    "color": "#FEB6FE"
+  },
+  "procure_wizard": {
+   "file": "vendor-procure-wizard.png",
+   "color": "#FFFFFF"
   },
   "projectworks": {
    "file": "projectworks.svg",
@@ -209,9 +261,17 @@
    "file": "simpro.svg",
    "color": "#002f87"
   },
+  "slack": {
+   "file": "vendor-slack.svg",
+   "color": "#FFFFFF"
+  },
   "soldo": {
    "file": "soldo.svg",
    "color": "#191919"
+  },
+  "spendesk": {
+   "file": "vendor-spendesk.svg",
+   "color": "#FFFFFF"
   },
   "spotlight": {
    "file": "spotlight-reporting.svg",
@@ -252,6 +312,10 @@
   "unleashed": {
    "file": "unleashed-software.svg",
    "color": "#e51734"
+  },
+  "weel": {
+   "file": "weel.svg",
+   "color": "#407A7D"
   },
   "wise": {
    "file": "wise-business.svg",
@@ -936,6 +1000,10 @@
   "xa-datarails": {
    "file": "datarails.svg",
    "color": "#0C142B"
+  },
+  "xa-datasights": {
+   "file": "datasights.svg",
+   "color": "#0071BC"
   },
   "xa-dayfive": {
    "file": "dayfive.svg",
@@ -3116,6 +3184,10 @@
   "xa-zomentum": {
    "file": "zomentum.svg",
    "color": "#000000"
+  },
+  "xero": {
+   "file": "vendor-xero.svg",
+   "color": "#13B5EA"
   },
   "xpna": {
    "file": "xpna.svg",
